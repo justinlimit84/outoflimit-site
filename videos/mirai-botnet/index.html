@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What Is The Mirai Botnet? (And Why You Should Care) — outoflimit</title>
+    <meta name="description" content="In October 2016 Twitter, Reddit, Spotify and Netflix went dark, and none of them had been hacked. The Mirai botnet logged into about 600,000 cameras and routers with factory passwords like admin, admin. From the first webcam to the laws that ban admin: interactive botnet lab, sources and full transcript." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/mirai-botnet/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="What Is The Mirai Botnet? (And Why You Should Care)" />
+    <meta property="og:description" content="Twitter, Netflix and Reddit went dark, and none of them were hacked. How two words, admin and admin, built the Mirai botnet. Then build one yourself in the interactive lab." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/mirai-botnet/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/mirai-botnet.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- TODO before deploy: replace s_qeNNdSkgM (player, chapters, JSON-LD), set uploadDate and the data-release times. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "What Is The Mirai Botnet? (And Why You Should Care)",
+        "description": "In October 2016 Twitter, Reddit, Spotify and Netflix went dark, and none of them had been hacked. The Mirai botnet logged into about 600,000 cameras and routers with factory passwords like admin, admin.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/mirai-botnet.jpg"],
+        "uploadDate": "2026-12-04T17:30:00+05:30",
+        "duration": "PT7M0S",
+        "embedUrl": "https://www.youtube.com/embed/s_qeNNdSkgM",
+        "contentUrl": "https://www.youtube.com/watch?v=s_qeNNdSkgM",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/mirai-BQIvCc2x.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-DYMHWyrZ.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-B4R50dQf.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/videos/morris-worm/#lab" data-nav="lab">Lab</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Breaks</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">What Is The Mirai Botnet? (And Why You Should Care)</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-04T12:00:00Z" data-before="Premieres Fri 4 Dec · 5:30 PM IST" data-after="4 Dec 2026">4 Dec 2026</span></span>
+            <span class="chip">7 min 0 s</span>
+            <span class="chip">Breaks</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="s_qeNNdSkgM" data-yt-release="2026-12-04T12:00:00Z"
+             data-soon-text="Premieres Fri 4 Dec · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="What Is The Mirai Botnet? (And Why You Should Care)">
+          <img src="/img/mirai-botnet.jpg" width="1280" height="720" alt="Video thumbnail: a white security camera with a glowing orange lens in front of a wall of blue cameras, with the words ADMIN ADMIN" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">On Friday 21 October 2016, Twitter, Reddit, Spotify and Netflix stopped loading for millions of people, and none of them had been hacked. The traffic came from security cameras, video recorders and home routers, about a hundred thousand of them at once, and every one had been taken over with the password it left the factory with. The program that did it was called Mirai. Its story starts twenty-five years earlier, with a coffee pot.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-04T12:00:00Z" data-soon-text="Chapter links open on YouTube from Fri 4 Dec, 5:30 PM IST, when the video goes live.">
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>Twitter won't load</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=26s" target="_blank" rel="noopener"><time>0:26</time>The coffee pot that became the first webcam</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=79s" target="_blank" rel="noopener"><time>1:19</time>Millions of cameras, one password</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=115s" target="_blank" rel="noopener"><time>1:55</time>How the Mirai botnet spreads</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=201s" target="_blank" rel="noopener"><time>3:21</time>The first target: a journalist</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=235s" target="_blank" rel="noopener"><time>3:55</time>Friday, October 21st: the Dyn attack</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=286s" target="_blank" rel="noopener"><time>4:46</time>Who did it, and why</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=335s" target="_blank" rel="noopener"><time>5:35</time>The real target</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=353s" target="_blank" rel="noopener"><time>5:53</time>The fix: banning "admin"</a></li>
+          <li><a href="https://www.youtube.com/watch?v=s_qeNNdSkgM&amp;t=389s" target="_blank" rel="noopener"><time>6:29</time>Your challenge</a></li>
+        </ol>
+
+        <h2>The story in 60 seconds</h2>
+        <figure class="figure">
+          <img src="/img/mrb-login.jpg" width="1280" height="720" alt="A terminal login box over a dim wall of orange camera lenses: login admin, password admin" loading="lazy" />
+          <figcaption>Every one of them was opened with the same two words.</figcaption>
+        </figure>
+        <p>In late 1991, about fifteen researchers in the Cambridge Computer Lab shared one coffee machine, and some worked two or three flights of stairs away. So they pointed a spare video camera at the pot. A frame grabber turned the picture into a small greyscale image about three times a minute, and a little window on everyone's screen showed whether there was coffee. In 1993, when the first popular web browser arrived, two colleagues put the picture on the World Wide Web. Millions looked. It's often called the first webcam.</p>
+        <figure class="figure">
+          <img src="/img/mrb-coffee.jpg" width="1280" height="720" alt="Our 3D render of a filter coffee machine with a steaming glass carafe on an orange hot plate, an old camera on a stand in the foreground" loading="lazy" />
+          <figcaption>Our 3D reconstruction of the idea, not the real pot: a camera on the network that anyone could look at.</figcaption>
+        </figure>
+        <p>Twenty years later, cameras don't need a lab. Security cameras, video recorders and home routers are small computers that stay online day and night, and many shipped with the same login on thousands of devices, and with Telnet, an old remote-login door, left open.</p>
+
+        <h2>Two words</h2>
+        <figure class="figure">
+          <img src="/img/mrb-key.jpg" width="1280" height="720" alt="An infected camera above a street of houses; a ring of keys labelled root xc3511, root vizxv, root admin, and admin admin highlighted in orange" loading="lazy" />
+          <figcaption>Mirai carried 62 factory logins. admin / admin is one of them, in its published source code.</figcaption>
+        </figure>
+        <p>Mirai appeared in August 2016. Each infected device picks random internet addresses and knocks on their Telnet door. When one answers, it tries ten logins from its list of 62. The first that works is reported to the attackers' server, and a separate loader installs the bot. Then Mirai hides: it deletes its own file, disguises its name, closes the doors behind it and kills rival malware. Mirai lived only in memory, so a reboot cleared it, but a device still on its factory password was simply found again. It reached about 65,000 devices in its first 20 hours and about 600,000 at its peak in late November 2016.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Build a botnet</h2>
+            <p>Choose how many devices are still on their factory password, then release Mirai and watch it find them. Reboot everything and see what happens. Aim the bots at the directory that tells browsers where the sites are. Then turn on the law that bans factory passwords.</p>
+          </div>
+          <div class="lab" data-lab="botnet">
+            <div class="lab-top">
+              <span class="lab-title">96 cameras, recorders and routers</span>
+              <div class="lab-actions">
+                <button class="btn btn-sm btn-primary" data-action="run" type="button">Release Mirai</button>
+                <button class="btn btn-sm" data-action="reboot" type="button">Reboot everything</button>
+                <button class="btn btn-sm" data-action="reset" type="button">Reset</button>
+              </div>
+            </div>
+            <div class="lab-stage"><canvas aria-label="A grid of 96 devices. Infected ones turn orange; a directory box and four website tiles on the side go dark when the bots flood the directory." role="img"></canvas></div>
+            <div class="lab-controls">
+              <div>
+                <label class="lab-label" for="mrb-share">Devices still on their factory password: <span data-out="share">60%</span></label>
+                <input id="mrb-share" type="range" min="0" max="100" step="5" value="60" data-input="share" style="width:100%" />
+                <div class="seg" role="group" aria-label="Lab options" style="margin-top:12px">
+                  <button type="button" data-toggle="aim" aria-pressed="false">Aim at the directory</button>
+                  <button type="button" data-toggle="show" aria-pressed="false">Show factory passwords</button>
+                  <button type="button" data-toggle="unique" aria-pressed="false">Ban factory passwords</button>
+                </div>
+                <p class="muted" data-caption style="margin:12px 0 0;font-size:0.95rem"></p>
+              </div>
+              <div>
+                <span class="lab-label">Live counts</span>
+                <div class="stats">
+                  <div class="stat"><b data-stat="bots">1/96</b><span>bots</span></div>
+                  <div class="stat"><b data-stat="minutes">0</b><span>minutes</span></div>
+                  <div class="stat"><b data-stat="sites">4/4</b><span>sites reachable</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">A simplified teaching model, tested: bots only ever infect devices on a factory password, they find all of them, a reboot clears them but they come back, and with unique passwords there is nothing to log in to. The real Mirai scanned the whole internet, not 96 devices, and its timings were different.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>The flood</h2>
+        <p>Mirai's first big target was a journalist. In September 2016, days after Brian Krebs wrote about people who sell these attacks for hire, his site was hit with about 620 gigabits per second, almost double the largest attack his protection company, Akamai, had seen. It had to drop him, and his site went dark; Google's Project Shield took it in. A French hosting company was hit even harder. Then, on 30 September, the authors posted Mirai's code on a hacker forum for anyone to copy.</p>
+        <figure class="figure">
+          <img src="/img/mrb-flood.jpg" width="1280" height="720" alt="Four site tiles, T R S N, linked to one DNS building labelled dyn, its windows packed with orange dots" loading="lazy" />
+          <figcaption>One directory, many sites: flood the directory and nobody can find them.</figcaption>
+        </figure>
+        <p>When you type twitter.com, your device first asks a directory, the Domain Name System, for the number behind the name, much as your phone looks up "Mum" when you tap her name. A company called Dyn ran that lookup for Twitter, Reddit, Spotify, Netflix and many more. On 21 October 2016, from about 7 am US Eastern time and in waves into the afternoon, more than a hundred thousand devices flooded Dyn with junk requests. The sites were fine. Nobody could find them. Many had trusted a single directory with no backup, and a 2020 check of 100,000 popular sites found that only a handful had added one since.</p>
+
+        <h2>Who did it, and why</h2>
+        <p>Mirai was written by three young Americans, about twenty years old, who ran a business selling protection against exactly these attacks and used their botnet mostly against game servers, many of them for Minecraft. They pleaded guilty in December 2017 and, after helping the FBI with other cases, each got five years' probation, 2,500 hours of community service and $127,000 to pay back. Their pleas don't mention Dyn: by then the code was public. Dozens of rival copies appeared; one knocked about 900,000 Deutsche Telekom customers offline in Germany, another spent weeks attacking a mobile network in Liberia.</p>
+        <figure class="figure">
+          <img src="/img/mrb-blast.jpg" width="1280" height="720" alt="A crosshair on a game controller outline linked to the dyn building, an orange blast circle spreading over dimmed site tiles" loading="lazy" />
+          <figcaption>Researchers concluded the attacker was probably going after a game network. Everyone else was collateral.</figcaption>
+        </figure>
+        <p>The researchers who studied the attack found the same botnet hitting PlayStation's servers, whose addresses were looked up through Dyn. Their conclusion: the attacker was probably targeting gaming infrastructure, and the outage for everyone else was a side effect.</p>
+
+        <h2>The fix: banning "admin"</h2>
+        <figure class="figure">
+          <img src="/img/mrb-law.jpg" width="1280" height="720" alt="A card: United Kingdom, 29 April 2024, smart device security law; banned: weak default passwords, like admin or 12345, with admin in orange" loading="lazy" />
+          <figcaption>The UK government's own example of a password that's now banned.</figcaption>
+        </figure>
+        <p>Since 2020, California has required every connected device to have its own unique password or make you set one. On 29 April 2024 the UK banned weak default passwords outright, and the government's announcement used "admin" as its example. Mirai itself never went away: hundreds of variants of its code are still scanning, and in October 2024 one set a record with an attack of 5.6 terabits per second. The coffee pot, meanwhile, was switched off in 2001 and sold on eBay to Spiegel Online for £3,350.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Your challenge.</strong> Find the camera, router or video doorbell in your home and check whether it still uses the password it came with. If it does, change it today.</li>
+          <li><strong>Read the research.</strong> "Understanding the Mirai Botnet" (USENIX Security 2017) tracks seven months of Mirai: how it spread, who it hit, and the Dyn analysis.</li>
+          <li><strong>A question to chase:</strong> a law can ban "admin". What would it take to make every connected device update itself safely for ten years?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-antonakakis.pdf" rel="noopener" target="_blank">M. Antonakakis et al., "Understanding the Mirai Botnet", USENIX Security 2017</a><span class="why">Telnet scanning, 10 of 62 logins, the loader, hiding and killing rivals, 65,000 in 20 hours, the 600,000 peak, cameras/DVRs/routers, the source release on 30 Sept 2016, the Dyn attack and its likely gaming target, Lonestar Cell.</span></li>
+          <li><a href="https://github.com/jgamblin/Mirai-Source-Code/blob/master/mirai/bot/scanner.c" rel="noopener" target="_blank">Mirai's published source code, scanner.c</a><span class="why">The login list, including admin / admin.</span></li>
+          <li><a href="https://www.cl.cam.ac.uk/coffee/qsf/coffee.html" rel="noopener" target="_blank">Quentin Stafford-Fraser, "The Trojan Room Coffee Pot"</a> and <a href="https://www.cl.cam.ac.uk/coffee/qsf/cacm200107.html" rel="noopener" target="_blank">CACM, July 2001</a><span class="why">1991, the stairs, the frame grabber, greyscale three times a minute, the move to the web, millions of viewers.</span></li>
+          <li><a href="https://www.theregister.com/2001/08/13/trojan_room_coffee_pot_sells/" rel="noopener" target="_blank">The Register, 13 August 2001</a><span class="why">The coffee pot sold on eBay to Spiegel Online for £3,350.</span></li>
+          <li><a href="https://krebsonsecurity.com/2016/09/krebsonsecurity-hit-with-record-ddos/" rel="noopener" target="_blank">Krebs on Security, September 2016</a> and <a href="https://krebsonsecurity.com/2016/10/hacked-cameras-dvrs-powered-todays-massive-internet-outage/" rel="noopener" target="_blank">October 2016</a><span class="why">The 620 Gbps attack, Akamai's previous 363 Gbps record, the Dyn outage and the sites affected.</span></li>
+          <li><a href="https://www.justice.gov/usao-ak/pr/hackers-cooperation-fbi-leads-substantial-assistance-other-complex-cybercrime" rel="noopener" target="_blank">US Department of Justice, District of Alaska, September 2018</a> and <a href="https://www.justice.gov/opa/pr/justice-department-announces-charges-and-guilty-pleas-three-computer-crime-cases-involving" rel="noopener" target="_blank">December 2017</a><span class="why">The guilty pleas and the sentences.</span></li>
+          <li><a href="https://cylab.cmu.edu/news/2020/10/30-dynattack.html" rel="noopener" target="_blank">Carnegie Mellon CyLab, October 2020</a> (on Kashaf, Sekar, Agarwal et al., ACM IMC 2020)<span class="why">Few of 100,000 popular sites added a backup directory after Dyn.</span></li>
+          <li><a href="https://www.securityweek.com/german-isp-confirms-malware-attacks-caused-disruptions" rel="noopener" target="_blank">SecurityWeek, November 2016</a><span class="why">About 900,000 Deutsche Telekom customers knocked offline.</span></li>
+          <li><a href="https://legiscan.com/CA/text/SB327/2017" rel="noopener" target="_blank">California SB-327</a> and <a href="https://www.gov.uk/government/news/new-laws-to-protect-consumers-from-cyber-criminals-come-into-force-in-the-uk" rel="noopener" target="_blank">UK government, 29 April 2024</a><span class="why">Unique passwords since 2020; the UK ban and its "admin" example.</span></li>
+          <li><a href="https://blog.cloudflare.com/ddos-threat-report-for-2024-q4/" rel="noopener" target="_blank">Cloudflare, DDoS threat report for 2024 Q4</a><span class="why">The 5.6 Tbps record attack by a Mirai variant, October 2024.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>Twitter won't load</h3>
+            <p>Twitter won&#x27;t load. Neither will Reddit. Or Spotify. Or Netflix. And not one of those websites has been hacked. The attack isn&#x27;t coming from computers. It&#x27;s coming from cameras. Security cameras, video recorders, home routers. About a hundred thousand of them, all firing at once. And every one of them was opened with the same two words. This is the story of the Mirai botnet, and it starts twenty-five years earlier, with a pot of coffee.</p>
+            <h3>The coffee pot that became the first webcam</h3>
+            <p>Cambridge, England. Late 1991. About fifteen computer scientists share one coffee machine. Some of them work two or three flights of stairs away. They climb up for a cup, and too often, the pot is empty. So they point an old video camera at it. A frame grabber turns each picture into a tiny grey image. And sends it across the lab&#x27;s network, to a little window on every screen. It&#x27;s a peephole from your desk to the kitchen. Three times a minute, it shows the pot. Full or empty. No stairs. In 1993, the first popular web browser arrives, and two colleagues put the picture on the World Wide Web. Now anyone, anywhere, can watch a coffee pot in Cambridge. Millions did. It&#x27;s often called the world&#x27;s first webcam. Notice what made it work. The camera was on the network, and anyone could look.</p>
+            <h3>Millions of cameras, one password</h3>
+            <p>Twenty years later, a camera doesn&#x27;t need a lab. It&#x27;s cheap, tiny, and sold by the million. Security cameras. Video recorders. Home routers. Each one is a small computer, plugged into the internet, and switched on day and night. And to set them up, the factory gives thousands of them the same login. It&#x27;s like a bike lock that leaves the factory set to zero, zero, zero, zero. Most people never change it. Many of these devices also leave a door open, called Telnet. It&#x27;s an old way to type commands into a machine from far away. The coffee pot let anyone look. These cameras let anyone log in.</p>
+            <h3>How the Mirai botnet spreads</h3>
+            <p>In August 2016, a new program starts knocking on those doors. Its authors call it Mirai, Japanese for &quot;the future&quot;. Step one: an infected camera picks random addresses on the internet, and knocks on their Telnet door. Step two: when a door answers, it tries the factory logins it carries. Sixty-two of them. And there they are, the two words from the start: admin, admin. It&#x27;s like a burglar walking down every street on Earth, trying the same ring of keys on every door. Step three: the first login that works is sent home to the attackers&#x27; server, and a loader moves in. Step four: Mirai hides. It deletes its own file, disguises its name, and shuts the doors behind it, so no rival hacker can get in. And if another piece of malware already lives on the camera, Mirai kills it, and takes the camera for itself. It&#x27;s a turf war, fought inside cameras that no one is watching. Its authors even gave it a do-not-knock list: addresses it must never touch, including the US Department of Defense. The camera still shows the driveway. Its owner notices nothing. And now it starts knocking on doors too. One becomes two. Two become four. In its first day, about sixty-five thousand devices fell. By late November 2016, it controlled about six hundred thousand. No clever bug. No secret exploit. Just a password nobody changed, tried on every door. If you like seeing how one tiny mistake breaks something huge, subscribe. There&#x27;s one every week.</p>
+            <h3>The first target: a journalist</h3>
+            <p>But six hundred thousand cameras don&#x27;t do anything on their own. Someone has to aim them. The first big target is a journalist. In September 2016, Brian Krebs writes about the people who sell these attacks for hire. Days later, his website is hit with about six hundred and twenty gigabits per second. That&#x27;s almost double the biggest attack his protection company had ever seen. The company has to drop him to protect its paying customers, and his site goes dark. Soon after, a French hosting company is hit even harder. Then, on September 30th, its authors post the code online, free for anyone to copy.</p>
+            <h3>Friday, October 21st: the Dyn attack</h3>
+            <p>Three weeks later, it&#x27;s Friday, October 21st. When you type twitter dot com, your device first asks a directory: what&#x27;s the number for this name? It&#x27;s like tapping &quot;Mum&quot; in your contacts. You never type her number; your phone looks it up. A company called Dyn ran that lookup for Twitter, Reddit, Spotify, Netflix and many more. That morning, more than a hundred thousand devices start flooding Dyn with junk requests. Imagine a hundred thousand strangers pressing your doorbell at once. Your friend is outside, knocking. You&#x27;ll never hear them. The attack comes in waves, from seven in the morning into the afternoon, US Eastern time. And this is the moment from the start. Twitter was fine. Netflix was fine. Nobody could find them. Many of them had trusted a single directory, with no backup. Four years later, researchers checked a hundred thousand popular websites. Only a handful had added one.</p>
+            <h3>Who did it, and why</h3>
+            <p>So who would do this? Mirai was written by three young Americans, about twenty years old. They ran a business that sold protection against exactly these attacks. And they used their botnet mostly against game servers, many of them for Minecraft. In December 2017, they pleaded guilty. After helping the FBI with other cases, each got five years&#x27; probation, two and a half thousand hours of community service, and a hundred and twenty-seven thousand dollars to pay back. But their pleas never mention the attack on Dyn. By then, the code was public, and anyone could run a copy. And plenty did. Researchers counted dozens of rival copies, each with its own operator, each changing the list of passwords. In November, one copy, built to break into home routers, knocked about nine hundred thousand Deutsche Telekom customers offline in Germany. Another spent weeks hammering a mobile network in Liberia.</p>
+            <h3>The real target</h3>
+            <p>Researchers later studied the attack on Dyn. They found something stranger. The same botnet was hitting PlayStation&#x27;s servers, and those servers were looked up through Dyn. Their conclusion: the attacker was probably going after a video-game network. Twitter, Netflix and millions of people&#x27;s Friday just got caught in the blast.</p>
+            <h3>The fix: banning "admin"</h3>
+            <p>Mirai changed the rules. In California, since 2020, every connected device needs its own unique password, or must make you set one. And in April 2024, Britain banned easy factory passwords outright. The government&#x27;s own example of what&#x27;s now illegal? &quot;admin&quot;. And the coffee pot? It was switched off in 2001, and sold on eBay to a German news site for three thousand, three hundred and fifty pounds. But Mirai itself never really went away. Hundreds of copies of its code are still out there, knocking on doors. In October 2024, one of them set a record: an attack of five point six terabits per second.</p>
+            <h3>Your challenge</h3>
+            <p>So here&#x27;s your challenge. Find the camera, router or video doorbell in your home, and check if it still has the password it came with. If it does, change it today. Somebody out there is still trying admin, admin. Want to watch a botnet spread? Try the simulator at outoflimit.com. Want another story like this? Watch this one next. Subscribe to outoflimit for more.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The Morris Worm: how one student's experiment broke the internet in 1988.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/morris-worm/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/videos/morris-worm/#lab">Interactive lab</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
