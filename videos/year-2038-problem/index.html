@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Year 2038 Problem: One Second After 2038, Clocks Read 1901 — outoflimit</title>
+    <meta name="description" content="At 03:14:07 UTC on 19 January 2038, a signed 32-bit count of seconds runs out, and the next second reads 13 December 1901. Watch the carry ripple into the sign bit, see where it already broke in 2006, and push a 32-bit clock past the line yourself." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/year-2038-problem/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="The Year 2038 Problem: One Second After 2038, Clocks Read 1901" />
+    <meta property="og:description" content="One carry, landing on one bit. Watch the 32-bit overflow step by step, then push a 32-bit clock past the line in the interactive lab." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/year-2038-problem/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/year-2038-problem.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "One Second After 2038, Computers Think It's 1901",
+        "description": "At 03:14:07 UTC on 19 January 2038, a signed 32-bit count of seconds runs out, and the next second reads 13 December 1901. The bit-level overflow, the 2006 AOLserver bug, Y2K vs 2038, and the sealed devices still at risk.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/year-2038-problem.jpg"],
+        "uploadDate": "2026-12-08T17:30:00+05:30",
+        "duration": "PT6M27S",
+        "embedUrl": "https://www.youtube.com/embed/phag1Q0HoYs",
+        "contentUrl": "https://www.youtube.com/watch?v=phag1Q0HoYs",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/y2038-BC5Cvyzg.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-Bb9QjcxU.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-I0T-WE9w.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Limits</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">One Second After 2038, Computers Think It's 1901</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-08T12:00:00Z" data-before="Out Tue 8 Dec · 5:30 PM IST" data-after="8 Dec 2026">8 Dec 2026</span></span>
+            <span class="chip">6:27</span>
+            <span class="chip">Limits</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="phag1Q0HoYs" data-yt-release="2026-12-08T12:00:00Z"
+             data-soon-text="Out Tue 8 Dec · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="One Second After 2038, Computers Think It's 1901">
+          <img src="/img/year-2038-problem.jpg" width="1280" height="720" alt="Video thumbnail: a wall-mounted console whose screen reads 1901 in orange, and the words 1 SECOND LATER" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">Many computers keep time as one number: the seconds since midnight UTC on 1 January 1970. Stored as a signed 32-bit integer, that number runs out at <strong>03:14:07 UTC on 19 January 2038</strong>. One second later the carry lands on the sign bit, the number turns negative, and the clock reads <strong>20:45:52 UTC on 13 December 1901</strong>.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-08T12:00:00Z" data-soon-text="Chapter links open on YouTube from Tue 8 Dec, 5:30 PM IST, when the video goes live.">
+          <li><a href="https://www.youtube.com/watch?v=phag1Q0HoYs&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>The 2038 problem: a fuel-tank gauge goes back to 1901</a></li>
+          <li><a href="https://www.youtube.com/watch?v=phag1Q0HoYs&amp;t=31s" target="_blank" rel="noopener"><time>0:31</time>Unix time: counting seconds since 1970</a></li>
+          <li><a href="https://www.youtube.com/watch?v=phag1Q0HoYs&amp;t=86s" target="_blank" rel="noopener"><time>1:27</time>The 2038 overflow: how one carry hits the sign bit</a></li>
+          <li><a href="https://www.youtube.com/watch?v=phag1Q0HoYs&amp;t=160s" target="_blank" rel="noopener"><time>2:41</time>It already happened: AOLserver&#x27;s billion seconds (2006)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=phag1Q0HoYs&amp;t=215s" target="_blank" rel="noopener"><time>3:35</time>Y2K vs the 2038 problem: why it&#x27;s harder to fix</a></li>
+          <li><a href="https://www.youtube.com/watch?v=phag1Q0HoYs&amp;t=302s" target="_blank" rel="noopener"><time>5:02</time>Sealed devices, GPS rollover and clock spoofing</a></li>
+        </ol>
+
+        <h2>The overflow, bit by bit</h2>
+        <p>Thirty-two bits, each worth twice the one to its right. The leftmost is the sign: when it's on, the number is negative. That leaves 31 bits for the count, and the biggest number 31 bits can hold is <strong>2,147,483,647</strong>, all ones. Add one more second and binary addition does what it always does: one plus one is zero, carry the one. The carry ripples across all 31 counting bits and lands on the sign. The same bits now read <strong>−2,147,483,648</strong>, which counts back from 1970 to December 1901. The clock doesn't stop at the end. It wraps around.</p>
+
+        <h2>It already happened: AOLserver, 2006</h2>
+        <p>The bug doesn't wait for 2038: any program that adds a long time to today can cross the line early. AOLserver's database-pool settings shipped with an idle timeout of 1,000,000,000 seconds, in effect "forever". To find when a connection expired, the server added that to the current time. From <strong>01:27:28 UTC on 13 May 2006</strong>, the sum passed 2,147,483,647, wrapped to 1901, every deadline was already in the past, and servers hung. The fix was one line of configuration: a timeout of an hour instead of a billion seconds.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Push a 32-bit clock past the line</h2>
+            <p>Pick a start time (UTC) and how many seconds to add. The top row is the signed 32-bit register the sum is stored in; the sign bit is the orange one on the left. Step one second at a time across 03:14:07, or replay the 2006 AOLserver timeout.</p>
+          </div>
+          <div class="lab" data-lab="clock32">
+            <div class="lab-top">
+              <span class="lab-title">A signed 32-bit clock</span>
+              <div class="seg" role="group" aria-label="Presets">
+                <button type="button" data-preset="2038-01-19 03:14:05|0">The rollover second</button>
+                <button type="button" data-preset="2006-05-13 01:27:28|1000000000">AOLserver, 2006</button>
+                <button type="button" data-preset="2008-01-19 03:14:08|946771200">30 years from 2008</button>
+              </div>
+            </div>
+            <div class="clock-stage">
+              <div class="bits-label"><span>32 bits, sign first</span><span class="key"><i style="color:var(--orange)">sign</i><i style="color:var(--blue)">count</i></span></div>
+              <div class="bits bits-32" data-out="bits" role="img" aria-label="The 32 bits of the stored value"></div>
+              <div class="clock-read">
+                <div class="stat as32"><b data-out="as32">—</b><span>what the 32-bit clock reads</span></div>
+                <div class="stat good"><b data-out="as64">—</b><span>what a 64-bit clock reads</span></div>
+              </div>
+              <p class="clock-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls">
+              <div>
+                <label class="lab-label" for="c32-start">Start (UTC)</label>
+                <input id="c32-start" class="num-input" type="text" value="2038-01-19 03:14:05" autocomplete="off" spellcheck="false" data-input="start" />
+              </div>
+              <div>
+                <label class="lab-label" for="c32-add">Seconds to add</label>
+                <input id="c32-add" class="num-input" type="text" inputmode="numeric" value="0" autocomplete="off" data-input="add" />
+                <div class="lab-actions" style="margin-top:12px">
+                  <div class="seg"><button type="button" data-action="step">+1 second</button></div>
+                </div>
+                <p class="muted" style="font-size:0.85rem;margin:10px 0 0">Stored value: <span data-out="value">—</span></p>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">The lab does the sum exactly, then stores it the way a signed 32-bit integer would (two's complement). "30 years from 2008" adds 10,958 days (30 years with 8 leap days); the three presets are worked examples, not records of any one system.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>Y2K vs the 2038 problem</h2>
+        <p>Y2K was about years stored as two decimal digits, 99 then 00: text you could print, search for and find in the code. The 2038 counter is binary, compiled into programs, file formats and firmware, so there is no word "year" to search for. The fix is easy to say: use 64 bits, which lasts about 292 billion years. Linux 5.6 (2020) was the first kernel release a 32-bit system could build on to run past 2038, but only once the programs on top are rebuilt with 64-bit time: on 32-bit systems the GNU C library (2.34 and later) gives a 64-bit <code>time_t</code> only to programs built with <code>_TIME_BITS=64</code>. Files keep the old number too: ext4 stretches its 32-bit timestamps to the year 2446 with two extra bits, but not in small 128-byte inodes.</p>
+
+        <h2>The boxes that never get rebuilt</h2>
+        <p>Security advisories in 2025 named fuel-tank gauge consoles that, at 19 January 2038, reset to 13 December 1901, with logins and leak detection affected, and industrial controllers where setting the date to 2038 stops some functions. GPS has its own short counter: a 10-bit week number that rolled over in April 2019 and, for older receivers, rolls again on 20 November 2038. And researchers have warned that a device's clock can be pushed forward now, with fake GPS or network-time signals, so for some devices the problem is reachable today.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Check a machine you own.</strong> On a Linux system, <code>getconf LONG_BIT</code> tells you whether it's 32- or 64-bit, but the answer that matters is how each program stores time.</li>
+          <li><strong>Read the advisories.</strong> CISA's and CERT@VDE's pages below name the exact products and firmware versions.</li>
+          <li><strong>A question to chase:</strong> which box near you is still counting in 32 bits, and who would even know?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-25-296-03" rel="noopener" target="_blank">CISA ICSA-25-296-03, Veeder-Root TLS4B (Oct 2025)</a><span class="why">The tank gauge that resets to 13 December 1901; logins, history and leak detection affected.</span></li>
+          <li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-25-261-07" rel="noopener" target="_blank">CISA ICSA-25-261-07, Dover Fueling Solutions ProGauge (Sep 2025)</a><span class="why">A second tank-gauge console with a Unix-time overflow.</span></li>
+          <li><a href="https://certvde.com/en/advisories/VDE-2025-007/" rel="noopener" target="_blank">CERT@VDE VDE-2025-007, WAGO: Year 2038 problem</a><span class="why">Setting the date to 19 January 2038 stops some controller functions.</span></li>
+          <li><a href="https://dossy.org/2006/08/aolserver-y2038-and-bad-maxidlemaxopen-configuration-examples/" rel="noopener" target="_blank">Dossy Shiobara, AOLserver, Y2038 and bad MaxIdle/MaxOpen examples (Aug 2006)</a><span class="why">The billion-second timeout and the 13 May 2006 hangs.</span></li>
+          <li><a href="https://lkml.iu.edu/hypermail/linux/kernel/2001.3/05499.html" rel="noopener" target="_blank">Arnd Bergmann, y2038 pull request for Linux 5.6 (Jan 2020)</a><span class="why">The first release a 32-bit system can build on to run past 2038, and its caveats.</span></li>
+          <li><a href="https://docs.kernel.org/next/filesystems/ext4/inodes.html" rel="noopener" target="_blank">Linux kernel docs, ext4 inode timestamps</a><span class="why">Two extra bits to 2446; 128-byte inodes stay at 2038.</span></li>
+          <li><a href="https://archive.gps.gov/support/user/rollover/" rel="noopener" target="_blank">gps.gov, GPS week number rollover</a><span class="why">April 2019, and 20 November 2038 for older receivers.</span></li>
+          <li><a href="https://www.securityweek.com/the-y2k38-bug-is-a-vulnerability-not-just-a-date-problem-researchers-warn/" rel="noopener" target="_blank">SecurityWeek, "The Y2K38 bug is a vulnerability" (Oct 2025)</a><span class="why">Researchers' warning that clocks can be pushed forward today.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>The clock that jumps back</h3>
+            <p>This box watches the fuel tanks under a gas station. If one starts to leak, it raises the alarm. Now watch its clock. January 19th, 2038. Three fourteen and seven seconds, in the morning. One second later, it thinks it's 1901. Logins fail. The leak alarm goes quiet. That's not my guess. It's in a US government security advisory. Nobody hacked it. Nothing wore out. And it's not the only machine counting this way. The culprit is a single bit, inside a 32-bit number. This one. In a minute, you'll watch it flip.</p>
+            <h3>Counting seconds</h3>
+            <p>Most computers don't keep the date as a date. They count seconds. One number, ticking up once a second, since midnight on January 1st, 1970. Right now, that number is about 1.8 billion. Every timestamp on your phone, every file, every login, is that number, turned into a date only when you look at it. For decades, the usual place to keep it was 32 bits. Thirty-two switches, each a zero or a one. Each one is worth twice the one to its right. But the leftmost bit isn't part of the count. It's the sign. When it's on, the whole number is negative. That leaves thirty-one bits for counting. So, quick guess. What's the biggest number thirty-one bits can hold? 2,147,483,647. Count that many seconds from 1970, and you land on January 19th, 2038, at 3:14:07 UTC.</p>
+            <h3>The overflow</h3>
+            <p>So what happens one second later? Let's do the addition the way the chip does it. Here's 3:14:05. Add one. 3:14:06. Add one again. 3:14:07. Every counting bit is now a one. There's no room left. Guess what the next second does. In binary, one plus one is zero, carry the one. So the last bit flips to zero, and hands a one to its neighbour. That one flips too, and passes it on. Thirty-one times, all the way across. Until the carry lands on the only bit left. The sign. Now the chip reads the same bits as -2,147,483,648. Why minus? In this format, the sign bit isn't just a flag. It's worth -2,147,483,648, and the other bits add on top. Right now, they add nothing. Count that far back from 1970, and you get December 13th, 1901. A quarter to nine in the evening. The clock didn't stop at the end. It wrapped around to the far side. That's the year 2038 problem. One carry, landing on one bit. If you like watching one tiny bit break something huge, subscribe. There's a new story every week.</p>
+            <h3>It already happened</h3>
+            <p>And this bug doesn't have to wait for 2038. Any program that adds time to today can hit it early. In 2006, a popular web server called AOLserver had a setting for how long a database connection could sit idle. The default was a billion seconds. In other words, forever. To know when it ran out, the server added a billion to the current time. Guess when 'now plus a billion' first went past the limit. May 13th, 2006, at 1:27:28 UTC. From that second on, the sum wrapped to 1901. Every deadline was already in the past, and servers hung. The fix was a one-line config change. An hour, instead of a billion seconds. Same trap for anything planned thirty years ahead. Start in 2008, and thirty years later is already past the line. You can try it yourself: push a 32-bit clock past the line, at outoflimit.com.</p>
+            <h3>Y2K vs 2038</h3>
+            <p>So didn't we already fix this? Wasn't that Y2K? Y2K was different. Programs stored the year as two digits. Ninety-nine, then zero zero. Those digits were text. You could print them, search for them, and find them in the code. The 2038 number is binary, compiled into programs, file formats and chips. There's no word 'year' to search for. The fix is simple to say. Use 64 bits instead of 32. Why not just drop the sign, and use all 32 bits for counting? Some systems do. That lasts until 2106. But then nothing before 1970 can be stored at all. Sixty-four bits of seconds lasts about 292 billion years. That's more than twenty times the age of the universe. Linux made that switch in 2020. Version 5.6 was the first that a 32-bit system could build on to run past 2038. But only if every program on top is rebuilt with 64-bit time. On 32-bit systems, the standard C library still makes programs ask for it. Even files carry the old number. The ext4 file system keeps 32 bits of seconds, plus two extra bits that stretch it to the year 2446. Unless the disk was formatted with small 128-byte records. Those have no room for the extra bits, so they stop at 2038. Databases too. MySQL's TIMESTAMP column ends at 3:14:07 on January 19th, 2038, even on a 64-bit server. Its own manual says to use a different type for later dates.</p>
+            <h3>Sealed boxes</h3>
+            <p>And then there's everything that never gets rebuilt. The tank monitor from the start? Its maker says a fix is coming. Until it's installed, the clock still wraps. Another brand of fuel-tank console had the same kind of flaw. So did some industrial controllers. Set their date to 2038, and some functions stop working. Boxes like these sit in a cabinet doing one job, and nobody updates them. Other clocks have the same weakness. GPS counts weeks with just ten bits. After 1,024 weeks, it starts again from zero. The last rollover was April 2019. Some older receivers that weren't updated showed the wrong date. The next one, for older receivers, is November 20th, 2038. Ten months after the Unix clock. So we've got until 2038 to fix all of this. Right? Not quite. A device's clock believes whatever tells it the time. GPS, or a time server on the network. In 2025, security researchers warned that attackers could fake those signals, and push a clock to 2038 today. On some devices you don't even need a fake signal. A user with low-level access can just type in the date. The counter that started in 1970 has a little over four thousand days left in 32 bits. So which box near you is still counting in 32 bits? And who would even know?</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The Ariane 5 explosion: a 64-bit number squeezed into 16 bits, 37 seconds after launch.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/ariane-5/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
