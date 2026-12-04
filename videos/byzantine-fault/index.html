@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Byzantine Fault: The Box That Shut Down 3 Shuttle Computers — outoflimit</title>
+    <meta name="description" content="Before STS-124 in 2008, the Space Shuttle's computers voted out three healthy members. The culprit was a data box with a failing diode that told each computer a different story: a Byzantine fault. See how, and be the lying box in the interactive lab." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/byzantine-fault/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="The Byzantine Fault That Shut Down 3 Shuttle Computers" />
+    <meta property="og:description" content="Three healthy computers voted out, one broken box never suspected. Watch the Byzantine fault happen, then be the lying box in the interactive lab." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/byzantine-fault/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/byzantine-fault.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "The Byzantine Fault That Shut Down 3 Shuttle Computers",
+        "description": "Before STS-124 in May 2008, the Space Shuttle's four voting computers removed three healthy members. A data box with a failing diode sent different values to different computers: a Byzantine fault. The shuttle's voting, the STS-1 sync bug, Lamport's Byzantine Generals Problem and the 3m+1 rule.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/byzantine-fault.jpg"],
+        "uploadDate": "2026-12-11T17:30:00+05:30",
+        "duration": "PT5M24S",
+        "embedUrl": "https://www.youtube.com/embed/w_qa3lpAJUE",
+        "contentUrl": "https://www.youtube.com/watch?v=w_qa3lpAJUE",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/byz-CgNdQZiq.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-DFn5ckuo.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-DG_sjcGb.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Breaks</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">The Byzantine Fault That Shut Down 3 Shuttle Computers</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-11T12:00:00Z" data-before="Out Fri 11 Dec · 5:30 PM IST" data-after="11 Dec 2026">11 Dec 2026</span></span>
+            <span class="chip">5:24</span>
+            <span class="chip">Breaks</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="w_qa3lpAJUE" data-yt-release="2026-12-11T12:00:00Z"
+             data-soon-text="Out Fri 11 Dec · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="The Byzantine Fault That Shut Down 3 Shuttle Computers">
+          <img src="/img/byzantine-fault.jpg" width="1280" height="720" alt="Video thumbnail: a circuit board with one diode glowing orange, four computers behind it, three of them dark, and the words ONE LIAR" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">In May 2008, before the STS-124 launch, the Space Shuttle's four voting computers removed three of their own. GPC 4 was voted out, then GPC 2 three seconds later, and GPC 3 was taken out after reading a data box's self-test. Only GPC 1 was left. <strong>None of the three was broken.</strong> The culprit was that data box, MDM FA2, where one failing diode sent <strong>different values to different computers</strong>: a Byzantine fault.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-11T12:00:00Z" data-soon-text="Chapter links open on YouTube from Fri 11 Dec, 5:30 PM IST, when the video goes live.">
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>Byzantine fault: STS-124&#x27;s computers voted out</a></li>
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=23s" target="_blank" rel="noopener"><time>0:23</time>How the Space Shuttle&#x27;s four computers vote</a></li>
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=74s" target="_blank" rel="noopener"><time>1:14</time>The MDM FA2 data box and the weak pulse</a></li>
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=128s" target="_blank" rel="noopener"><time>2:08</time>The fifth computer: STS-1&#x27;s sync failure (1981)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=173s" target="_blank" rel="noopener"><time>2:53</time>The Byzantine Generals Problem (Lamport, 1982)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=240s" target="_blank" rel="noopener"><time>4:00</time>Relay, then vote: how to outvote a liar</a></li>
+          <li><a href="https://www.youtube.com/watch?v=w_qa3lpAJUE&amp;t=288s" target="_blank" rel="noopener"><time>4:48</time>Signed messages and the 3m+1 rule today</a></li>
+        </ol>
+
+        <h2>How the shuttle's computers voted</h2>
+        <p>Four identical general purpose computers (GPCs) ran the same software at the same time. At every input, output or branch, each one sent a sync code and waited up to 4 milliseconds for the others. Several times a second they swapped a 64-bit "sumword" summarising their outputs; three mismatches in a row and the others declared that computer failed, and the crew switched it off by hand. The voting also lived in the hardware: each actuator was quadruple redundant, so a bad computer's command was physically outvoted. That design masks a computer that is simply wrong. It does not mask a source that tells each computer something different.</p>
+
+        <h2>One weak pulse, two readings</h2>
+        <p>FA2 passed sensor readings to all four computers over a shared bus, as pulses: high for a one, low for a zero. A failing diode left one pulse halfway, right on the line between the two. Tiny differences between receivers decided it: one computer read a one, the others read a zero. Each reported honestly what it saw, so the vote removed an honest computer, and as the box kept failing, more honest computers followed. NASA researchers who studied the event wrote that the voting "would have masked many faults, but not Byzantine faults".</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Be the lying box</h2>
+            <p>You are FA2. Click a wire to change the bit you send that computer. Under the shuttle's 2008 vote, the computers compare answers and the odd one out loses. Switch to "relay, then vote": every computer first tells the others what it heard, then votes on the full list.</p>
+          </div>
+          <div class="lab" data-lab="byz">
+            <div class="lab-top">
+              <span class="lab-title">Four computers, one box</span>
+              <div class="seg" role="group" aria-label="How they vote">
+                <button type="button" data-mode="compare" aria-pressed="true">Compare answers (2008)</button>
+                <button type="button" data-mode="relay" aria-pressed="false">Relay, then vote</button>
+              </div>
+            </div>
+            <div class="byz-stage">
+              <div class="byz-gpcs">
+                <div class="byz-gpc" data-gpc="1"><span class="gpc-name">GPC 1</span><span class="gpc-val">0</span><span class="gpc-list"></span><span class="gpc-state">in the vote</span></div>
+                <div class="byz-gpc" data-gpc="2"><span class="gpc-name">GPC 2</span><span class="gpc-val">0</span><span class="gpc-list"></span><span class="gpc-state">in the vote</span></div>
+                <div class="byz-gpc" data-gpc="3"><span class="gpc-name">GPC 3</span><span class="gpc-val">0</span><span class="gpc-list"></span><span class="gpc-state">in the vote</span></div>
+                <div class="byz-gpc" data-gpc="4"><span class="gpc-name">GPC 4</span><span class="gpc-val">1</span><span class="gpc-list"></span><span class="gpc-state">in the vote</span></div>
+              </div>
+              <div class="byz-wires" role="group" aria-label="What the box sends each computer">
+                <button type="button" data-wire="1">0</button>
+                <button type="button" data-wire="2">0</button>
+                <button type="button" data-wire="3">0</button>
+                <button type="button" data-wire="4">1</button>
+              </div>
+              <div class="byz-box">MDM FA2</div>
+              <p class="byz-tally" data-out="tally">4/4 in the vote</p>
+              <p class="byz-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls">
+              <div class="seg" role="group" aria-label="Presets">
+                <button type="button" data-preset="0001">STS-124: GPC 4 hears a 1</button>
+                <button type="button" data-preset="0101">Two and two</button>
+                <button type="button" data-preset="0000">An honest box</button>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">A teaching model, not a simulation of the shuttle's software: one bit per computer, honest computers, and a tie in "relay, then vote" goes to a fixed default (0). The real event took GPCs out one at a time over several seconds.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>The fifth computer</h2>
+        <p>The shuttle carried a fifth GPC running different software, the Backup Flight System, kept as insurance against a bug in the primary software that would hit all four at once. On the first shuttle launch, STS-1, the backup refused to sync with the primaries about 20 minutes before liftoff. A change made about a year earlier had left a 1-in-67 timing window that put one cycle of processing late. The countdown was stopped on 10 April 1981, and Columbia flew on 12 April.</p>
+
+        <h2>The Byzantine Generals Problem</h2>
+        <p>In 1982 Leslie Lamport, Robert Shostak and Marshall Pease framed the problem as generals who must agree to attack or retreat while some of them may be traitors. With plain messages, three generals cannot survive one traitor: a loyal general can't tell a lying commander from a lying peer. Their rule: to survive <strong>m</strong> traitors you need at least <strong>3m+1</strong> generals, and an algorithm that relays what each one heard before anyone votes. With unforgeable signed messages, any number works. The same "fewer than a third may lie" bound runs Byzantine fault tolerant systems today, such as CometBFT.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Read the paper.</strong> Lamport, Shostak and Pease's 1982 paper is short and readable; section 1 has the generals.</li>
+          <li><strong>Try 2-and-2 in the lab.</strong> Comparing answers leaves no majority at all. Relaying first still gives four computers the same decision.</li>
+          <li><strong>A question to chase:</strong> has a "majority vote" ever got it wrong where you work, because everyone was told something different?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://ntrs.nasa.gov/api/citations/20090025485/downloads/20090025485.pdf" rel="noopener" target="_blank">Goodloe, Bushnell, Păsăreanu &amp; Miner, NASA NTRS 20090025485</a><span class="why">The STS-124 FA2 event: GPCs 4, 2 and 3 removed, FA2 replaced; "not Byzantine faults".</span></li>
+          <li><a href="https://lamport.azurewebsites.net/pubs/byz.pdf" rel="noopener" target="_blank">Lamport, Shostak &amp; Pease, "The Byzantine Generals Problem", ACM TOPLAS, 1982</a><span class="why">The generals, 3m+1, oral and signed messages.</span></li>
+          <li><a href="https://www.nasa.gov/wp-content/uploads/static/history/computers/Ch4-4.html" rel="noopener" target="_blank">Tomayko, Computers in Spaceflight (NASA), ch. 4</a><span class="why">Sync waits, the sumword, three miscompares, actuator voting, the backup computer.</span></li>
+          <li><a href="https://klabs.org/mapld06/abstracts/105_garman_a.html" rel="noopener" target="_blank">Garman, "STS-1 Failure to Sync" (MAPLD 2006)</a><span class="why">The 1-in-67 timing window and the stopped countdown.</span></li>
+          <li><a href="https://www.nasa.gov/centers/marshall/history/this-week-in-nasa-history-first-space-shuttle-mission-sts-1-launches-april-12-1981.html" rel="noopener" target="_blank">NASA, STS-1 launches, 12 April 1981</a><span class="why">The 10 April scrub and the 12 April launch.</span></li>
+          <li><a href="https://www3.nasa.gov/centers/kennedy/pdf/272772main_STS-124-web.pdf" rel="noopener" target="_blank">NASA KSC, STS-124 fact sheet</a><span class="why">Discovery's launch on 31 May 2008.</span></li>
+          <li><a href="https://docs.cosmos.network/cometbft/next/docs/introduction/intro" rel="noopener" target="_blank">CometBFT documentation</a><span class="why">Tolerates fewer than a third of machines failing, including by lying.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>Three computers voted out</h3>
+            <p>Four computers fly the space shuttle, and they vote on everything they read. Before a launch in May 2008, computer four was suddenly outvoted, and switched off. Three seconds later, computer two. Then computer three. Three of the four were shut down. And none of them was broken. The culprit never got a vote. One cracked diode, telling each computer a different story. It's called a Byzantine fault. Let's watch how it tricked the vote.</p>
+            <h3>Why they vote</h3>
+            <p>The shuttle carries four identical computers, called GPCs, running the same software at the same time. Again and again, they compare their answers. Every time they read or send data, they signal each other, and wait up to four milliseconds for the rest to catch up. About six times a second, they also swap a short summary of their outputs, called a sumword. Say a chip in computer three goes bad, and it answers seven, where the others say five. Three mismatches in a row, and the others declare computer three failed. The crew then switches it off by hand. Even before that, its commands can't steer. Every actuator is built four times over, and the good computers physically outvote the bad one. Majority voting is very good at catching a broken computer, as long as the broken one is the one that disagrees. But in 2008, healthy computers lost the vote. How can a working computer disagree? Take a guess. It wasn't the computers. It was what they were listening to.</p>
+            <h3>The data box</h3>
+            <p>The computers don't read the shuttle's sensors directly. Data boxes called MDMs collect the readings, and send them down a shared wire. This one is called FA2. Its data travels as pulses. High for a one, low for a zero. Inside FA2, a diode cracked. Some of its pulses came out weak, landing right on the line between a one and a zero. On the edge, tiny differences decide it. Computer four read a one. The other three read a zero. So computer four disagreed, and the vote threw it out. It was reporting exactly what it saw. Three seconds later, the same thing happened to computer two. Then computer three ran a self-test on FA2, and that took it out of the vote too. Only computer one was left. The vote kept removing healthy computers. It never once suspected the box. One part, telling different listeners different stories. That's a Byzantine fault. If you like watching one tiny part break something huge, subscribe. There's a new one every few days.</p>
+            <h3>The fifth computer</h3>
+            <p>There's a fifth computer on board. It runs a separate backup program, a no-frills version just for launch and landing. Why? Four computers with identical software share one weakness. One bug in that software would hit all four at once, and they'd agree perfectly, on the wrong answer. And on the very first shuttle launch, which of the five caused the trouble? Take a guess. April 1981, the first flight, STS-1. About twenty minutes before liftoff, the backup was switched on, and it refused to sync with the other four. A small change, made a year earlier, had left a timing window. Power up at the wrong moment, a one in sixty-seven chance, and one cycle ran late. The countdown was stopped. Two days later, they simply powered everything up again, and Columbia flew. So getting computers to agree was hard from the very first flight.</p>
+            <h3>The generals</h3>
+            <p>A year later, in 1982, Leslie Lamport and two colleagues wrote the problem down, as a puzzle about generals. Generals surround a city. They must all attack, or all retreat. They talk only through messengers, and some of them may be traitors. Take three generals, and let the commander be the traitor. He tells A to attack, and tells B to retreat. B passes on what it heard: retreat. Now A holds two different orders. But if B were the traitor instead, A would hear exactly the same two messages. A can't tell who's lying. With three generals and one traitor, no rule can guarantee they agree. So how many generals do you need, to survive one traitor? Guess before I show you. Four. The rule is three times the traitors, plus one. Watch why four is enough. The commander is loyal, and tells all three: attack. Then everyone passes on what they heard. C is the traitor, so C says retreat. A now holds attack, attack, retreat. Two against one, so A attacks. B does the same. Whatever the traitor says, it gets outvoted. Two traitors need seven. Three need ten. More than two thirds must be honest.</p>
+            <h3>Relay, then vote</h3>
+            <p>Now, the trick. More computers aren't enough. They also need one extra step before the vote. Round one: the box sends its value. Computer four gets a one, the others get a zero. Round two: every computer tells every other one what it heard. Nobody votes yet. Now each computer holds the same list: zero, zero, zero, one. So they all vote zero, together. Nobody is voted out. And the odd one out is finally the box. The shuttle had four computers: exactly enough for one liar. But they compared their answers, never what they had heard. A NASA study of the event said it plainly: this vote would catch many faults, but not Byzantine ones. You can play the lying box yourself at outoflimit.com. Send each computer a different value, and watch the vote. FA2 was swapped for a new box, and Discovery launched on May 31st.</p>
+            <h3>The rule today</h3>
+            <p>Lamport's paper had a second answer. If every order carries a signature nobody can forge, a traitor can't change what it passes on. With signed orders, even three generals are enough. Since then, NASA researchers have argued that flight computers must be tested for exactly this kind of fault. And blockchains built to survive liars use the same rule: fewer than a third of the machines may lie. Three good computers lost their vote, for telling the truth about what they heard.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The Ariane 5 explosion: a flight computer that trusted a number too big for 16 bits.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/ariane-5/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
