@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why Chips Can't Get Smaller: Nothing in a 3nm Chip Is 3nm — outoflimit</title>
+    <meta name="description" content="Your phone's chip is sold as 3 nanometres, but its switches are about 16 nm long: some seventy silicon atoms. Why the names stopped matching, how quantum tunnelling ended the free ride, and where the industry's own roadmap says shrinking stops. Look up any chip name in atoms." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/chip-shrink/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="Nothing in Your 3nm Chip Is 3nm. Why Chips Can't Shrink" />
+    <meta property="og:description" content="The switch inside the newest chips is about sixty atoms long. Count any chip name in atoms in the interactive lab." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/chip-shrink/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/chip-shrink.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Nothing in Your 3nm Chip Is 3nm. Why Chips Can't Shrink",
+        "description": "Your phone's chip is sold as 3 nanometres, but nothing inside it is 3 nanometres. The real gate length in atoms, Dennard scaling, the power wall and quantum tunnelling, high-k, FinFET, nanosheets and EUV, the smallest transistors ever built, and the roadmap's 12 nm floor.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/chip-shrink.jpg"],
+        "uploadDate": "2026-12-14T17:30:00+05:30",
+        "duration": "PT6M58S",
+        "embedUrl": "https://www.youtube.com/embed/VIDEO_ID",
+        "contentUrl": "https://www.youtube.com/watch?v=VIDEO_ID",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/chipshrink-BTRHW0ya.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-CAwnA0g3.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-C3B5AZon.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Limits</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">Nothing in Your 3nm Chip Is 3nm. Why Chips Can't Shrink</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-14T12:00:00Z" data-before="Out Mon 14 Dec · 5:30 PM IST" data-after="14 Dec 2026">14 Dec 2026</span></span>
+            <span class="chip">6:58</span>
+            <span class="chip">Limits</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="VIDEO_ID" data-yt-release="2026-12-14T12:00:00Z"
+             data-soon-text="Out Mon 14 Dec · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="Nothing in Your 3nm Chip Is 3nm. Why Chips Can't Shrink">
+          <img src="/img/chip-shrink.jpg" width="1280" height="720" alt="Video thumbnail: a blue lattice of silicon atoms with one orange electron tunnelling through a dark barrier, and the words 60 ATOMS LEFT" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">The chip in the iPhone 15 Pro was billed as the industry's first <strong>3-nanometre</strong> chip. But nothing inside it measures 3 nanometres. For that class of chip, the industry's own roadmap puts the gate, the part that does the switching, at about <strong>16 nm</strong> long. In silicon atoms, which sit 0.235 nm apart, that's about seventy. The newest 2 nm class has a 14 nm gate: <strong>about sixty atoms</strong>. Make the switch much smaller, and electrons stop obeying it.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-14T12:00:00Z" data-soon-text="Chapter links open on YouTube from Mon 14 Dec, 5:30 PM IST, when the video goes live.">
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>Why chips can't get smaller: 60 atoms left</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=24s" target="_blank" rel="noopener"><time>0:24</time>Why 3nm isn't 3 nanometres</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=86s" target="_blank" rel="noopener"><time>1:26</time>How a transistor works, cut open</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=117s" target="_blank" rel="noopener"><time>1:57</time>Moore's law and Dennard scaling</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=150s" target="_blank" rel="noopener"><time>2:30</time>The power wall: Intel's 2001 warning</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=183s" target="_blank" rel="noopener"><time>3:03</time>Quantum tunnelling and the 4 GHz wall</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=275s" target="_blank" rel="noopener"><time>4:35</time>High-k, FinFET, nanosheets and EUV</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=332s" target="_blank" rel="noopener"><time>5:32</time>The smallest transistor ever built</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=395s" target="_blank" rel="noopener"><time>6:35</time>5 ångström names vs a 12 nm gate</a></li>
+        </ol>
+
+        <h2>Why 3nm isn't 3 nanometres</h2>
+        <p>The name started as a real size. Intel's first microprocessor, the 4004 of 1971, had lines <strong>10,000 nm</strong> wide and 2,300 transistors. For decades the name followed the size. Then the name kept shrinking and the real size fell behind. For today's "3 nm" class the roadmap lists a 16 nm gate, gates 48 nm apart and the tightest wires 24 nm apart. Not one of them is three. The chair of that roadmap, Paolo Gargini, said the node number had "absolutely no meaning".</p>
+
+        <h2>Five atoms of wall</h2>
+        <p>A transistor is a switch: a voltage on the gate opens a path for electrons from source to drain, and taking it away closes it. The gate is cut off from the channel by a thin insulator, which has to block electrons completely while staying thin enough for the gate's pull to reach through. For thirty years, Dennard scaling made shrinking a free ride: smaller switches at a lower voltage, with no more heat per square millimetre. Then the voltage stopped dropping, and the insulator got thin. By 2002, Intel's 90 nm transistors had one just <strong>five atomic layers</strong> (1.2 nm) thick, and electrons began to tunnel straight through it. Chips leaked current even while doing nothing, clock speeds stalled at around 3 to 5 GHz, and the industry turned to multiple cores.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Look up any chip name in atoms</h2>
+            <p>Pick a name and compare what it says (orange) with the real gate length the roadmap lists (blue), both counted in silicon atoms. Or type any length to see how many atoms fit across it.</p>
+          </div>
+          <div class="lab" data-lab="chipatoms">
+            <div class="lab-top">
+              <span class="lab-title">Name vs real size</span>
+              <div class="seg" role="group" aria-label="Chip names" data-out="presets"></div>
+            </div>
+            <div class="atoms-stage">
+              <div class="bits-label"><span data-out="name-label">what the name says</span></div>
+              <div class="atom-row" data-out="row-name" role="img" aria-label="Silicon atoms across the size the name says"></div>
+              <div data-out="gate-wrap">
+                <div class="bits-label"><span data-out="gate-label">the real gate</span></div>
+                <div class="atom-row" data-out="row-gate" role="img" aria-label="Silicon atoms across the real gate"></div>
+              </div>
+              <div class="atoms-read">
+                <div class="stat nm"><b data-out="name-atoms">—</b><span>atoms in the name</span></div>
+                <div class="stat gt"><b data-out="gate-atoms">—</b><span>atoms in the real gate</span></div>
+                <div class="stat rt"><b data-out="ratio">—</b><span data-out="ratio-label">gate length ÷ name</span></div>
+              </div>
+              <p class="clock-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls">
+              <div>
+                <label class="lab-label" for="ca-len">Or type any length</label>
+                <input id="ca-len" class="num-input" type="text" placeholder="e.g. 3nm, 5 Å, 10 µm" autocomplete="off" spellcheck="false" data-input="length" />
+              </div>
+              <p class="muted" style="font-size:0.85rem;margin:0;align-self:end">One silicon atom to the next: <b style="font-family:var(--mono);color:var(--text)">0.235 nm</b>. Counts are rounded: "about sixty", not an exact census.</p>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">Gate lengths are the IRDS 2023 roadmap's figures for each class of chip (16 nm in 2023, 14 nm in 2025, 12 nm from 2028 to 2037), not measurements of any one company's chip. For the ångström names the lab uses the number in the name (10 Å = 1 nm). Atom spacing from the silicon lattice constant (NIST).</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>The fixes that changed the shape, not the length</h2>
+        <p>In 2007 Intel swapped the old insulator for one based on hafnium: physically thicker, so it leaks far less, yet the gate still works through it. Then the channel stood up into a thin fin with the gate wrapped over it on three sides (FinFET). The newest chips use a stack of thin sheets with the gate all around each one: TSMC's 2 nm process, its first with nanosheets, went into volume production at the end of 2025. And ASML's High-NA EUV machines print features down to 8 nm. Every one of these tricks changes the switch's shape. None of them makes it much shorter.</p>
+
+        <h2>The smallest switches ever built, and the floor</h2>
+        <p>In 2012 a team at the University of New South Wales made a working transistor from <strong>one phosphorus atom</strong> in silicon, at liquid-helium temperatures. In 2016 Berkeley Lab built one with a <strong>1 nm gate</strong>, from a carbon nanotube and molybdenum disulfide: a proof of concept. The industry's roadmap is blunter: the gate goes from 16 nm to 14, stops at <strong>12 nm (about 51 atoms) in 2028</strong>, and stays there until at least 2037. There are "no solutions left" to lower the voltage, and after 2031 "no room for 2D geometry scaling", so chips will grow upward, stacking transistors in two and then four tiers. Meanwhile the names keep shrinking: 10 ångström, 7, 5. Five ångström is half a nanometre, about two atoms. The switch underneath stays at fifty.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Open the roadmap yourself.</strong> The IRDS More Moore tables (linked below) list gate length, pitches and supply voltage for every class from 2023 to 2037.</li>
+          <li><strong>See the clock-speed wall in the data.</strong> Karl Rupp's open microprocessor data plots 50 years of clock speeds and transistor counts.</li>
+          <li><strong>A question to chase:</strong> what number did you pick at the start of the video, how many atoms across can the smallest working switch be?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://irds.ieee.org/images/files/pdf/2023/2023IRDS_MM_Tables.xlsx" rel="noopener" target="_blank">IRDS 2023, More Moore tables (MM01 - Logic)</a><span class="why">Gate lengths 16, 14 and 12 nm, pitches, and the "10 Å", "7 Å", "5 Å" labels.</span></li>
+          <li><a href="https://irds.ieee.org/images/files/pdf/2023/2023IRDS_MM.pdf" rel="noopener" target="_blank">IRDS 2023, More Moore chapter</a><span class="why">"No solutions left" for the voltage; "no room for 2D geometry scaling" after 2031; the stacking path.</span></li>
+          <li><a href="https://spectrum.ieee.org/a-better-way-to-measure-progress-in-semiconductors" rel="noopener" target="_blank">IEEE Spectrum, "A Better Way to Measure Progress in Semiconductors" (Jul 2020)</a><span class="why">Paolo Gargini: the node number has "absolutely no meaning".</span></li>
+          <li><a href="https://physics.nist.gov/cgi-bin/cuu/Value?asil" rel="noopener" target="_blank">NIST CODATA, lattice parameter of silicon</a><span class="why">0.543102 nm, so neighbouring atoms sit 0.235 nm apart.</span></li>
+          <li><a href="https://www.intel.com/pressroom/archive/releases/2002/20020813tech.htm" rel="noopener" target="_blank">Intel press release, 90 nm technology (Aug 2002)</a><span class="why">A gate insulator "only five atomic layers thick (1.2 nm)".</span></li>
+          <li><a href="https://www.computerworld.com/article/1707877/intel-shelves-plans-for-4-ghz-pentium-4.html" rel="noopener" target="_blank">Computerworld, Intel shelves the 4 GHz Pentium 4 (Oct 2004)</a><span class="why">The cancelled 4 GHz chip, and Intel's "no technical or thermal limitations".</span></li>
+          <li><a href="https://github.com/karlrupp/microprocessor-trend-data" rel="noopener" target="_blank">Karl Rupp, microprocessor trend data (CC BY 4.0)</a><span class="why">The clock-speed data plotted in the video.</span></li>
+          <li><a href="https://www.intc.com/news-events/press-releases/detail/1065/intels-transistor-technology-breakthrough-represents" rel="noopener" target="_blank">Intel, high-k metal gate (Jan 2007)</a><span class="why">The hafnium insulator, and Gordon Moore's "biggest change" quote.</span></li>
+          <li><a href="https://newscenter.lbl.gov/2016/10/06/smallest-transistor-1-nm-gate/" rel="noopener" target="_blank">Berkeley Lab, a transistor with a 1 nm gate (Oct 2016)</a><span class="why">MoS2 channel, carbon-nanotube gate, "a proof of concept".</span></li>
+          <li><a href="https://spectrum.ieee.org/a-singleatom-transistor-2650257921" rel="noopener" target="_blank">IEEE Spectrum, a single-atom transistor (2012)</a><span class="why">UNSW's one-phosphorus-atom transistor, at liquid-helium temperatures.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>Sixty atoms left</h3>
+            <p>Sixty atoms. That's how long the switch is, inside the newest chips. Your phone's chip is sold as three nanometres. But nothing inside it is three nanometres. Make that switch much smaller, and electrons stop obeying it. They walk straight through the wall. So how small can a switch get? How many atoms across is the smallest one that works? Pick a number. We'll get there through a chip that ran too hot, a CEO on his knees, and switches stacked on top of each other.</p>
+            <h3>Why 3nm isn't 3 nanometres</h3>
+            <p>In September 2023, the chip in the iPhone 15 Pro was billed as the industry's first three-nanometre chip, with nineteen billion transistors. So you'd expect something in there to measure three nanometres. The industry's own roadmap says otherwise. For the three-nanometre class, the gate, the part that does the switching, is about sixteen nanometres long. The gates sit forty-eight apart. The tightest wires, twenty-four. Not one of them is three. The chair of that roadmap, Paolo Gargini, said the node number had absolutely no meaning. It started as a real size. In 1971, Intel's first microprocessor had lines ten thousand nanometres wide, and two thousand three hundred transistors. For decades, the name followed the size. Then the name kept shrinking, and the real size fell behind. So let's measure in something nobody can rename: atoms. In silicon, neighbouring atoms sit about a quarter of a nanometre apart. A sixteen-nanometre gate is about seventy atoms across. The newest, two-nanometre class has a fourteen-nanometre gate: about sixty. Sixty atoms. That's all the room left to work with.</p>
+            <h3>A transistor, cut open</h3>
+            <p>Here's that switch, cut open. Electrons want to flow from one side, the source, to the other, the drain. Between them, above the channel, sits the gate, cut off from it by a thin insulating layer. Put a voltage on the gate, and a path opens underneath. Current flows. That's a one. Take the voltage away, and the path closes. That's a zero. The phone chip we just saw has nineteen billion of these, flipping on and off. And that insulator is the hard part. It has to block electrons completely, while staying thin enough for the gate's pull to reach the channel below.</p>
+            <h3>Moore's law and Dennard scaling</h3>
+            <p>In 1965, Gordon Moore noticed the number of parts on a chip was doubling every year. In 1975, he revised it to every two years. Then in 1974, Robert Dennard at IBM showed why shrinking was a free ride. Shrink a transistor, lower its voltage to match, and the power in each square millimetre stays the same. Cut each side by about thirty percent, and a transistor takes half the room. Twice as many fit, and the chip runs no hotter. So every few years, chips got more switches and faster clocks, almost for free. Clock speeds climbed for thirty years.</p>
+            <h3>The power wall</h3>
+            <p>In February 2001, Intel's chief technology officer, Pat Gelsinger, stood up at the ISSCC chip conference with a warning. If chips kept heating up the way they were, he said, their power density would pass a hot plate, then a nuclear reactor, then a rocket nozzle, and then the surface of the sun. His words: no one wants to carry a nuclear reactor in their laptop onto a plane. But Dennard's rule said shrinking shouldn't make chips hotter. So where was the heat coming from? Take a guess.</p>
+            <h3>Quantum tunnelling and the 4 GHz wall</h3>
+            <p>Two things broke the rule. The voltage couldn't keep dropping. And the insulator under the gate got so thin, it began to leak. By August 2002, Intel's ninety-nanometre transistors had an insulator just five atomic layers thick. One point two nanometres. Five atoms of wall. What do you think an electron does with that? Some of them simply turn up on the other side. An electron isn't a hard little ball. It behaves partly like a wave, and a thin enough wall can't hold all of it. That's quantum tunnelling. The thinner the wall, the faster that leak grows. So the switch is never fully off. It leaks current even while it does nothing. By the mid two-thousands, reportedly up to half of a chip's power was leaking away, as heat. In February 2004, Intel's new Pentium 4, code-named Prescott, arrived. The fastest ones could draw up to a hundred and fifteen watts. Reviewers blamed much of that heat on leakage. In May 2004, Intel cancelled Tejas, the chip meant to replace it, to focus on dual-core chips instead. In October, it shelved the promised four-gigahertz Pentium 4. Intel said there were no technical or thermal limitations. That same month, CEO Craig Barrett got down on his knees on stage, in front of thousands of IT managers, and asked for forgiveness. Intel's official line was market priorities. But the clock chart tells its own story. After thirty years of climbing, clock speeds stopped at around three to five gigahertz, and stayed there. In March 2005, Herb Sutter summed it up in an article called The Free Lunch Is Over. Heat, power and leakage had stalled the clock, so software would have to go parallel. That's why your laptop has many cores, instead of one very fast one. If you like finding out where your tech hits its limits, subscribe. There's a new story every few days.</p>
+            <h3>High-k, FinFET, nanosheets and EUV</h3>
+            <p>Engineers didn't give up. In January 2007, Intel swapped the old insulator for one based on hafnium. It's physically thicker, yet the gate still works through it, and Intel said it cut leakage more than tenfold. Gordon Moore called it the biggest change in transistor technology since the late nineteen-sixties. Next, the channel stood up. Instead of a flat strip, it became a thin fin, with the gate wrapped over it on three sides. The newest chips go further. The channel is a stack of thin sheets, and the gate surrounds every one of them. TSMC's two-nanometre process, its first with nanosheets, went into volume production at the end of 2025: a little faster than its three-nanometre chips, or about a quarter less power. And to print details this fine, ASML's newest machines use extreme ultraviolet light, sharp enough for features eight nanometres across. You can look up the real size behind any chip's name, in atoms, at outoflimit.com. But every one of these tricks changes the switch's shape. None of them makes it much shorter.</p>
+            <h3>The smallest transistor ever built</h3>
+            <p>So how small can a switch possibly be? Remember the number you picked at the start. In 2012, a team at the University of New South Wales built a working transistor from one single phosphorus atom, placed in silicon. One atom. But it only works at liquid-helium temperatures, a few degrees above absolute zero. In 2016, Berkeley Lab built a transistor with a gate just one nanometre long, from a carbon nanotube and a material called molybdenum disulfide. Its lead researcher called it a proof of concept. Both switches can be built, one at a time, in a lab. The industry roadmap is blunt. The gate goes from sixteen nanometres to fourteen, then stops at twelve in 2028, and stays there until at least 2037. Twelve nanometres is about fifty atoms. That's the floor. The voltage is stuck too. The roadmap says there are no solutions left to lower it, and that after 2031, there's no room left to shrink flat. So chips will grow upward. First, the two kinds of transistor stacked on top of each other, around 2031. Then two tiers, then four. Progress keeps going. It just stops coming from shrinking.</p>
+            <h3>Names vs atoms</h3>
+            <p>Meanwhile, the names on the roadmap keep shrinking. Ten ångström. Seven. Five. Five ångström is half a nanometre: about two atoms. The name is heading for two atoms. The switch underneath stays at fifty.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The speed limit no computer can ever break: how energy caps the top speed of anything that computes.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/computer-speed-limit/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
