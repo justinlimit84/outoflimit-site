@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Can a Quantum Computer Break RSA? Your Old Messages Aren't Safe — outoflimit</title>
+    <meta name="description" content="Can a quantum computer break RSA, the lock behind your bank app? Not today. But messages copied now can be opened later, and the qubits it would take keep falling: 20 million in 2019, under a million in 2025. Try Shor's rhythm trick yourself." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/quantum-rsa/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="Your Bank's Lock Is Safe. Your Old Messages Aren't." />
+    <meta property="og:description" content="Shor's algorithm worked by hand on the number 33, a real plan for breaking RSA-2048, and the new lock already in your browser. Find the rhythm yourself in the interactive lab." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/quantum-rsa/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/quantum-rsa.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Your Bank's Lock Is Safe. Your Old Messages Aren't.",
+        "description": "Can a quantum computer break RSA? Shor's algorithm worked by hand on 33, what a real RSA-2048 attack would need (about 900,000 physical qubits for about five days, Gidney 2025), harvest now decrypt later, NIST's 2030 and 2035 dates, and how ML-KEM hides a key in a noisy lattice.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/quantum-rsa.jpg"],
+        "uploadDate": "2026-12-17T17:30:00+05:30",
+        "duration": "PT9M39S",
+        "embedUrl": "https://www.youtube.com/embed/xwkVAcBsdAs",
+        "contentUrl": "https://www.youtube.com/watch?v=xwkVAcBsdAs",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/quantumrsa-wTWXHVaT.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-b55FGmTW.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-CmvS1Agl.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Secrets</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">Your Bank's Lock Is Safe. Your Old Messages Aren't.</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-17T12:00:00Z" data-before="Out Thu 17 Dec · 5:30 PM IST" data-after="17 Dec 2026">17 Dec 2026</span></span>
+            <span class="chip">9:39</span>
+            <span class="chip">Secrets</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="xwkVAcBsdAs" data-yt-release="2026-12-17T12:00:00Z"
+             data-soon-text="Coming soon — tap to subscribe and get notified"
+             data-title="Your Bank's Lock Is Safe. Your Old Messages Aren't.">
+          <img src="/img/quantum-rsa.jpg" width="1280" height="720" alt="Video thumbnail: a glowing blue padlock standing on a sealed envelope, an orange crack running down its face, and the words OPEN LATER" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">On 2 December 2026, three US security agencies said companies had found something that affects the security of some encryption in use right now. So can a quantum computer break RSA, the lock behind your bank app? <strong>Not today.</strong> The same statement says there's no immediate, widespread threat. But anything sealed with RSA today can be copied, stored, and opened years from now, and the number of qubits it would take keeps falling: <strong>20 million in 2019, under a million in 2025</strong>.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2099-01-01T00:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>Can a quantum computer break RSA?</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=45s" target="_blank" rel="noopener"><time>0:45</time>How RSA encryption works: easy to seal, hard to undo</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=145s" target="_blank" rel="noopener"><time>2:25</time>Shor's algorithm explained on the number 33</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=240s" target="_blank" rel="noopener"><time>4:00</time>How many qubits to break RSA-2048?</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=298s" target="_blank" rel="noopener"><time>4:58</time>Inside a real RSA-2048 attack plan (Gidney 2025)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=372s" target="_blank" rel="noopener"><time>6:12</time>Qubit estimates vs real quantum hardware</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=410s" target="_blank" rel="noopener"><time>6:50</time>Harvest now, decrypt later: NIST's 2030/2035 dates</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=490s" target="_blank" rel="noopener"><time>8:10</time>ML-KEM: how the post-quantum lock works</a></li>
+          <li><a href="https://www.youtube.com/watch?v=xwkVAcBsdAs&amp;t=547s" target="_blank" rel="noopener"><time>9:07</time>The same message, sealed with both locks</a></li>
+        </ol>
+
+        <h2>Easy to seal, hard to undo</h2>
+        <p>RSA, named after Rivest, Shamir and Adleman (1977), rests on one lopsided fact: multiplying two primes is instant, and going back from the answer to the primes is brutally slow. A real RSA key is 2,048 bits, a number 617 digits long. The biggest RSA number ever split on ordinary computers, RSA-250 (829 bits) in 2020, took the equivalent of <strong>2,700 years of computer-core time</strong>. NIST rates a 2,048-bit key at 112 bits of strength: about 2<sup>112</sup> steps for the best known attack. No classical computer is in that game.</p>
+
+        <h2>Shor's trick: listen for a rhythm</h2>
+        <p>In 1994 Peter Shor, at AT&amp;T's research lab, showed how a quantum computer could make that time collapse. The trick doesn't attack the primes head on. Pick a number, say 7, keep multiplying by it and keep only the remainder after dividing by 33: 7, 16, 13, 25, 10, 4, 28, 31, 19, and then 1. The pattern repeats every <strong>10</strong> steps. Go half way round and you land on 10. One less and one more, 9 and 11, share 3 and 11 with 33: the lock is open. For a 617-digit key the rhythm is far too long to count by hand or by any ordinary computer. That one step is what a quantum computer does differently: it arranges the sequence as waves so the wrong rhythms cancel out, and measuring gives a strong hint of the right one. Everything else is ordinary arithmetic.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Find the rhythm yourself</h2>
+            <p>Pick a number N to split and a starting number a. The lab keeps multiplying by a and keeping the remainder after N until it gets back to 1. That count is the rhythm, the one step a quantum computer would do for you. Then it goes half way, takes one less and one more, and reads off the shared factors.</p>
+          </div>
+          <div class="lab" data-lab="rhythm">
+            <div class="lab-top">
+              <span class="lab-title">Shor by hand</span>
+              <div class="seg" role="group" aria-label="Examples" data-out="presets"></div>
+            </div>
+            <div class="atoms-stage">
+              <ol class="rhythm-steps" aria-label="Steps">
+                <li data-step>pick a</li><li data-step>find the rhythm</li><li data-step>go half way</li><li data-step>±1</li><li data-step>shared factor</li>
+              </ol>
+              <div class="bits-label"><span data-out="row-label"></span></div>
+              <div class="rhythm-row" data-out="row" aria-live="polite"></div>
+              <div class="rhythm-read">
+                <div class="stat"><b data-out="r">—</b><span>the rhythm (steps back to 1)</span></div>
+                <div class="stat hf"><b data-out="half">—</b><span>half way round</span></div>
+                <div class="stat sp"><b data-out="split">—</b><span>the split</span></div>
+              </div>
+              <p class="clock-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls two">
+              <div>
+                <label class="lab-label" for="rh-n">Number to split (N)</label>
+                <input id="rh-n" class="num-input" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" data-input="n" />
+              </div>
+              <div>
+                <label class="lab-label" for="rh-a">Starting number (a)</label>
+                <input id="rh-a" class="num-input" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" data-input="a" />
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">Some starting numbers fail: an odd rhythm has no half way, and landing on N − 1 half way gives nothing new. Shor's algorithm then just picks another a. N up to 1,000,000, so the rhythm stays short enough to list; a real key's rhythm would have hundreds of digits.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>What breaking RSA-2048 would really take</h2>
+        <p>In May 2025, Craig Gidney's plan cut the estimate to <strong>897,864 physical qubits</strong>, rounded up to a million, running for just under five days, rounded up to a week. The maths needs about 1,400 working qubits; the rest keep them alive, because each operation is assumed to go wrong about one time in a thousand. One attempt takes about 12 hours, and it needs about nine of them. A 2026 preprint using a different kind of error-correcting code claims under 100,000. The biggest chips have about a thousand qubits (IBM's Condor, 1,121, in 2023), so the gap is still a hundred to a thousand times. Nobody knows when the lines meet.</p>
+
+        <h2>Harvest now, decrypt later</h2>
+        <p>That's why the switch is happening now. Traffic copied today can be opened once the machine exists, and some secrets still matter in ten years. NIST's IR 8547 deprecates RSA and its cousins after <strong>2030</strong> and disallows them after <strong>2035</strong>. The replacement, ML-KEM (FIPS 203, August 2024), hides the key in a noisy lattice where no rhythm has been found for Shor's trick to catch. Chrome and Firefox already mix it into the key exchange next to the old method, so an attacker would have to break both. Cloudflare said on 3 December 2026 that 73% of the human traffic reaching it was already protected this way.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Check your own connection.</strong> In Chrome, open the developer tools' Security tab on any HTTPS site: a key exchange named X25519MLKEM768 means the post-quantum layer is on.</li>
+          <li><strong>Read the plan itself.</strong> Gidney's paper (linked below) lays out the machine region by region: cold storage, hot storage and six magic-state factories.</li>
+          <li><strong>A question to chase:</strong> which of the things you sent this year would you still want private in 2035?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" rel="noopener" target="_blank">ONCD, NSA and CISA joint statement (2 Dec 2026)</a><span class="why">Discoveries that "impact the security of some cryptography currently in use", with no "immediate and widespread threat".</span></li>
+          <li><a href="https://arxiv.org/abs/2505.15917" rel="noopener" target="_blank">C. Gidney, "How to factor 2048 bit RSA integers with less than a million noisy qubits" (May 2025)</a><span class="why">897,864 physical qubits, 12-hour shots, about nine of them, under five days; the 2019 estimate of 20 million.</span></li>
+          <li><a href="https://arxiv.org/abs/2602.11457" rel="noopener" target="_blank">Webster et al., the Pinnacle architecture (preprint, 2026)</a><span class="why">Under 100,000 physical qubits with quantum LDPC codes.</span></li>
+          <li><a href="https://arxiv.org/abs/quant-ph/9508027" rel="noopener" target="_blank">P. W. Shor, "Polynomial-Time Algorithms for Prime Factorization…" (FOCS 1994)</a><span class="why">The algorithm itself.</span></li>
+          <li><a href="https://jacobs.ucsd.edu/news/release/2991" rel="noopener" target="_blank">UC San Diego, RSA-250 factored (Mar 2020)</a><span class="why">829 bits, about 2,700 core-years.</span></li>
+          <li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf" rel="noopener" target="_blank">NIST SP 800-57 Part 1 Rev. 5, Table 2</a><span class="why">RSA-2048 rated at 112 bits of security strength.</span></li>
+          <li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" rel="noopener" target="_blank">NIST IR 8547, Transition to Post-Quantum Cryptography Standards (Oct 2026)</a><span class="why">RSA deprecated after 2030, disallowed after 2035; harvest now, decrypt later.</span></li>
+          <li><a href="https://csrc.nist.gov/pubs/fips/203/final" rel="noopener" target="_blank">NIST FIPS 203, ML-KEM (13 Aug 2024)</a><span class="why">The module-lattice standard.</span></li>
+          <li><a href="https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html" rel="noopener" target="_blank">Google Security Blog, ML-KEM in Chrome (Sep 2024)</a><span class="why">Chrome 131 switches to hybrid X25519 + ML-KEM.</span></li>
+          <li><a href="https://firefox-admin-docs.mozilla.org/reference/policies/postquantumkeyagreementenabled/" rel="noopener" target="_blank">Mozilla, post-quantum key agreement in Firefox</a><span class="why">Hybrid X25519 + ML-KEM-768 by default.</span></li>
+          <li><a href="https://blog.cloudflare.com/project-quantum-leap/" rel="noopener" target="_blank">Cloudflare, "Cloudflare will be fully post-quantum in 2027" (3 Dec 2026)</a><span class="why">73% of human traffic already post-quantum; deadline moved from 2029 to 2027.</span></li>
+          <li><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener" target="_blank">Anthropic and OpenAI joint statement (5 Dec 2026)</a><span class="why">The findings don't affect NIST's post-quantum standards and aren't an immediate threat.</span></li>
+          <li><a href="https://blog.google/technology/research/google-willow-quantum-chip/" rel="noopener" target="_blank">Google, Willow (Dec 2024)</a><span class="why">Bigger grids of qubits, half the error rate each step.</span></li>
+          <li><a href="https://www.ibm.com/quantum/blog/quantum-roadmap-2033" rel="noopener" target="_blank">IBM, Condor (Dec 2023)</a><span class="why">A 1,121-qubit processor.</span></li>
+        </ol>
+        <p class="muted" style="font-size:0.88rem">Photos in the video: NIST (dilution refrigerator; ion traps by Y. Colombe, J. Amini and Blakestad), public domain, colour-graded by outoflimit. NIST does not endorse this video.</p>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>Can a quantum computer break RSA?</h3>
+            <p>On December 2nd, three US security agencies put out a short statement. Companies had found something that affects the security of some encryption we use right now. They didn't say what. So, is the lock on your bank app broken? Not today. The same statement says there's no immediate, widespread threat. But the lock has a slower problem, and it starts with what's being copied right now. Anything sealed with it today can be recorded, stored, and opened years from now, by a machine that doesn't exist yet. That machine is a quantum computer, and the number of qubits it needs keeps falling. Everything hangs on one step. You'll watch it work. A six-hundred-digit lock, a wave that finds a pattern, and a number that keeps falling. First, let's seal a message of our own. Someone copies it. Keep an eye on it.</p>
+            <h3>How RSA encryption works</h3>
+            <p>The lock is called RSA, after the three people who invented it in 1977. Your connection today usually agrees its key with a newer cousin called elliptic curves, but the same quantum attack breaks both. RSA is the easier one to see. It rests on one lopsided fact. Multiplying two prime numbers is instant. Going back, from the answer to the primes, is brutally slow. Small version: three times eleven is thirty-three. That's the whole public lock. To seal a message, the number four, you raise it to the power three and keep the remainder after dividing by thirty-three. You get thirty-one. Anyone can do that step. Undoing it needs a different power, seven. And you can only work out the seven if you know that thirty-three is three times eleven. With thirty-three, you'd just guess the primes. With a real key, guessing never ends. A real RSA key is 2,048 bits. Written out, it's a number six hundred and seventeen digits long. Guess first: how long would the world's computers need to split one into its primes? There's one real data point. In 2020, a team split an RSA number 829 bits long. It took the equivalent of 2,700 years of computer-core time, spread over tens of thousands of machines for a few months. And 2,048 bits isn't two and a half times harder. It's beyond any of that. NIST rates a 2,048-bit key at 112 bits of strength: roughly two to the power hundred-and-twelve steps for the best known attack. That's a thirty-four-digit count of steps. No classical computer is in that game. So the lock doesn't hide the key. It hides how long finding it would take. In 1994, a mathematician at AT&amp;T's research lab showed how to make that time collapse, on a different kind of machine.</p>
+            <h3>Shor's algorithm on the number 33</h3>
+            <p>Peter Shor's idea doesn't attack the primes head on. It listens for a rhythm. Here's the whole method, on our thirty-three. Pick a number, say seven. Keep multiplying by seven, and keep only the remainder after dividing by thirty-three. Seven, sixteen, thirteen, twenty-five, ten, four, twenty-eight, thirty-one, nineteen, and then one. From one, it starts over. The pattern repeats every ten steps. Guess first: what could a rhythm of ten tell you about the primes inside thirty-three? Go half way round, five steps, and you land on ten. Take one less and one more: nine and eleven. Ask what each one shares with thirty-three. Nine shares a three. Eleven shares an eleven. Three times eleven. The lock is open. It isn't a trick for small numbers. Find the rhythm of almost any starting number, and the same steps split any RSA key. Here's the catch. For a six-hundred-digit key, the rhythm is so long that no ordinary computer could ever count its way round. That's the step a quantum computer does differently. It doesn't try every answer at once. That's a myth. It sets the sequence up as waves, and arranges them so the wrong rhythms cancel out and the right one adds up. Measure it, and you don't get every answer. You get a strong hint of the rhythm. An ordinary computer checks the hint and does the rest, exactly as we just did by hand. And the work grows only gently as the key gets longer. That's what "polynomial time" in the title means. So everything comes down to one question: can anyone build a quantum computer big enough to run it? If you like seeing exactly how a lock gets picked, subscribe. There's a new one every few days. Back to our sealed message. With a big enough machine, those same steps open it.</p>
+            <h3>How many qubits to break RSA-2048?</h3>
+            <p>Guess first: how many qubits is big enough? In 2019, the best plan needed about twenty million, running for eight hours. The biggest chips have about a thousand. Most of those twenty million aren't doing the maths. They're keeping the maths alive. Qubits are fragile. Heat, stray signals, even looking at them nudges them off course. Both papers assume each operation goes wrong about one time in a thousand. Shor's algorithm has to run nonstop for days. Unprotected, a run like that would be ruined almost at once. So every working qubit is built from hundreds of physical ones, constantly checking on each other. When one slips, its neighbours notice, and the error gets fixed before it spreads. In 2024, Google showed that it does: making its grid of qubits bigger made the errors smaller, not bigger. Then the plans got cleverer. In May 2025, a new design cut it to under a million qubits, running for less than a week. It traded speed for size: fewer qubits, more patience.</p>
+            <h3>Inside a real RSA-2048 attack plan</h3>
+            <p>So what would that week actually look like? The paper spells it out. The maths itself needs about fourteen hundred working qubits. Each one is a patch of physical qubits guarding it, and a busy patch takes 1,352 of them. Most of the machine is storage. The 2,048-bit number waits in a packed cold store: over half a million qubits doing nothing but holding still. Another fifth hold the numbers in use, and the last fifth is the workshop, with six factories turning out the special states each step consumes. Total: 897,864 physical qubits. The paper rounds it up to a million, for slack. It has to perform about six and a half billion of its hardest operation, a three-qubit gate. One attempt takes about twelve hours. And one attempt isn't enough. Guess first: how many tries does it need on average? About nine. Each try only yields part of the answer, and an ordinary computer pieces the tries together. About one try in fifteen is ruined by an error the protection missed, and has to be run again. Add it all up: just under five days. Rounded up, again for slack, to a week. Its author thought so. He wrote that he couldn't plausibly claim it could be done with a hundred thousand qubits. In the very next line, he quoted a saying from cryptography: attacks always get better.</p>
+            <h3>Qubit estimates vs real hardware</h3>
+            <p>Nine months later, a preprint using a different kind of error-correcting code claimed under a hundred thousand. Twenty million. One million. One hundred thousand. In seven years. Every one of those plans assumed the same error rate. The qubits didn't get better. The plan did. Now put the real machines on the same chart. The best chips are around a thousand qubits. The gap is still a hundred to a thousand times. Nobody knows when the two lines meet. But they're moving toward each other from both ends. You can try the rhythm trick yourself, on any small number you like, at outoflimit.com. Guess first: if the machine is still years away, why are companies changing locks right now?</p>
+            <h3>Harvest now, decrypt later</h3>
+            <p>Because of messages like ours. NIST calls it harvest now, decrypt later: collect the encrypted traffic today, open it once the machine exists. Your card number from today won't matter in fifteen years. Medical records, state secrets and private messages might. So in October, NIST put dates on it. After 2030, RSA and its cousins are deprecated under NIST's standards. After 2035, they're not allowed at all. The replacement is already a standard. It's called ML-KEM, and NIST published it in August 2024. It doesn't use primes at all. It hides the key in a noisy grid of numbers, a lattice, where no rhythm has been found for Shor's trick to catch. Are you using it yet? You probably already are. Chrome and Firefox now mix ML-KEM into the key exchange by default, next to the old method; Chrome since late 2024. An attacker would have to break both. If the new one has a hidden flaw, the old one still holds, and the other way round. On December 3rd, Cloudflare said 73 percent of the human traffic reaching it was already protected this way. It also pulled its deadline for going fully post-quantum forward, from 2029 to 2027, citing AI-accelerated research. Which brings us back to that statement. The companies behind it later said the weaknesses don't affect NIST's post-quantum standards, and aren't an immediate threat to the public. So here's the honest picture. The old lock still holds today. Everything it already sealed has an expiry date nobody can read yet.</p>
+            <h3>ML-KEM: the post-quantum lock</h3>
+            <p>So what makes the new lock different? Here it is, small enough to do by hand. Take a secret pair of numbers, three and five, and four rows of public numbers. Multiply each row by the secret, keep the remainder after seventeen, and you get seven, zero, sixteen and fourteen. Guess first: from the rows and those answers, can you find the secret? Easily. Two rows are enough, the same algebra you did at school. Now add a tiny error to each answer: plus one, minus one, zero, plus one. You publish eight, sixteen, sixteen and fifteen. The school algebra stops working. Every guess for the secret fits a little, none fits exactly. With hundreds of numbers instead of two, finding the secret means a search with no known shortcut, for ordinary or quantum computers. And Shor's trick runs dry here: there's no clean rhythm to find, so the wave from earlier has nothing to lock onto. It isn't proven safe forever. No lock is. But it's the one NIST chose, and the one already in your browser.</p>
+            <h3>Sealed with both locks</h3>
+            <p>Here's our message again, sealed the old way, sitting in an archive with today's date on it. And here's the same message sealed with both locks, the way your browser does it now. The second copy is built to outlast a quantum computer. The first one only lasts until someone builds one. So which of the things you sent this year would you still want private in 2035?</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The Byzantine fault: how one cracked diode outvoted three good computers on the space shuttle.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/byzantine-fault/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
