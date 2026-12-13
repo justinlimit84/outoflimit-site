@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CrowdStrike Outage Explained: One Extra Field Crashed 8.5M PCs — outoflimit</title>
+    <meta name="description" content="The CrowdStrike outage of 19 July 2024, read from CrowdStrike's own crash dump: a template with 21 fields, a sensor that gathered 20, and one read past the end inside the Windows kernel. Try it yourself in the read-past-the-end lab." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/crowdstrike-outage/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="One Extra Field Crashed 8.5M PCs: CrowdStrike Outage" />
+    <meta property="og:description" content="21 fields, 20 inputs, one read past the end in the Windows kernel. Why it hid for five months, why testing passed it, and why the fix took days. Set field 21 yourself in the interactive lab." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/crowdstrike-outage/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/crowdstrike-outage.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "One Extra Field Crashed 8.5M PCs: CrowdStrike Outage",
+        "description": "The CrowdStrike outage of 19 July 2024 explained from CrowdStrike's root-cause analysis and crash dump: Channel File 291, a 21-field template read with only 20 inputs, the wildcard that hid the bug for five months, the manual Safe Mode fix and BitLocker keys, and what CrowdStrike and Microsoft changed.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/crowdstrike-outage.jpg"],
+        "uploadDate": "2026-12-19T17:30:00+05:30",
+        "duration": "PT5M42S",
+        "embedUrl": "https://www.youtube.com/embed/M28c_N2K7KE",
+        "contentUrl": "https://www.youtube.com/watch?v=M28c_N2K7KE",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/crowdstrike-8AofBRAQ.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-CkOl81xT.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-Cg5b89xK.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Breaks</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">One Extra Field Crashed 8.5 Million PCs: the CrowdStrike Outage</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-19T12:00:00Z" data-before="Out Sat 19 Dec · 5:30 PM IST" data-after="19 Dec 2026">19 Dec 2026</span></span>
+            <span class="chip">5:42</span>
+            <span class="chip">Breaks</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="M28c_N2K7KE" data-yt-release="2026-12-19T12:00:00Z"
+             data-soon-text="Coming soon — tap to subscribe and get notified"
+             data-title="One Extra Field Crashed 8.5M PCs: CrowdStrike Outage">
+          <img src="/img/crowdstrike-outage.jpg" width="1280" height="720" alt="Video thumbnail: a laptop showing a blue crash screen, sparks at its edge, in front of a wall of blue screens, and the number 8.5M in orange" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">On 19 July 2024, in seventy-eight minutes, <strong>8.5 million Windows computers</strong> hit the same blue screen, restarted, and hit it again. It wasn't a hack. A security company, CrowdStrike, had sent them an update to protect them. Its own crash report shows the cause as one number: <strong>the 21st slot of a list that only had 20</strong>.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-19T12:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>CrowdStrike outage: 8.5M PCs in a boot loop</a></li>
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=26s" target="_blank" rel="noopener"><time>0:26</time>CrowdStrike Falcon: why it runs in the kernel</a></li>
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=74s" target="_blank" rel="noopener"><time>1:14</time>Channel File 291 and Rapid Response Content</a></li>
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=111s" target="_blank" rel="noopener"><time>1:51</time>Out-of-bounds read: the 21st field that wasn't there</a></li>
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=180s" target="_blank" rel="noopener"><time>3:00</time>Why testing missed it: the wildcard and the validator</a></li>
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=251s" target="_blank" rel="noopener"><time>4:11</time>The manual fix: Safe Mode and BitLocker keys</a></li>
+          <li><a href="https://www.youtube.com/watch?v=M28c_N2K7KE&amp;t=304s" target="_blank" rel="noopener"><time>5:04</time>What CrowdStrike and Microsoft changed</a></li>
+        </ol>
+
+        <h2>Why a crash in the kernel takes the whole PC down</h2>
+        <p>CrowdStrike's sensor, Falcon, doesn't run like an app. To catch malware that starts early, it loads while Windows is still booting, inside the <strong>kernel</strong>, the core of Windows that controls memory and hardware. When an app makes a fatal mistake, Windows closes the app. When something in the kernel does, Windows halts the whole machine on purpose, because carrying on could corrupt your data. That's the blue screen. And because the driver loads on every boot, it came back on every restart.</p>
+
+        <h2>Channel File 291: data, not a driver</h2>
+        <p>The sensor's code only changes in full releases. Between them, CrowdStrike sends small files of detection rules, which it calls Rapid Response Content: <strong>configuration data, not code</strong>, even though the file names end in .sys. At 04:09 UTC on 19 July, Channel File 291 went out with two new rules for catching attacks that abuse <em>named pipes</em>, the channels Windows programs use to talk to each other.</p>
+
+        <h2>21 fields, 20 inputs</h2>
+        <p>Each rule fills in a template, a row of fields the sensor compares with what it sees. This template, added in sensor 7.11 on 28 February 2024, had <strong>21 fields</strong>. When a program opened a named pipe, the sensor gathered only <strong>20 inputs</strong>: twenty memory addresses, each pointing to a piece of text. One of July's rules asked about field 21, so the sensor counted along the list and read one step past the end. CrowdStrike's crash dump shows the instruction <code>mov r8, qword ptr [rax+r11*8]</code> with <code>r11 = 0x14</code>: 20 in hexadecimal, and counting starts at zero, so that's the 21st slot. The address sitting there, <code>ffffd603`0000006a</code>, the debugger calls "not valid".</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Read past the end yourself</h2>
+            <p>The template has 21 fields. The sensor gathered 20 inputs. Choose what the rule puts in field 21, decide whether the sensor checks the list's length first, and watch it walk the slots.</p>
+          </div>
+          <div class="lab" data-lab="fieldread">
+            <div class="lab-top">
+              <span class="lab-title">The 21st field</span>
+              <div class="seg" role="group" aria-label="Examples" data-out="presets"></div>
+            </div>
+            <div class="atoms-stage">
+              <div class="bits-label"><span>the sensor's list: 20 inputs for a 21-field template</span></div>
+              <div class="slot-row" data-out="slots" aria-live="polite"></div>
+              <div class="fr-read">
+                <div class="stat"><b data-out="read">—</b><span>slot being read</span></div>
+                <div class="stat"><b data-out="r11">—</b><span>r11 (counting from 0)</span></div>
+                <div class="stat pc"><b data-out="pc">—</b><span>the PC</span></div>
+              </div>
+              <p class="clock-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls two">
+              <div>
+                <span class="lab-label">Field 21 in the rule</span>
+                <div class="seg" role="group" aria-label="Field 21" data-input="field21">
+                  <button type="button" data-v="wildcard">wildcard (match anything)</button>
+                  <button type="button" data-v="value">a real value</button>
+                </div>
+              </div>
+              <div>
+                <span class="lab-label">The fix</span>
+                <label class="fr-check"><input type="checkbox" data-input="check" /> check the list's length before reading</label>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">A sketch of the logic in CrowdStrike's root-cause analysis, not their code. The real check happens in the Content Interpreter inside the sensor; the slot-21 address is the one from their published crash dump.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>Why it hid for five months</h2>
+        <p>The template wasn't new. It shipped on 28 February, was stress-tested in March, and four rules using it went out in March and April. None crashed anything, because every one of them had a <strong>wildcard</strong> in field 21: match anything. A wildcard needs no comparing, so the sensor never read slot 21. July's rule put a real value there, and for the first time the sensor had to look. The Content Validator, which inspects every rule before it ships, checked it against a template with 21 inputs, so on paper everything matched. And the code that fetched field 21 never checked whether slot 21 existed. Each gap was harmless on its own; one file lined them up.</p>
+
+        <h2>Why the fix took days</h2>
+        <p>CrowdStrike replaced the file at 05:27 UTC, seventy-eight minutes later. But a crashed PC has to stay up long enough to download the fix, and the driver crashed it during boot. Some machines got there after several restarts. For the rest, someone had to sit at each one: start Windows in Safe Mode, open the CrowdStrike folder and delete <code>C-00000291*.sys</code>. On encrypted company laptops, Safe Mode first asks for the BitLocker recovery key, a <strong>48-digit number</strong> kept by the IT team.</p>
+
+        <h2>What changed</h2>
+        <p>The sensor now checks the length of the list before it reads from it, and the validator allows only a wildcard in field 21. New rules go out in stages, a small canary group first, with customers choosing when they get them. In November 2024 Microsoft announced work to let security tools run outside the kernel, where a mistake like slot 21 would crash the tool, not the computer. But the kernel is also where the most dangerous malware hides.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Read the crash dump yourself.</strong> Pages 10–11 of CrowdStrike's root-cause analysis (linked below) show the debugger session: the faulting instruction, <code>r11</code>, and the 21 pointers.</li>
+          <li><strong>The same kind of bug, decades apart:</strong> the AT&amp;T long-distance crash of 1990 was also one small flaw that spread across a whole network. <a href="/videos/att-1990-crash/">Read that story</a>.</li>
+          <li><strong>A question to chase:</strong> should a security tool live inside the kernel, where it sees everything, or outside it, where its mistakes can't crash the PC?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf" rel="noopener" target="_blank">CrowdStrike, Channel File 291 Incident Root Cause Analysis (6 Aug 2024)</a><span class="why">21 fields and 20 inputs, the wildcard, the validator, the out-of-bounds read, the crash dump, the fixes.</span></li>
+          <li><a href="https://www.crowdstrike.com/blog/falcon-content-update-preliminary-post-incident-report/" rel="noopener" target="_blank">CrowdStrike, Preliminary Post Incident Review</a><span class="why">04:09 and 05:27 UTC; sensor 7.11 on 28 Feb 2024; the March and April rules; staged rollouts.</span></li>
+          <li><a href="https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/" rel="noopener" target="_blank">CrowdStrike, Remediation and Guidance Hub</a><span class="why">Deleting C-00000291*.sys; BitLocker recovery keys; recovery after several restarts.</span></li>
+          <li><a href="https://www.crowdstrike.com/blog/falcon-update-for-windows-hosts-technical-details/" rel="noopener" target="_blank">CrowdStrike, Technical Details (20 Jul 2024)</a><span class="why">Channel files end in .sys but aren't kernel drivers.</span></li>
+          <li><a href="https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/" rel="noopener" target="_blank">Microsoft, "Helping our customers through the CrowdStrike outage" (20 Jul 2024)</a><span class="why">8.5 million Windows devices.</span></li>
+          <li><a href="https://support.microsoft.com/en-us/topic/kb5042421-crowdstrike-issue-impacting-windows-endpoints-causing-an-0x50-or-0x7e-error-message-on-a-blue-screen-b1c700e0-7317-4e95-aeee-5d67dd35b92f" rel="noopener" target="_blank">Microsoft KB5042421</a><span class="why">Stop codes 0x50 and 0x7E, the Safe Mode steps.</span></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x50--page-fault-in-nonpaged-area" rel="noopener" target="_blank">Microsoft Learn, Bug Check 0x50</a><span class="why">PAGE_FAULT_IN_NONPAGED_AREA: invalid system memory was referenced.</span></li>
+          <li><a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/recovery-overview" rel="noopener" target="_blank">Microsoft Learn, BitLocker recovery overview</a><span class="why">The recovery password is a 48-digit number.</span></li>
+          <li><a href="https://blogs.windows.com/windowsexperience/2024/11/19/windows-security-and-resiliency-protecting-your-business/" rel="noopener" target="_blank">Microsoft, Windows Resiliency Initiative (19 Nov 2024)</a><span class="why">Security products built outside kernel mode.</span></li>
+        </ol>
+        <p class="muted" style="font-size:0.88rem">Photos in the video: a Carrefour self-checkout on 19 July 2024 by Koupip, and handwritten shop notices in Palmerston North, New Zealand, by Kiwi128, both CC0 via Wikimedia Commons, colour-graded by outoflimit. Blue screens in the video are our own redraws, with no logos.</p>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>8.5 million PCs in a boot loop</h3>
+            <p>These screens are crashing, and they won't come back. In seventy-eight minutes, eight and a half million Windows computers hit the same blue screen, restarted, and hit it again. No hacker. No virus. A security company had sent them an update, to protect them. And the cause shows up in CrowdStrike's own crash report, as one number. They pulled the bad file after seventy-eight minutes. But the machines it had already hit couldn't take the fix.</p>
+            <h3>Why it runs in the kernel</h3>
+            <p>CrowdStrike's sensor, Falcon, runs on company computers and watches for attacks. To catch malware that starts early, it starts even earlier, while Windows is still booting. And it doesn't run like an app. It runs in the kernel, the core of Windows that controls memory and hardware. From there it can see every program start and every file being written, and stop the bad ones. When an app makes a fatal mistake, Windows closes the app. So what happens when something in the kernel makes one? Windows halts the whole machine, on purpose, because carrying on could corrupt your data. That's the blue screen. On July the 19th, it was on supermarket checkouts. So a security tool that crashes in the kernel takes the whole computer down with it. And it loads again on every restart.</p>
+            <h3>Channel File 291</h3>
+            <p>The sensor's code only changes in full releases, and Microsoft certifies each one. But new attack tricks show up between releases. So CrowdStrike also sends small files of detection rules. CrowdStrike is clear that these files aren't code. They're configuration data. Their names even end in dot-sys, like a driver. They aren't drivers. At 04:09 UTC on July the 19th, one of these went out: Channel File 291. It watches the channels Windows programs use to talk to each other, called named pipes. Attackers abuse those channels too, so the file carried two new rules for catching them.</p>
+            <h3>The 21st field that wasn't there</h3>
+            <p>Each rule fills in a template: a row of fields that the sensor compares with what it sees on the machine. This template had twenty-one fields. When a program opens a named pipe, the sensor gathers what it knows into a list of inputs, one per field. It gathered twenty. In the laptop's memory, those twenty inputs are twenty memory addresses, each pointing to one piece of text. The new rule asks about field twenty-one. So the sensor counts along the list, one, two, all the way to twenty… and one step past the end. Whatever sits there isn't an input. In CrowdStrike's crash dump it's this address, and it points at nothing. The debugger's verdict on it is two words: not valid. The sensor reads through it anyway, inside the kernel. And Windows halts. Remember that number? Fourteen in hexadecimal is twenty, and counting starts at zero, so it's the twenty-first slot. It happened at the very next named-pipe event. So the file crashed every Windows machine that got it, and the driver read it again on every boot. If you like seeing exactly how one number takes down millions of machines, subscribe. There's a new story like this every week.</p>
+            <h3>Why testing missed it</h3>
+            <p>But this template wasn't new. It shipped on February 28th, in sensor version 7.11. It was stress-tested in March, and four rules using it went out in March and April. None of them crashed anything. Same template, same twenty inputs. Why did July's rule crash when March's didn't? Every earlier rule had a wildcard in field twenty-one: match anything. A wildcard needs no comparing, so the sensor never had to read field twenty-one at all. For almost five months, the missing input sat there, never touched. July's new rule put a real value in that field. For the first time, the sensor had to look. There was. A program called the Content Validator inspects every rule before it ships. It checked the rule against a template with twenty-one inputs, and on paper, everything matched. The validator checked the plan. The laptops ran the real thing, with twenty. And the code that fetched field twenty-one never checked whether slot twenty-one existed. Each gap was harmless on its own. On July the 19th, one file lined them up. You can try it at outoflimit.com: set field twenty-one yourself and watch the sensor read past the end.</p>
+            <h3>The manual fix</h3>
+            <p>Back on July the 19th, at 05:27 UTC, CrowdStrike replaced the file with a fixed one. Machines that hadn't picked up the bad file were fine. The others were already stuck in the loop. In New Zealand, shops taped handwritten signs to their doors. To download the fix, a crashed PC has to stay up long enough to connect. Some managed it after several restarts. For the rest, someone had to sit at each machine. Start Windows in Safe Mode, with only a basic set of drivers, open the CrowdStrike folder, and delete one file: C-00000291, star, dot sys. On encrypted company laptops, Safe Mode first asks for a BitLocker recovery key: a forty-eight-digit number, kept by the IT team. The bad file reached eight and a half million machines in seventy-eight minutes. Undoing it meant visiting them one at a time.</p>
+            <h3>What changed</h3>
+            <p>CrowdStrike's sensor now checks the length of the list before it reads from it. Its validator now allows only a wildcard in field twenty-one. And new rules go out in stages: a small canary group first, then wider rings, with customers choosing when they get them. Microsoft wants to go further. In November 2024, it announced work to let security tools run outside the kernel. Out there, a mistake like slot twenty-one would crash the security tool, not the whole computer. But the kernel is also where the most dangerous malware tries to hide. So should the guard stand inside the walls, or outside them?</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The 1990 AT&amp;T crash: how one misplaced break statement silenced long-distance calls across America.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/att-1990-crash/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
