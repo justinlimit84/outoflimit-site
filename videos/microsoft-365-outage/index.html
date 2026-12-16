@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microsoft Outage Explained: How the Safety Net Spread It (Nov 2026) — outoflimit</title>
+    <meta name="description" content="The Microsoft outage of 12–13 November 2026, from Microsoft's own post-incident review: a flaw from July, Teams moved onto email's gateway, and automatic traffic moves that spread the failure to every region. Run the cascade yourself in the lab." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/microsoft-365-outage/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="Microsoft's Safety Net Spread the Outage" />
+    <meta property="og:description" content="Healthy servers were given the failed servers' traffic, and failed too. Line up the four causes, switch the safety net on or off, and watch how far it spreads." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/microsoft-365-outage/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/microsoft-365-outage.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- TODO after upload: replace VIDEO_ID (player, chapters) and add the VideoObject JSON-LD (uploadDate 2026-12-25T17:30:00+05:30, duration PT8M33S) -->
+    <script type="module" crossorigin src="/assets/microsoft365-VbtV9KYr.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-BiJe3f_c.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-MOtyhtX3.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Breaks</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">Microsoft's Safety Net Spread the Outage</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-25T12:00:00Z" data-before="Out Fri 25 Dec · 5:30 PM IST" data-after="25 Dec 2026">25 Dec 2026</span></span>
+            <span class="chip">8:33</span>
+            <span class="chip">Breaks</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="VIDEO_ID" data-yt-release="2026-12-25T12:00:00Z"
+             data-soon-text="Out Fri 25 Dec · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="Microsoft's Safety Net Spread the Outage">
+          <img src="/img/microsoft-365-outage.jpg" width="1280" height="720" alt="Video thumbnail: the words NO UNDO in glowing white and amber beside a giant amber undo arrow, cracked through the middle and throwing sparks in a dark server hall" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">On 12 November 2026, servers inside Microsoft's network began to fail across North America. An automatic system did its job and moved their traffic to healthy servers. <strong>Then the healthy servers failed.</strong> Within about two hours every region was affected, and most Microsoft 365 users couldn't get into their mailbox. Microsoft's own review says the automatic moves ended up "expanding and accelerating the impact".</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-25T12:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>The Microsoft outage of November 2026</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=36s" target="_blank" rel="noopener"><time>0:36</time>Teams failover: how the outage began</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=54s" target="_blank" rel="noopener"><time>0:54</time>How Outlook reaches your mailbox</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=134s" target="_blank" rel="noopener"><time>2:14</time>Outlook goes down across North America</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=192s" target="_blank" rel="noopener"><time>3:12</time>Cascading failure: fewer servers, same traffic</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=259s" target="_blank" rel="noopener"><time>4:19</time>Why restarted servers failed again</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=298s" target="_blank" rel="noopener"><time>4:58</time>The Windows update and lock contention</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=337s" target="_blank" rel="noopener"><time>5:37</time>Why the newer servers failed</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=387s" target="_blank" rel="noopener"><time>6:27</time>Why Microsoft couldn't roll it back</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=411s" target="_blank" rel="noopener"><time>6:51</time>The fix: five steps per server</a></li>
+          <li><a href="https://www.youtube.com/watch?v=VIDEO_ID&amp;t=470s" target="_blank" rel="noopener"><time>7:50</time>What Microsoft is changing</a></li>
+        </ol>
+
+        <h2>It began with Teams, fifteen hours earlier</h2>
+        <figure class="figure">
+          <img src="/img/m365-gateways.jpg" width="1280" height="720" alt="Two walls of servers: traffic lines on gateway 1, one of them orange, and gateway 2, labelled with email, under the clock 1:07 AM UTC" loading="lazy" />
+          <figcaption>1:07 AM UTC: Teams fails over to the second gateway, the one that also carries email. (3D illustration, not Microsoft's data centres.)</figcaption>
+        </figure>
+        <p>Before Outlook reaches your mailbox, it passes through a front door: Microsoft's <strong>network gateway</strong>, a huge group of servers. Microsoft runs two of these gateway systems, so that many services can move from one to the other when something breaks.</p>
+        <p>At 12:25 AM UTC, Teams users connecting through the US East region started timing out. Forty-two minutes later, an automatic failover moved Teams to the second gateway. It moved all of it, worldwide, because of a routing issue in one region. Email was already on that gateway, and Exchange can't leave it. For about fifteen hours, users noticed nothing.</p>
+
+        <h2>Fewer servers, same traffic</h2>
+        <figure class="figure">
+          <img src="/img/m365-cascade.jpg" width="1280" height="720" alt="A wall of servers, some glowing orange, with traffic lines bending toward the rest; two bars read traffic: the same, servers answering: fewer" loading="lazy" />
+          <figcaption>7:20 PM UTC: engineers spot the pattern. The extra load isn't more traffic. It's fewer servers.</figcaption>
+        </figure>
+        <p>The gateway is built from thousands of blocks that Microsoft calls <strong>capacity units</strong>. When one stops responding, its traffic moves to healthy units in the same region. On a normal day, that keeps the service up.</p>
+        <p>On 12 November, as North America neared its daily peak, each unit that dropped out left more work for the others, and made them more likely to fail the same way. When a region ran short of healthy units, its traffic went to other regions, where the servers had the same weakness. At the lowest point, more than <strong>80% of the servers</strong> had stopped responding.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Switch off the safety net</h2>
+            <p>Four things lined up that Thursday. Start the day with all of them on and watch it spread. Then take one away, or stop traffic moving between regions, and run it again.</p>
+          </div>
+          <div class="lab" data-lab="safetynet">
+            <div class="lab-top">
+              <span class="lab-title">12 November, in miniature</span>
+              <div class="seg" role="group" aria-label="Run the lab">
+                <button type="button" class="go" data-action="start">Start the day</button>
+                <button type="button" data-action="reset">Reset</button>
+              </div>
+            </div>
+            <div class="sn-stage">
+              <div class="sn-regions" data-out="regions"></div>
+              <p class="sn-key">
+                <span style="--k:var(--blue)">load on a block</span>
+                <span style="--k:var(--orange)">past the line where the flaw bites</span>
+                <span style="--k:#3a1015;--kb:var(--red)">stopped responding</span>
+                <span style="--k:transparent;--kb:var(--brass)">older server</span>
+                <span style="--k:transparent;--kb:#6b7688">out for maintenance</span>
+              </p>
+              <p class="clock-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls">
+              <div>
+                <span class="lab-label">The four causes</span>
+                <div class="seg" role="group" aria-label="The four causes">
+                  <button type="button" data-cause="flaw" aria-pressed="true">The July flaw</button>
+                  <button type="button" data-cause="maintenance" aria-pressed="true">Nearly 14% out for maintenance</button>
+                  <button type="button" data-cause="teams" aria-pressed="true">All of Teams on email's gateway</button>
+                  <button type="button" data-cause="peak" aria-pressed="true">North America at its peak</button>
+                </div>
+                <span class="lab-label" style="margin-top:14px">Safety net: send overflow to other regions</span>
+                <div class="seg" role="group" aria-label="Safety net between regions">
+                  <button type="button" data-net="on" aria-pressed="true">On</button>
+                  <button type="button" data-net="off" aria-pressed="false">Off</button>
+                </div>
+              </div>
+              <div>
+                <div class="stats">
+                  <div class="stat"><b data-out="hit">0 of 3</b><span>regions hit</span></div>
+                  <div class="stat"><b data-out="down">0</b><span>blocks stopped</span></div>
+                  <div class="stat"><b data-out="served">100%</b><span>traffic answered</span></div>
+                </div>
+                <span class="lab-label" style="margin-top:14px">Once blocks have stopped</span>
+                <div class="seg" role="group" aria-label="Recovery">
+                  <button type="button" data-action="restart">Restart them</button>
+                  <button type="button" data-action="fix">Install the fix and restart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">A teaching model, not Microsoft's numbers. The mechanism comes from Microsoft's review: blocks share their region's traffic, only newer servers have the flaw, and a region that runs short sends traffic to the others. The block counts, the loads, the speed and the point where the flaw bites are ours, so this can't say what would really have happened with the net off.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>A flaw from July</h2>
+        <figure class="figure">
+          <img src="/img/m365-lock.jpg" width="1280" height="720" alt="A yellow padlock on a gate with queues of glowing orange dots waiting behind it, between two filling columns labelled processor and memory" loading="lazy" />
+          <figcaption>How lock contention works, simplified: one thread through the lock at a time, everyone else waits, and the waiting uses up the machine.</figcaption>
+        </figure>
+        <p>In July, Microsoft had started rolling out an update to Windows, switched on only for these gateway servers. It ran worldwide for more than three months with no sign of trouble. But under certain heavy loads it caused <strong>lock contention</strong>. Some work inside a server can only be done by one thread at a time, so it sits behind a lock, and every other thread that needs it has to wait. Here, the contention used up the processor and the memory until the server stopped responding.</p>
+        <p>The surprise is which servers broke. The older generation wasn't affected. The <strong>newer ones</strong> were, because more cores take more requests at once, and that puts more threads in front of the same lock. Microsoft had load-tested the update, but on older hardware with fewer cores and with different traffic, so the flaw was less likely to show.</p>
+
+        <h2>Four things on one Thursday</h2>
+        <figure class="figure">
+          <img src="/img/m365-four.jpg" width="1280" height="720" alt="Four knife switches in a row, all closed, labelled the July flaw, maintenance, Teams and daily peak, with a wall of orange servers behind them" loading="lazy" />
+          <figcaption>The flaw, the maintenance gap, Teams on email's gateway and the daily peak. Without the first, the other three were within normal limits.</figcaption>
+        </figure>
+        <p>The flaw needed company. Nearly 14% of the gateway's capacity was out of service for routine maintenance. All of Teams was on email's gateway. And North America was at its daily peak. Microsoft says those three, even together, were within normal operating limits: without the flaw, they wouldn't have caused a disruption.</p>
+
+        <h2>Why they couldn't just undo it</h2>
+        <figure class="figure">
+          <img src="/img/m365-five.jpg" width="1280" height="720" alt="Inside an open server, a green glowing line and chip mark the fix being installed, under a row of five steps" loading="lazy" />
+          <figcaption>Step three of five. Every affected server had to go through the whole sequence.</figcaption>
+        </figure>
+        <p>Microsoft's quick ways to undo a change are built for recent ones. This change was months old and already running everywhere. Even finding it was slow. And when engineers restarted servers, they came back healthy, met all the traffic that had been waiting, and stopped again.</p>
+        <p>The fix, first applied at 7:20 AM UTC on Friday, reverted the faulty change. Each server needed <strong>five steps</strong>: take it out of service, restart it from its frozen state, install the fix, restart it again, put it back. At 4:10 PM UTC, 23 hours and 50 minutes after the first alert, Microsoft said customers were no longer affected. It had stretched its retry window for waiting mail from 24 hours to 48, and says it found no business email that was permanently lost.</p>
+
+        <h2>What Microsoft says it will change</h2>
+        <p>Most of its next steps aren't about the bug. They're about how the failure spread. Teams is to fail over only in the affected region. The gateway is to be split into separate pools for different workloads. Returning servers are to get their traffic back gradually. And load tests are to run on the newest, highest-core hardware.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Read the review yourself.</strong> Pages 6 to 8 of Microsoft's final report (linked below) cover the four causes and how the traffic moves spread the failure. The timeline starts on page 9.</li>
+          <li><strong>The same trap in 1990:</strong> AT&amp;T's phone switches also knocked each other out while recovering. <a href="/videos/att-1990-crash/">Read that story</a>.</li>
+          <li><strong>A question to chase:</strong> if a safety net can spread a failure, should it have an off switch, and who should be allowed to press it?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.365fanatic.com/wp-content/uploads/2026/11/postincidentreport-mo1550821.pdf" rel="noopener" target="_blank">Microsoft, final post-incident review MO1550821, 20 November 2026 (copy)</a><span class="why">The main source: the timeline, the July change, the four causes, newer and older servers, the five steps, the next steps. Microsoft publishes it in its customer admin center, so this links to a public copy.</span></li>
+          <li><a href="https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/asset_files/external/microsoft-report.pdf" rel="noopener" target="_blank">Microsoft, preliminary post-incident review, 15 November 2026 (copy)</a><span class="why">Why Exchange stays on one gateway ("for scale reasons") and the lowest point, over 80% of servers unresponsive. Where the two reports differ, we follow the final one.</span></li>
+          <li><a href="https://learn.microsoft.com/sql/relational-databases/diagnose-resolve-spinlock-contention" rel="noopener" target="_blank">Microsoft Learn, "Diagnose and resolve spinlock contention"</a><span class="why">How lock contention works in general, and why more cores make it worse. It is about SQL Server, not this incident.</span></li>
+          <li><a href="https://www.opb.org/article/2026/11/12/is-outlook-down-widespread-outage-hits-microsoft-email-and-other-apps/" rel="noopener" target="_blank">Associated Press via OPB, 12 November 2026</a><span class="why">Outage reports on the day.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>The Microsoft outage of November 2026</h3>
+            <p>Thursday, November the 12th. Eleven in the morning in New York. Across North America, servers inside Microsoft's network are failing. So an automatic system does exactly what it was built to do. It moves their traffic onto healthy servers. Then the healthy servers fail. Within about two hours, servers in every region are affected. Most Microsoft 365 users can't get into their mailbox. This was the Microsoft outage of 2026. A safety net, spreading the very failure it was built to contain. To see how, go back more than fifteen hours, to a problem in a different app.</p>
+            <h3>Teams failover: how the outage began</h3>
+            <p>At 12:25 AM UTC on Thursday, November the 12th, Teams users connecting through Microsoft's US East region started timing out. The cause was a routing issue on their gateway, and Microsoft had a system built for this. Forty-two minutes later, an automatic failover moved Teams to a second gateway.</p>
+            <h3>How Outlook reaches your mailbox</h3>
+            <p>On its way to your mailbox, Outlook's connection passes through a front door first: Microsoft's network gateway, a wall of servers. Microsoft runs two of these gateway systems, so that many of its services can switch from one to the other when something goes wrong. That's the switch Teams made at 1:07: onto the gateway that also carries Microsoft 365 email. And not just from one region. A routing issue in one region moved all Teams traffic, worldwide. Email can't make that switch. Exchange, the service that holds your mail, stays on this one gateway, for scale reasons, Microsoft says. So the gateway that carries Microsoft 365 email was now carrying all of Teams as well. What do you think happened? For about fifteen hours, nothing users would notice. A few servers failed here and there, and the automation handled them. Across America it was evening, then night. The servers weren't yet at their daily peak. The gateway had another gap. Nearly fourteen percent of its server capacity was out of service, for routine maintenance while the latest software was installed. On its own, that was fine. Microsoft keeps enough spare capacity that the gap alone wouldn't have caused any problem. And not every server in that wall was the same. Some were an older generation. Some were newer, with more cores. Keep that in mind. It comes back at the heart of this story.</p>
+            <h3>Outlook goes down across North America</h3>
+            <p>As the business day began on America's East Coast, the first gateway servers in North America started to fail. By 4 PM UTC, eleven in the morning in New York, US traffic was nearing its daily peak, and servers were failing across North America. At 4:17, Microsoft's automation did what it was built to do. It began moving traffic away from the failing servers, onto healthy ones. At 4:20, a high-priority alert reached the on-call engineers. By 4:25 they'd confirmed customers were having trouble across Outlook, Outlook on the web, and mail on phones. For people at their desks, Outlook just couldn't connect. The automation kept moving traffic to healthy servers. And the failures kept spreading, into more regions. The engineers could see servers failing their health checks and dropping out. What they couldn't see yet was why. It wasn't an attack. Microsoft later confirmed it found no sign of one. At 7 PM UTC, as a precaution, they paused every deployment and configuration change.</p>
+            <h3>Cascading failure: fewer servers, same traffic</h3>
+            <p>At 7:20, three hours in, they spotted the pattern. The extra load wasn't coming from more traffic. It was coming from fewer servers. The traffic from the failed servers was landing on the ones that were left. Microsoft builds the gateway from thousands of blocks it calls capacity units. When one stops responding, its traffic moves to healthy blocks in the same region. The traffic stays the same, the servers are fewer, so each block that's left carries more, and becomes more likely to fail the same way. Then its traffic moves on too. And when a whole region runs low on healthy servers, what do you think the system does? It sends the traffic to other regions. Those had the same weakness, and within about two hours, servers in every region were affected. At the lowest point, Microsoft says, more than eighty percent of the servers had stopped responding. Microsoft's own report says the automatic redistribution ended up "expanding and accelerating the impact." Normally, moving traffic is what keeps the service up. This time, the servers it moved to failed the same way. So what did they all have in common?</p>
+            <h3>Why restarted servers failed again</h3>
+            <p>Their first recovery step was to move Teams, OneDrive, SharePoint and the Office apps off this gateway, onto the other one. Those were partly restored early. Email couldn't leave. The mailboxes stayed out of reach. They restarted servers, and the servers came back healthy. Then the traffic that had been waiting reached them, and they stopped responding again. Around 1 AM, they found where it was failing. On the affected servers, the process that sets up new connections was overwhelmed. Just before 2 AM, they switched off part of the safety net itself: some of the automatic traffic redirection. What was overwhelming those servers would turn out to be something that had been on them since July.</p>
+            <h3>The Windows update and lock contention</h3>
+            <p>In July, Microsoft had started rolling out an update to Windows, switched on only for these gateway servers. It went out over several weeks. For more than three months it ran worldwide, and Microsoft saw no impact. But under certain heavy loads, it had a flaw. Microsoft calls it lock contention. A busy server works on many requests at once, across many cores. But some work can only be done by one thread at a time, so it sits behind a lock. Every other thread that needs it has to wait. On these servers, Microsoft says, the contention used up the processor and the memory. Requests kept building up, until the server stopped responding.</p>
+            <h3>Why the newer servers failed</h3>
+            <p>Remember the two kinds of server? The older ones and the newer ones. Which do you think the flaw hit? The newer ones. Microsoft says the older generation wasn't affected. More cores let a server take more requests at once, so more threads crowd the same lock. On this flaw, the stronger machine was the one that broke. Microsoft did load-test the update, but on older hardware with fewer cores, and under different traffic. In the lab, the flaw was less likely to show up. That Thursday, four things lined up. The flaw from July. Nearly fourteen percent of capacity out for maintenance. All of Teams on email's gateway. And North America at its daily peak. Microsoft says the other three, even together, were within normal operating limits. Without the flaw, they wouldn't have caused a disruption.</p>
+            <h3>Why Microsoft couldn't roll it back</h3>
+            <p>Once you know which change broke things, you'd expect to just undo it. But Microsoft's quick ways of undoing a change, like rolling back a deployment or switching a new feature off, are built for recent changes. This one was months old, and already running across the whole worldwide fleet. They couldn't revert it quickly. Even finding it had been slow. Microsoft says its change tracking took longer to point at a change made months earlier.</p>
+            <h3>The fix: five steps per server</h3>
+            <p>At 7:20 AM UTC on Friday, they applied a fix to part of the fleet: an update that reverted the faulty change. By 8, those servers were stable. But every server needed five steps. Take it out of service, so it can't get swamped. Restart it from its frozen state. Install the fix. Restart it again, so the fix takes effect. Then put it back. Two restarts per server, with recovery run for every capacity unit across the globe, in big groups at a time. They focused first on regions in or entering their business day. By 11 AM UTC, recovery was complete across parts of Asia Pacific. At 11:35, Europe was back to healthy levels. At 4:10 PM UTC on Friday, twenty-three hours and fifty minutes after the first alert, Microsoft said customers were no longer affected. The mail had waited too. Microsoft stretched its retry window from twenty-four hours to forty-eight, and says it found no business email that was permanently lost.</p>
+            <h3>What Microsoft is changing</h3>
+            <p>Read Microsoft's list of next steps, and most of it isn't about the bug. It's about how the failure spread, and how the servers came back. Teams is to fail over only in the affected region, not worldwide. And the gateway is to be split into pools for different workloads, to keep failures apart. Microsoft also plans to bring returning servers back with traffic ramped up gradually, and to load-test on its newest, highest-core hardware. The bug was never new. It had been on those servers since the summer, waiting for a day when everything else lined up.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The 1990 AT&amp;T crash: how one misplaced break statement silenced long-distance calls across America.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/att-1990-crash/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
