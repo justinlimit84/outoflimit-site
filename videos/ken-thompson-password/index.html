@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ken Thompson's Password: How a Unix Creator's Login Was Cracked — outoflimit</title>
+    <meta name="description" content="Ken Thompson's Unix password sat scrambled in a file from about 1980. In 2019 a graphics card needed more than four days to find it. How hashing, slowness and salt protected it, with a lab that runs the real 1979 scramble on your own guess." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/ken-thompson-password/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="It Took 4 Days to Crack a Unix Creator's Password" />
+    <meta property="og:description" content="930 million guesses a second, for more than four days. Try your own guess against the real line from the old Unix password file." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/ken-thompson-password/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/ken-thompson-password.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "It Took 4 Days to Crack a Unix Creator's Password",
+        "description": "Ken Thompson's Unix password sat scrambled in a file from about 1980. In 2019 a graphics card needed more than four days to find it. How hashing, slowness and salt protected it, with a lab that runs the real 1979 scramble on your own guess.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/ken-thompson-password.jpg"],
+        "uploadDate": "2026-12-21T17:30:00+05:30",
+        "duration": "PT6M56S",
+        "embedUrl": "https://www.youtube.com/embed/Nh2adjXaeTE",
+        "contentUrl": "https://www.youtube.com/watch?v=Nh2adjXaeTE",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/kenthompson-DFqzGi9e.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-BvYBOxx2.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-CzTBTNRL.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Secrets</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">It Took 4 Days to Crack a Unix Creator's Password</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-21T12:00:00Z" data-before="Out today · 5:30 PM IST" data-after="21 Dec 2026">21 Dec 2026</span></span>
+            <span class="chip">6:56</span>
+            <span class="chip">Secrets</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="Nh2adjXaeTE" data-yt-release="2026-12-21T12:00:00Z"
+             data-soon-text="Out today · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="It Took 4 Days to Crack a Unix Creator's Password">
+          <img src="/img/ken-thompson-password.jpg" width="1280" height="720" alt="Video thumbnail: the word WRONG in glowing amber beside an overheating graphics card that fires glowing characters at eight empty slots" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">In October 2019, a graphics card was making 930 million guesses a second at one password. It was only eight characters long, and it still took <strong>more than four days</strong>. It had belonged to Ken Thompson, who co-created Unix and had helped design the very protection the card was fighting.</p>
+        <p class="muted">Want to guess it yourself first? The <a href="#lab">lab</a> comes before the answer on this page.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-21T12:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>Ken Thompson's password: 4 days of guessing</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=33s" target="_blank" rel="noopener"><time>0:33</time>The Unix password file from about 1980</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=74s" target="_blank" rel="noopener"><time>1:14</time>When computers stored real passwords: MIT's CTSS</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=114s" target="_blank" rel="noopener"><time>1:54</time>Password hashing: keep the scramble, not the word</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=139s" target="_blank" rel="noopener"><time>2:19</time>Why a fast password scrambler is dangerous</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=185s" target="_blank" rel="noopener"><time>3:05</time>Slow hashing and salt, explained</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=251s" target="_blank" rel="noopener"><time>4:11</time>2019: one graphics card vs 112 years</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=299s" target="_blank" rel="noopener"><time>4:59</time>"ken is done": the password is cracked</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=340s" target="_blank" rel="noopener"><time>5:40</time>What Linux does with your password now</a></li>
+          <li><a href="https://www.youtube.com/watch?v=Nh2adjXaeTE&amp;t=385s" target="_blank" rel="noopener"><time>6:25</time>The quicker way</a></li>
+        </ol>
+
+        <h2>A password file from about 1980</h2>
+        <figure class="figure">
+          <img src="/img/ktp-list.jpg" width="1280" height="720" alt="Rows of thirteen-character scrambles on a dark red background, most of them cracked and red, with ZghOT0eRm4U9s still standing in the middle" loading="lazy" />
+          <figcaption>Twenty scrambles from the same file had already been cracked by October 2019. Thompson's hadn't.</figcaption>
+        </figure>
+        <p>Around 2014, Leah Neukirchen was looking through copies of an old Unix release and found that the password file was still inside. The names in it include Dennis Ritchie, Brian Kernighan, Bill Joy and Ken Thompson. Next to each name there was no password, only thirteen scrambled characters.</p>
+        <p>A scramble like that can't be run backwards. But you can guess a word, scramble it the same way and see if the result matches. Many of the passwords fell fast that way. For Thompson's, Neukirchen tried every mix of lowercase letters and digits. It took several days and found nothing.</p>
+
+        <h2>The day the passwords printed themselves</h2>
+        <figure class="figure">
+          <img src="/img/ktp-printout.jpg" width="1280" height="720" alt="A room of old printing terminals, each with a sheet of paper listing names and passwords" loading="lazy" />
+          <figcaption>Every terminal prints the password file. (3D illustration; the names and passwords shown are made up.)</figcaption>
+        </figure>
+        <p>In the early 1960s, MIT's shared computer, CTSS, kept everyone's real password in one file. One day, two administrators were editing at the same time. One had the password file, and the other had the message of the day that every terminal printed at login. A software error swapped the two. Anyone who logged in got everybody's password, on paper.</p>
+        <p>Robert Morris was using that system. Years later, at Bell Labs, Morris and Thompson worked on the same problem for Unix, and settled on an answer: don't keep the password at all. Unix scrambled what you chose, kept the scramble and threw the original away.</p>
+
+        <h2>Too fast to be safe</h2>
+        <figure class="figure">
+          <img src="/img/ktp-bars.jpg" width="1280" height="720" alt="Seven stacks of glowing dots counting easy passwords: 15 of one character, 72 of two, 464 of three, 477 of four, 706 of five letters, 605 of six lowercase letters, 492 from dictionaries" loading="lazy" />
+          <figcaption>What made 2,831 of the 3,289 passwords easy to find, from the 1979 paper.</figcaption>
+        </figure>
+        <p>Then they attacked their own idea. Their first scrambler imitated an American cipher machine from the Second World War, the M-209, and it was far too quick. Their computer could test about 800 guesses a second, so a quarter of a million dictionary words took five minutes.</p>
+        <p>They collected 3,289 real passwords to see how people chose. <strong>2,831 of them, 86%, were easy to find</strong>: too short, all lowercase, or in a word list. Fifteen were a single character.</p>
+
+        <h2>Slow on purpose, with salt</h2>
+        <figure class="figure">
+          <img src="/img/ktp-salt.jpg" width="1280" height="720" alt="The word sunday scrambled with four different salts, giving four completely different results" loading="lazy" />
+          <figcaption>One word, four salts, four real results from the old Unix scramble.</figcaption>
+        </figure>
+        <p>So they changed the scramble in two ways. It moved to a stronger cipher, run <strong>25 times over</strong> for every guess. You log in once and hardly notice. Someone guessing pays for it every time.</p>
+        <p>And before scrambling, Unix mixed in a small random number, the <strong>salt</strong>. Now two people with the same password get different results, and a ready-made table of scrambled words has to be built 4,096 times, once for each salt. The salt isn't secret. In Thompson's line, <code>ZghOT0eRm4U9s</code>, it's the first two characters.</p>
+        <p>Salt protects a crowd. As their paper points out, it doesn't make any one person's password harder to find.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Guess Ken Thompson's password</h2>
+            <p>This is the real line from the old file, and the real scramble. Type a guess, and your browser runs it through the same 25 rounds Unix used. If all thirteen characters match, you've found it.</p>
+          </div>
+          <div class="lab" data-lab="guess">
+            <div class="lab-top">
+              <span class="lab-title">login: ken</span>
+              <div class="seg" role="group" aria-label="Let the browser guess">
+                <button type="button" class="go" data-action="run" aria-pressed="false">Let your browser guess</button>
+              </div>
+            </div>
+            <div class="gp-stage">
+              <span class="lab-label">In the file, about 1980</span>
+              <div class="gp-cells target" data-out="target" role="img"></div>
+              <label class="lab-label" for="gp-guess">Your guess (make one up, don't type a password you really use)</label>
+              <input id="gp-guess" class="gp-input" data-input="guess" type="text" maxlength="24" value="foobar" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+              <span class="lab-label" style="margin-top:16px">What Unix would store for it</span>
+              <div class="gp-cells" data-out="mine" role="img"></div>
+              <p class="clock-status" data-out="status" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls">
+              <div>
+                <span class="lab-label">Try one</span>
+                <div class="seg" role="group" aria-label="Try a guess">
+                  <button type="button" data-try="123456">123456</button>
+                  <button type="button" data-try="password">password</button>
+                  <button type="button" data-try="unix">unix</button>
+                  <button type="button" data-action="answer">Show me the answer</button>
+                </div>
+                <span class="lab-label" style="margin-top:14px">Change the salt</span>
+                <div class="seg" role="group" aria-label="Salt">
+                  <button type="button" data-salt="Zg" aria-pressed="true">Zg (Thompson's)</button>
+                  <button type="button" data-salt="q7" aria-pressed="false">q7</button>
+                  <button type="button" data-salt="Xk" aria-pressed="false">Xk</button>
+                </div>
+              </div>
+              <div>
+                <span class="lab-label">Your browser, guessing</span>
+                <div class="stats">
+                  <div class="stat"><b data-out="count">0</b><span>guesses made</span></div>
+                  <div class="stat"><b data-out="rate">—</b><span>a second</span></div>
+                  <div class="stat"><b data-out="all">—</b><span>to try every 8 letters and digits</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">Everything runs on this page, and nothing you type is sent anywhere. The scramble is the traditional Unix one, written by us and checked against Linux's own version. Your browser uses a single thread here; the 2019 graphics card managed about 930 million guesses a second.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>112 years, or 50 minutes</h2>
+        <figure class="figure">
+          <img src="/img/ktp-race.jpg" width="1280" height="720" alt="Two bars on a chart that grows tenfold per line: 800 guesses a second for the 1979 computer, 930,000,000 for the graphics card" loading="lazy" />
+          <figcaption>Each line on the chart is ten times the one below it.</figcaption>
+        </figure>
+        <p>In 1979, Morris and Thompson worked out that trying every eight-character password made of lowercase letters and digits would take 112 years. At the speed of the 2019 card, the same search takes about <strong>50 minutes</strong>. But this password used punctuation. With every symbol on the keyboard, a full search could take that card up to 83 days.</p>
+        <p>On a mailing list about Unix history, people compared notes about the last uncracked lines, and Thompson was reading. Someone asked whether anybody had tried capital letters. Thompson named an old teleprinter model, and left it there.</p>
+
+        <h2>The answer</h2>
+        <details class="transcript">
+          <summary>Show the password (spoiler)</summary>
+          <div class="inner">
+        <figure class="figure">
+          <img src="/img/ktp-chess.jpg" width="1280" height="720" alt="A white pawn lifted two squares forward from in front of the queen on a glowing chessboard" loading="lazy" />
+          <figcaption>Pawn from the queen's second square to the queen's fourth.</figcaption>
+        </figure>
+            <p>On 9 October 2019, Nigel Williams wrote to the list: "ken is done." The password was <code>p/q2-q4!</code></p>
+            <p>It's a chess move in the old notation: the pawn in front of the queen goes forward two squares, one of the best-known openings in the game. Thompson knew chess well. At Bell Labs, Thompson and Joe Condon built Belle, the first machine to earn the title of chess master.</p>
+            <p>Thompson's reply was one word: "congrats." Then Rob Pike, who had worked with Thompson at Bell Labs, wrote: "I coulda told you that." Pike had picked it up years before, just from being nearby while it was typed.</p>
+          </div>
+        </details>
+
+        <h2>What your computer does now</h2>
+        <p>The old scramble was built for machines that made hundreds of guesses a second, and its slowness was fixed while computers kept getting faster. It also read only the first eight characters of whatever you typed.</p>
+        <p>Linux still does what they designed: scramble it, salt it, make it slow. Now the slowness can be turned up, and the length limit is gone. We timed both on one core of the same computer. The old way managed about <strong>360,000 guesses a second</strong>. Today's default, yescrypt, managed <strong>about 80</strong>.</p>
+        <p>None of that saves a password near the top of every guesser's list. Current US government guidelines ask for at least fifteen characters when a password is your only protection.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Read the 1979 paper.</strong> It's short and clear, and its table of real people's passwords is worth the visit. Linked below.</li>
+          <li><strong>What happened when nobody listened:</strong> in 1988, a worm guessed its way into accounts with a short list of common passwords. <a href="/videos/morris-worm/">Read that story</a>.</li>
+          <li><strong>A question to chase:</strong> if a password can be learned by watching someone type it, what should replace it?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://rist.tech.cornell.edu/6431papers/MorrisThompson1979.pdf" rel="noopener" target="_blank">Robert Morris and Ken Thompson, "Password Security: A Case History", 1979</a><span class="why">The CTSS accident, the 3,289 passwords, the 25 rounds, the salt and the 112 years.</span></li>
+          <li><a href="https://www.tuhs.org/pipermail/tuhs/2019-October/018917.html" rel="noopener" target="_blank">Nigel Williams on the Unix Heritage Society list, 9 October 2019 (spoiler)</a><span class="why">The crack itself: the card, its speed and "4+ days".</span></li>
+          <li><a href="https://www.tuhs.org/pipermail/tuhs/2019-October/018930.html" rel="noopener" target="_blank">Rob Pike on the same list (spoiler)</a><span class="why">The last word.</span></li>
+          <li><a href="https://leahneukirchen.org/blog/archive/2019/10/ken-thompson-s-unix-password.html" rel="noopener" target="_blank">Leah Neukirchen, "Ken Thompson's Unix password", October 2019 (spoiler)</a><span class="why">Finding the file, and the search that found nothing.</span></li>
+          <li><a href="https://manpages.debian.org/bookworm/libcrypt-dev/crypt.5" rel="noopener" target="_blank">The Linux crypt(5) manual page</a><span class="why">The old format's limits, and what replaced it.</span></li>
+          <li><a href="https://pages.nist.gov/800-63-4/sp800-63b/authenticators" rel="noopener" target="_blank">NIST SP 800-63B-4, password guidelines</a><span class="why">The fifteen-character minimum.</span></li>
+          <li><a href="https://spectrum.ieee.org/in-1983-this-bell-labs-computer-was-the-first-machine-to-become-a-chess-master" rel="noopener" target="_blank">IEEE Spectrum on Belle</a><span class="why">The first machine to become a chess master.</span></li>
+          <li>Our own test, 20 December 2026<span class="why">360,000 and 80 guesses a second: one core of a Ryzen 7 7700, Ubuntu's default settings, three runs each.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration (spoilers)</summary>
+          <div class="inner">
+            <h3>Ken Thompson's password: 4 days of guessing</h3>
+            <p>This computer has spent four days trying to guess one password. Nine hundred and thirty million guesses. Every second. It's only eight characters long. It belongs to Ken Thompson, who co-created Unix. Its ideas still run inside your phone. Around 1980, a computer scrambled it, and saved only this. Twenty others from the same computer have already been cracked. Not this one. And the answer, if it ever comes, won't be a word, a name or a date. And somebody else already knew it.</p>
+            <h3>The Unix password file from about 1980</h3>
+            <p>Around 2014, Leah Neukirchen was looking through copies of an old Unix release from about 1980. The password file was still inside. And the names in it read like a hall of fame: Dennis Ritchie, Brian Kernighan, Bill Joy, Ken Thompson. But next to each name there was no password. Only thirteen scrambled characters. You can't run the scramble backwards. But you can guess a word, scramble it the same way, and see if it matches. So Neukirchen started guessing, and many of them fell fast. "Foobar". "Network". "Whatnot". Thompson's didn't. Neukirchen tried every mix of lowercase letters and digits. It took several days, and found nothing.</p>
+            <h3>When computers stored real passwords: MIT's CTSS</h3>
+            <p>To see what was in the way, you have to go back to when computers simply wrote your password down. In the early 1960s, MIT had a computer that many people could use at once, called CTSS. Everyone had a password, and the real passwords sat in one file. One day, two administrators were editing at the same time. One had the password file. The other had the daily message, the one every terminal printed when you logged in. Then a software error swapped their two files. So what did the terminals print? The password file. Everyone's password, on every terminal that logged in. One of the people using that computer was Robert Morris.</p>
+            <h3>Password hashing: keep the scramble, not the word</h3>
+            <p>Years later, at Bell Labs, Morris and Thompson were working on the same problem, for Unix. Their answer: the password should not be in the computer at all. Unix would scramble what you chose, keep the scramble, and throw the original away. Next time, it scrambles what you type, and compares. The idea was that anyone could read that file, and it still wouldn't help them. So they tried to prove themselves wrong.</p>
+            <h3>Why a fast password scrambler is dangerous</h3>
+            <p>Their first scrambler copied an American cipher machine from the Second World War, the M-209. And it had an odd problem for a security tool. It was too fast. Their computer could test eight hundred guesses a second. Every password of five lowercase letters: about four hours. A dictionary of a quarter of a million words: five minutes. So they collected three thousand, two hundred and eighty-nine real passwords. How many do you think were easy to find? Two thousand, eight hundred and thirty-one. Eighty-six percent. Too short, or all lowercase, or a name, or a word from the dictionary. Fifteen of them were one character long. They made Unix nag people to choose better ones. But the scrambling had to change too.</p>
+            <h3>Slow hashing and salt, explained</h3>
+            <p>First, they made it slow, on purpose. They switched to a stronger scrambler, and ran it twenty-five times over for every single guess. You log in once, so you barely notice. Someone guessing pays for it every time. But there was another hole. If two people pick the same password, they get the same scramble. So you scramble a word once, and check it against everyone. Or scramble the whole dictionary in advance, and just look the answers up. Their fix was a small random number, mixed in before the scrambling. They called it the salt. Same password, different salt, and the result looks nothing alike. With four thousand and ninety-six possible salts, that ready-made table has to be built four thousand and ninety-six times. And it isn't even secret. Look at Thompson's line again. The first two characters, Zg: that's the salt. But salt protects a crowd. Their own paper says it does nothing to slow down an attack on one person. So Thompson had two things left: the slow scramble, and whatever was typed on that keyboard. And one other person already knew what that was.</p>
+            <h3>2019: one graphics card vs 112 years</h3>
+            <p>In October 2019, the old file came up on a mailing list about Unix history. Neukirchen posted the ones that were still uncracked. Ken Thompson was on that list, reading. Someone asked whether anybody had tried capital letters. Thompson replied with the model number of an old teleprinter, and left it there. Meanwhile, Nigel Williams had put a graphics card on it. Thompson's old computer managed eight hundred guesses a second, on the fast scrambler. This card did nine hundred and thirty million, on the slow one. In 1979, they worked out that trying every eight-character password of lowercase letters and digits would take a hundred and twelve years. The card could do it in about fifty minutes. But Thompson had used punctuation. Add every symbol on the keyboard, and it could take the card eighty-three days.</p>
+            <h3>"ken is done": the password is cracked</h3>
+            <p>It took a little over four. On October 9th, Williams wrote to the list: "ken is done." p/q2-q4! Do you recognise it? It's a chess move. In the old way of writing chess, it means: pawn, from the queen's second square to the queen's fourth. One of the best-known openings in the game. At Bell Labs, Thompson and Joe Condon had built Belle, the first machine to become a chess master. About three hours after the answer went up, Thompson replied. One word. "Congrats." That wasn't the last reply. But the lock had already lost, and here's why.</p>
+            <h3>What Linux does with your password now</h3>
+            <p>It was built for computers that made hundreds of guesses a second. Its slowness was fixed, while computers kept getting faster. It also read only the first eight characters. Type twenty, and it ignored the rest. Linux still does what they designed: scramble it, salt it, make it slow. But now the slowness is a dial, and the length limit is gone. We ran both on the same computer. The old way: about three hundred and sixty thousand guesses a second. The one Linux uses now: about eighty. But no scrambling can save a password that's near the top of the list. Guessing is slow, and the first guess is still "123456". So make it long. Current US government guidelines say at least fifteen characters, if the password is your only protection.</p>
+            <h3>The quicker way</h3>
+            <p>In the end, Thompson's password took a graphics card, more than four days, and roughly three hundred trillion guesses. But there had been a quicker way. Rob Pike, who worked with Thompson at Bell Labs, read the news and wrote: "I coulda told you that." Pike had already picked it up, just from being nearby while it was typed.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>The Morris Worm: in 1988, one program got out of hand and took down a good part of the internet.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/morris-worm/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
