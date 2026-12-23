@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake Padlocks Can't Hide: The Merkle Tree Trick — outoflimit</title>
+    <meta name="description" content="In 2011 a fake google.com certificate, signed by an authority every browser trusted, kept its padlock. How Certificate Transparency and a Merkle tree from a 1979 patent made fakes public, with a lab where you build the tree and climb a proof yourself." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/merkle-tree/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="Fake Padlocks Can't Hide: The Merkle Tree Trick" />
+    <meta property="og:description" content="A fake Google certificate kept its padlock in 2011. Today every certificate sits in a public log you can check with about 33 fingerprints. Build the tree yourself." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/merkle-tree/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/merkle-tree.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Fake Padlocks Can't Hide: The Merkle Tree Trick",
+        "description": "In 2011 a fake google.com certificate, signed by an authority every browser trusted, kept its padlock. How Certificate Transparency and a Merkle tree from a 1979 patent made fakes public, with a lab where you build the tree and climb a proof yourself.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/merkle-tree.jpg"],
+        "uploadDate": "2026-12-24T17:30:00+05:30",
+        "duration": "PT6M49S",
+        "embedUrl": "https://www.youtube.com/embed/gxfUB-8rMB4",
+        "contentUrl": "https://www.youtube.com/watch?v=gxfUB-8rMB4",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/merkle-BmgN1h_W.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-BCEvuPDQ.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-BoX-TdGr.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Secrets</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">Fake Padlocks Can't Hide: The Merkle Tree Trick</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-24T12:00:00Z" data-before="Out Thu 24 Dec · 5:30 PM IST" data-after="24 Dec 2026">Out Thu 24 Dec · 5:30 PM IST</span></span>
+            <span class="chip">6:49</span>
+            <span class="chip">Secrets</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="gxfUB-8rMB4" data-yt-release="2026-12-24T12:00:00Z"
+             data-soon-text="Out Thu 24 Dec · 5:30 PM IST — tap to subscribe and get notified"
+             data-title="Fake Padlocks Can't Hide: The Merkle Tree Trick">
+          <img src="/img/merkle-tree.jpg" width="1280" height="720" alt="A laptop in a dark room showing mail.google.com with an orange padlock and the words FAKE LOCK" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">August 2011. Someone in Iran opens Gmail in Chrome, and Chrome refuses the page. The page looked normal, and its certificate was signed by a company <strong>every browser trusted</strong>. But Google had never asked for it.</p>
+        <p class="muted">Today every certificate goes into a public log, and a tree from a 1979 patent lets your browser check it with a handful of fingerprints. <a href="#lab">Build the tree and climb it yourself</a>.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-24T12:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>The fake Google certificate and the Merkle tree</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=49s" target="_blank" rel="noopener"><time>0:49</time>How HTTPS certificates and authorities work</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=69s" target="_blank" rel="noopener"><time>1:09</time>The DigiNotar hack: 531 fake certificates</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=112s" target="_blank" rel="noopener"><time>1:52</time>Why banning DigiNotar wasn't enough</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=137s" target="_blank" rel="noopener"><time>2:17</time>Certificate Transparency: public logs</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=176s" target="_blank" rel="noopener"><time>2:56</time>Ralph Merkle's 1979 hash tree patent</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=222s" target="_blank" rel="noopener"><time>3:42</time>Merkle proofs: 20 hashes for a million entries</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=257s" target="_blank" rel="noopener"><time>4:17</time>A real CT log: 7 billion entries, 33 hashes</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=277s" target="_blank" rel="noopener"><time>4:37</time>Merkle trees in Bitcoin blocks</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=293s" target="_blank" rel="noopener"><time>4:53</time>How CT logs caught Symantec's google.com cert</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=344s" target="_blank" rel="noopener"><time>5:44</time>Chrome's 2018 rule: logged or no padlock</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=365s" target="_blank" rel="noopener"><time>6:05</time>The signed log receipts behind your padlock</a></li>
+          <li><a href="https://www.youtube.com/watch?v=gxfUB-8rMB4&amp;t=389s" target="_blank" rel="noopener"><time>6:29</time>Check any website on crt.sh</a></li>
+        </ol>
+
+        <h2>A padlock anyone could sign</h2>
+        <p>Every site with a padlock hands your browser a certificate: a small ID card that names the website and is signed by a <strong>certificate authority</strong>. Your browser ships with a list of these authorities and trusts every one of them, and any one of them can sign a card for any website. Including google.com.</p>
+        <p>Investigators later counted around <strong>300,000 IP addresses</strong> whose browsers checked the fake Google card, over 99 percent of them in Iran. Whoever held it could sit between those people and their mail while most browsers still showed the padlock. Chrome caught it only because Google had built in a list for its own sites. For any other website, nothing would have looked wrong.</p>
+
+        <h2>DigiNotar, broken into</h2>
+        <figure class="figure">
+          <img src="/img/mk-servers.jpg" width="1280" height="720" alt="A row of server racks in blue light with orange certificate cards spilling out of them, under the caption 531 fake certificates" loading="lazy" />
+          <figcaption>Inside DigiNotar's network, the intruders signed 531 fake certificates.</figcaption>
+        </figure>
+        <p>The card came from DigiNotar, a small Dutch authority. The intruders signed <strong>531 fake certificates</strong>: Google, Microsoft, Mozilla, the CIA, Britain's MI6. They left a signature in one of their scripts, <em>Janam Fadaye Rahbar</em>, roughly "I will sacrifice my soul for my leader". The same words had turned up that March in a break-in at another authority, Comodo.</p>
+        <p>The Google card was signed on July 10 and worked for about seven weeks, because nothing was built to see it: an authority signs a card, and only the browser it's sent to ever looks at it. Browsers blocked every DigiNotar card, and three weeks later the company was declared bankrupt. But the next fake card could still exist in secret. That was the real flaw.</p>
+
+        <h2>Write every card into a public log</h2>
+        <p>Three Google engineers, Ben Laurie, Adam Langley and Emilia Kasper, proposed <strong>Certificate Transparency</strong>: every certificate goes into public logs before browsers accept it, so a site's owner can watch for cards with their name on them that they never asked for.</p>
+        <p>That only works if a log can't cheat, by quietly deleting an entry or showing different people different versions, and if it can be checked without downloading it, because a log holds billions of cards. The answer was 34 years old.</p>
+
+        <h2>Ralph Merkle's tree</h2>
+        <figure class="figure">
+          <img src="/img/mk-patent.jpg" width="1280" height="720" alt="The first page of US Patent 4,309,569 by Ralph Merkle, with its drawing of a binary tree of hashes" loading="lazy" />
+          <figcaption>US Patent 4,309,569, filed in 1979. The tree is FIG. 1. (Public domain.)</figcaption>
+        </figure>
+        <p>In 1979, Ralph Merkle, at Stanford, filed a patent for signing messages. Inside it is a drawing of a tree built from <strong>hashes</strong>. A hash turns any data into a short fingerprint, and changing one letter changes the fingerprint completely.</p>
+        <p>Hash each certificate, pair the fingerprints up and hash each pair, then pair the pairs, until one fingerprint is left at the top: the <strong>root</strong>. Edit one character of one card and its fingerprint changes, then its pair's, then every level above it, up to the root. So the log signs its root and publishes it. Rewrite anything, and the root no longer matches.</p>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Build a Merkle tree, then climb it</h2>
+            <p>Eight certificates in a tiny log, hashed with real SHA-256 the way Certificate Transparency logs do it. Change a letter in any card and watch the change climb to the root. Pick a card to see its proof: the only fingerprints you need to show it's in the log.</p>
+          </div>
+          <div class="lab" data-lab="merkle">
+            <div class="lab-top">
+              <span class="lab-title">a log of 8 cards</span>
+              <div class="seg">
+                <button type="button" data-action="tweak">Forge the picked card</button>
+                <button type="button" data-action="reset">Undo all changes</button>
+              </div>
+            </div>
+            <div class="mk-stage">
+              <svg data-out="tree" role="group" aria-label="The Merkle tree: eight card fingerprints at the bottom, paired and hashed up to one root. Press a bottom box to pick that card."></svg>
+              <div class="mk-cards">
+                <label><span>1</span><input data-card="0" spellcheck="false" autocomplete="off" aria-label="Card 1" /></label>
+                <label><span>2</span><input data-card="1" spellcheck="false" autocomplete="off" aria-label="Card 2" /></label>
+                <label><span>3</span><input data-card="2" spellcheck="false" autocomplete="off" aria-label="Card 3" /></label>
+                <label><span>4</span><input data-card="3" spellcheck="false" autocomplete="off" aria-label="Card 4" /></label>
+                <label><span>5</span><input data-card="4" spellcheck="false" autocomplete="off" aria-label="Card 5" /></label>
+                <label><span>6</span><input data-card="5" spellcheck="false" autocomplete="off" aria-label="Card 6" /></label>
+                <label><span>7</span><input data-card="6" spellcheck="false" autocomplete="off" aria-label="Card 7" /></label>
+                <label><span>8</span><input data-card="7" spellcheck="false" autocomplete="off" aria-label="Card 8" /></label>
+              </div>
+              <p class="mk-root">root <code data-out="root"></code></p>
+            </div>
+            <p class="clock-status mk-status" data-out="status" aria-live="polite"></p>
+            <div class="lab-controls">
+              <div>
+                <span class="lab-label">Climb the picked card's proof</span>
+                <ol class="mk-steps" data-out="steps"></ol>
+              </div>
+              <div>
+                <span class="lab-label">The check</span>
+                <div class="stats">
+                  <div class="stat"><b data-out="remembered">?</b><span>remembered root</span></div>
+                  <div class="stat"><b data-out="count">3</b><span>in the proof</span></div>
+                  <div class="stat good"><b data-out="result">?</b><span>after the climb</span></div>
+                </div>
+                <span class="lab-label" style="margin-top:18px">Now make the log bigger: <b data-out="n">8</b> cards</span>
+                <input class="range" type="range" min="0" max="4" step="1" value="0" data-in="size" aria-label="Number of cards in the log" />
+                <p class="mk-scale">A proof is <b data-out="k">3</b> fingerprints, <b data-out="bytes">96</b> bytes. Double the log, and it costs one more.</p>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">The boxes show the first four characters of each SHA-256 fingerprint. Leaves and pairs are hashed with the prefixes from RFC 6962, the Certificate Transparency standard: a 0 byte before a card, a 1 byte before a pair. The cards use names reserved for examples, so none is a real site. The biggest size is the Cloudflare log from the video, which held 6,919,967,568 entries on December 22, 2026. Everything runs on this page.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>Twenty fingerprints for a million cards</h2>
+        <figure class="figure">
+          <img src="/img/mk-proof.jpg" width="1280" height="720" alt="A triangle of a million cards with one path climbing from your card to the root, beside a browser panel reading 20 fingerprints" loading="lazy" />
+          <figcaption>One neighbor per level. A tree of a million cards is only twenty levels tall.</figcaption>
+        </figure>
+        <p>To prove your card is in a log of a million, the log sends one neighbor fingerprint per level: <strong>twenty</strong>. Hash your way up, and if you land on the published root, your card is in there. A real log run by Cloudflare held almost seven billion entries this week. Checking one takes <strong>33 fingerprints</strong>, about a kilobyte. The same tree proves the log never deleted anything: a handful of fingerprints links last week's root to today's. It's the same tree inside every Bitcoin block, so a phone can check one payment without downloading the block.</p>
+
+        <h2>The logs catch Symantec</h2>
+        <figure class="figure">
+          <img src="/img/mk-symantec.jpg" width="1280" height="720" alt="A certificate card for google.com signed by Thawte, valid from September 14, 2015, with the note Thawte is owned by Symantec" loading="lazy" />
+          <figcaption>September 14, 2015: a google.com certificate nobody at Google asked for, found in the logs.</figcaption>
+        </figure>
+        <p>From January 2015, Chrome required logging for the top-grade certificates, the ones that showed a company's name in the address bar. On September 14, one appeared in the logs for google.com, and Google had never asked for it. It was signed by <strong>Symantec</strong>, through its Thawte brand. Symantec called it an internal test, valid for one day.</p>
+        <p>Google searched the logs and found more within minutes. Symantec's next audit turned up <strong>164 more test certificates</strong> across 76 domains, and over 2,000 for domains that were never even registered. Most of those cards never had to go into a log, and Google said that if they had, the problem would likely have been caught sooner. Two years later, Chrome stopped trusting Symantec's old certificates altogether.</p>
+
+        <h2>Logged, or no padlock</h2>
+        <p>Every certificate issued after <strong>April 30, 2018</strong> must be in the logs, or Chrome shows an error instead of a padlock. When this page loaded, your browser was handed signed receipts from at least two logs, each a promise that the card is in that log's tree or will be soon, and other computers check that every log keeps its promise. It doesn't stop a bad card from being signed. It makes sure someone can see it.</p>
+
+        <h2>Check any site yourself</h2>
+        <figure class="figure">
+          <img src="/img/mk-crtsh.jpg" width="1280" height="720" alt="A crt.sh search for outoflimit.com listing five certificates from Let's Encrypt and GoDaddy with their IDs and dates" loading="lazy" />
+          <figcaption>crt.sh, a search for outoflimit.com on December 22, 2026.</figcaption>
+        </figure>
+        <p>Search any website's name on <a href="https://crt.sh/" rel="noopener" target="_blank">crt.sh</a> and you'll see every certificate it has had in recent years, including any its owner never asked for. crt.sh is a free service and is sometimes slow; if a search fails, wait a moment and try again.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Look up a site you use every day on crt.sh.</strong> Who signed its certificates, and how often are they renewed?</li>
+          <li><strong>Another trust problem from the same era:</strong> <a href="/videos/ken-thompson-password/">Ken Thompson's Unix password, a hash that took a graphics card more than four days to crack in 2019</a>.</li>
+          <li><strong>A question to chase:</strong> the logs show a fake card, but someone still has to look. Who watches the logs for your bank's name?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.sec.gov/Archives/edgar/data/1044777/000119312511241796/dex992.htm" rel="noopener" target="_blank">Fox-IT interim report on DigiNotar (Operation Black Tulip), September 5, 2011</a><span class="why">531 certificates, the July 10 Google card, about 300,000 IP addresses, 99% in Iran, the signature in the script.</span></li>
+          <li><a href="https://security.googleblog.com/2011/08/update-on-attempted-man-in-middle.html" rel="noopener" target="_blank">Google Security Blog, August 29, 2011</a><span class="why">The fake certificate and how Chrome caught it.</span></li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc6962" rel="noopener" target="_blank">RFC 6962, Certificate Transparency (Laurie, Langley, Kasper, 2013)</a><span class="why">Public logs, Merkle tree hashing, audit proofs and signed receipts.</span></li>
+          <li><a href="https://patents.google.com/patent/US4309569" rel="noopener" target="_blank">US Patent 4,309,569, Ralph Merkle, filed 1979</a><span class="why">The tree of hashes.</span></li>
+          <li><a href="https://ct.cloudflare.com/logs/nimbus2026/ct/v1/get-sth" rel="noopener" target="_blank">Cloudflare Nimbus2026 log, signed tree head</a><span class="why">The size of a real log (almost seven billion entries) and the 33-fingerprint proof.</span></li>
+          <li><a href="https://security.googleblog.com/2015/09/improved-digital-certificate-security.html" rel="noopener" target="_blank">Google Security Blog, September 18, 2015</a> and <a href="https://security.googleblog.com/2015/10/sustaining-digital-certificate-security.html" rel="noopener" target="_blank">October 28, 2015</a><span class="why">The Symantec google.com certificate, the audit's numbers and the logging order.</span></li>
+          <li><a href="https://security.googleblog.com/2017/09/chromes-plan-to-distrust-symantec.html" rel="noopener" target="_blank">Google Security Blog, Chrome's plan to distrust Symantec, September 2017</a><span class="why">Chrome stops trusting Symantec's old certificates.</span></li>
+          <li><a href="https://chromium.googlesource.com/chromium/src/+/3876bf6f5d1152a40333fbd3d2153c92b43bb03b/net/docs/certificate-transparency.md" rel="noopener" target="_blank">Chromium Certificate Transparency policy</a><span class="why">Certificates issued after April 30, 2018 must be logged.</span></li>
+          <li><a href="https://bitcoin.org/bitcoin.pdf" rel="noopener" target="_blank">Bitcoin whitepaper, sections 7 and 8</a><span class="why">The same tree in every block, and checking a payment without the block.</span></li>
+          <li><a href="https://www.dutchnews.nl/2011/09/diginotar_declared_bankrupt/" rel="noopener" target="_blank">DutchNews, DigiNotar declared bankrupt, September 2011</a><span class="why">The bankruptcy.</span></li>
+        </ol>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>The fake Google certificate and the Merkle tree</h3>
+            <p>August 2011. Someone in Iran opens Gmail in Chrome, and Chrome refuses the page. The page looked normal. Its certificate, the ID card that puts the padlock there, was signed by a company every browser trusted. But Google had never asked for it. Investigators later counted around three hundred thousand addresses whose browsers checked that same card. Over ninety-nine percent were in Iran. Whoever held it could sit between those people and their mail, and most browsers would still show the padlock. Chrome caught it only because Google had built in a list for its own sites. For any other website, nothing would have looked wrong. What Google built next is running in your browser right now. It uses a trick from 1979 to put every padlock into a public log. And four years later, it caught one of the biggest names in web security.</p>
+            <h3>How HTTPS certificates and authorities work</h3>
+            <p>Every time a site shows a padlock, it hands your browser a certificate. It names the website it belongs to. And it's signed by a company your browser trusts to check that: a certificate authority. Your browser comes with a built-in list of these authorities, and it trusts every one of them. Any one of them can sign a card for any website. Including google.com.</p>
+            <h3>The DigiNotar hack: 531 fake certificates</h3>
+            <p>In the summer of 2011, one was. DigiNotar, a small Dutch authority. The intruders signed five hundred and thirty-one fake cards: Google, Microsoft, Mozilla, the CIA, Britain's MI6. And they left a signature in one of their scripts. Janam Fadaye Rahbar. Roughly: I will sacrifice my soul for my leader. The same words had turned up that March, in a break-in at another authority, Comodo. Someone was signing their work inside the companies that sign everyone else's. The Google card was signed on July tenth. It worked for about seven weeks. Because nothing was built to see it. An authority signs a card, and only the browser it's sent to ever looks at it.</p>
+            <h3>Why banning DigiNotar wasn't enough</h3>
+            <p>So how would you fix it? Any authority can sign for anyone. What would you change? Banning DigiNotar after the fact didn't help the people already caught. And Chrome's built-in list only covered sites that asked to be on it, one by one. Browsers blocked every DigiNotar card. Three weeks later, the company was declared bankrupt. But the next fake card could still exist in secret. That was the real flaw.</p>
+            <h3>Certificate Transparency: public logs</h3>
+            <p>So three Google engineers, Ben Laurie, Adam Langley and Emilia Kasper, proposed the opposite. Every certificate gets written into public logs before browsers will accept it. Then Google, or anyone, can watch the logs for a card with their name on it that they never asked for. But a public list only helps if whoever runs it can't cheat. It could quietly delete an entry. Or show you one version and Google another. And it has to be easy to check. A log holds billions of cards; your browser can't download them all. They needed a list that can't be rewritten in secret, and can be checked without downloading it. The answer was thirty-four years old.</p>
+            <h3>Ralph Merkle's 1979 hash tree patent</h3>
+            <p>In 1979, Ralph Merkle, at Stanford, filed a patent for signing messages. Inside it is a drawing of a tree, built from hashes. A hash turns any data into a short fingerprint. Change one letter, and the fingerprint changes completely. Start with eight certificates. Hash each one. Pair them up, and hash each pair together. Then pair the pairs, until one fingerprint is left at the top: the root. That one root stands for every card below it. Say someone edits one card. One character. Its fingerprint changes. So does its pair's. So does the next level, all the way up. The root changes. So the log signs its root and publishes it. Rewrite anything, and the root no longer matches.</p>
+            <h3>Merkle proofs: 20 hashes for a million entries</h3>
+            <p>Now the hard part: proving your card is in there, without the rest. Say the log holds a million cards. To prove yours is one of them, how many fingerprints do you think you need? Twenty. Your card is a leaf. To climb to the root, at each level you only need the one fingerprint beside yours. One neighbor per level. And a tree of a million cards is only twenty levels tall. So the log sends twenty fingerprints. You hash your way up, and if you land on the published root, your card is in there. Double the log, and it costs you one more fingerprint.</p>
+            <h3>A real CT log: 7 billion entries, 33 hashes</h3>
+            <p>One log, run by Cloudflare, held almost seven billion entries this week. Checking one takes thirty-three. Thirty-three fingerprints. About a kilobyte, out of seven billion cards. The same tree also proves the log never deleted anything. A handful of fingerprints links last week's root to today's.</p>
+            <h3>Merkle trees in Bitcoin blocks</h3>
+            <p>It's the same tree inside every Bitcoin block, so a phone can check that one payment is in a block without downloading the block. Merkle drew it to sign messages. Decades later, it was keeping watch over the authorities. You can build one and climb it yourself at outoflimit.com.</p>
+            <h3>How CT logs caught Symantec's google.com cert</h3>
+            <p>From January 2015, Chrome required logging for the top-grade certificates, the ones that showed a company's name in the address bar. On September 14th, one appeared in the logs for google.com. Google had never asked for it. Not a hacker this time. Who do you think signed it? Symantec, through its Thawte brand. Symantec said it was an internal test. The card was valid for one day. It wasn't. Google searched the logs and, in a few minutes, found more. Symantec's next audit turned up a hundred and sixty-four more test certificates across seventy-six domains, and over two thousand for domains that were never even registered. Most of those cards never had to go into a log. Google said if they had, the problem would likely have been caught sooner. Google told Symantec to log every certificate it issued, starting June 2016.</p>
+            <h3>Chrome's 2018 rule: logged or no padlock</h3>
+            <p>Two years later, Chrome stopped trusting Symantec's old certificates altogether. Every new certificate issued after April 30th, 2018 must be in the logs, or Chrome shows an error instead of a padlock. That's the answer to the user in Iran. Back then, only Google's own sites had a guard. Now every site's cards are in the open, where their owners can look.</p>
+            <h3>The signed log receipts behind your padlock</h3>
+            <p>When this page loaded, your browser was handed its certificate and signed receipts from at least two logs. Each receipt is a promise from the log: this card is in my tree, or it will be soon. Other computers then check that every log kept its promise. It doesn't stop a bad card from being signed. It makes sure someone can see it. The padlock didn't get harder to fake. Faking it just stopped being a secret.</p>
+            <h3>Check any website on crt.sh</h3>
+            <p>Search any website's name on crt.sh, and you'll see every certificate it has had in recent years, including any its owner never asked for.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>Ken Thompson's Unix password sat scrambled in a file from about 1980. In 2019, a graphics card needed more than four days to find it.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/ken-thompson-password/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
