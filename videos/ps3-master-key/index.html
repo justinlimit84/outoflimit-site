@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Simple Math Bug That Exposed Sony's PS3 Key — outoflimit</title>
+    <meta name="description" content="Two files signed by Sony were enough to work out a PS3 master key. How one repeated number gave it away, why an update couldn't fix it, and a lab where you steal a small key yourself." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/ps3-master-key/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="The Simple Math Bug That Exposed Sony's PS3 Key" />
+    <meta property="og:description" content="One number, used twice. Do the subtraction yourself and steal a small secret key." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/ps3-master-key/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/ps3-master-key.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "The Simple Math Bug That Exposed Sony's PS3 Key",
+        "description": "Two files signed by Sony were enough to work out a PS3 master key. How one repeated number gave it away, why an update couldn't fix it, and a lab where you steal a small key yourself.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/ps3-master-key.jpg"],
+        "uploadDate": "2026-12-28T17:30:00+05:30",
+        "duration": "PT7M48S",
+        "embedUrl": "https://www.youtube.com/embed/WFEC5LgbYmQ",
+        "contentUrl": "https://www.youtube.com/watch?v=WFEC5LgbYmQ",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/ps3-mf5Z30gK.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-mlSQMe7Y.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-BqTGjIys.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Secrets</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">The Simple Math Bug That Exposed Sony's PS3 Key</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-28T12:00:00Z" data-before="Out Mon 28 Dec · 5:30 PM IST" data-after="28 Dec 2026">Out Mon 28 Dec · 5:30 PM IST</span></span>
+            <span class="chip">7:48</span>
+            <span class="chip">Secrets</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="WFEC5LgbYmQ" data-yt-release="2026-12-28T12:00:00Z" data-soon-text="Out Mon 28 Dec · 5:30 PM IST — tap to subscribe and get notified" data-title="The Simple Math Bug That Exposed Sony's PS3 Key">
+          <img src="/img/ps3-master-key.jpg" width="1280" height="720" alt="A gold key slides out of the disc slot of a dark game console, with the words SAME NUMBER TWICE" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">Two files, both signed by Sony, were enough to work out Sony's secret key. Sony had made <strong>one mistake, with one number</strong>. The rest took subtraction, and a little division.</p>
+        <p class="muted">You don't have to take that on trust. <a href="#lab">Steal a small key yourself</a>, with the same steps.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-28T12:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>How the PS3 master key got out</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=34s" target="_blank" rel="noopener"><time>0:34</time>When the PS3 could run Linux</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=78s" target="_blank" rel="noopener"><time>1:18</time>Why Sony removed Install Other OS</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=110s" target="_blank" rel="noopener"><time>1:50</time>How Sony's digital signatures work</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=148s" target="_blank" rel="noopener"><time>2:28</time>The random number that hides the key</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=206s" target="_blank" rel="noopener"><time>3:26</time>What if the random number is used twice?</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=234s" target="_blank" rel="noopener"><time>3:54</time>Work out the secret key by hand</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=271s" target="_blank" rel="noopener"><time>4:31</time>"Sony's ECDSA code": always return 4</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=296s" target="_blank" rel="noopener"><time>4:56</time>How fail0verflow broke into the PS3</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=324s" target="_blank" rel="noopener"><time>5:24</time>The "Epic Fail" slide</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=339s" target="_blank" rel="noopener"><time>5:39</time>George Hotz publishes a PS3 key</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=372s" target="_blank" rel="noopener"><time>6:12</time>Sony v. George Hotz</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=399s" target="_blank" rel="noopener"><time>6:39</time>The Android Bitcoin wallet flaw, 2013</a></li>
+          <li><a href="https://www.youtube.com/watch?v=WFEC5LgbYmQ&amp;t=428s" target="_blank" rel="noopener"><time>7:08</time>RFC 6979: signing without a random number</a></li>
+        </ol>
+
+        <h2>A console with an open door</h2>
+        <p>The PlayStation 3 arrived in 2006 with something odd for a game console: a menu item called "Install Other OS". Use it, and your console could also run Linux. Everything else a PS3 runs has to carry proof that Sony approved it.</p>
+        <p>Then Sony closed the door. A new slim model came without the feature, and on April 1, 2010, an update removed it from the older consoles too. Sony's stated reason was "security concerns". You could refuse the update, but then you couldn't sign in to the PlayStation Network. On stage, the hackers described it as Sony's reaction to a hack that George Hotz had released in January 2010, which ran from Linux.</p>
+        <p>So to run your own code, you now had to get past Sony's proof.</p>
+
+        <h2>Two numbers and a secret</h2>
+        <p>That proof is called a digital signature: two numbers, R and S, attached to the file. Making them takes a secret key that only Sony has. Checking them takes a public key, and that one can sit inside every console.</p>
+        <p>The secret key goes into every signature, and every signature gets handed out. What hides it is a second secret: for each signature, the signer picks a new random number, uses it once, and tells no one. R comes from that random number alone. S mixes everything together:</p>
+        <pre class="steps">S = (fingerprint + secret key × R) ÷ random number</pre>
+        <p>An attacker sees the fingerprint, R and S. That's one equation with two unknowns. A second signature brings a second equation, but also a new random number, so the attacker is always one short.</p>
+
+        <h2>Unless a number is used twice</h2>
+        <figure class="figure">
+          <img src="/img/ps3-same-r.jpg" width="1280" height="720" alt="Two signature cards side by side. Signature 1 shows 13, 10 and 11, signature 2 shows 4, 10 and 8, and the two tens are lit up orange" loading="lazy" />
+          <figcaption>Same random number, same R. Anyone can see it.</figcaption>
+        </figure>
+        <p>First, it shows: R comes only from the random number, so the same number gives the same R. And now there are two equations with only two unknowns. The part with the key is identical in both. Subtract one from the other, and it disappears.</p>
+        <figure class="figure">
+          <img src="/img/ps3-subtract.jpg" width="1280" height="720" alt="Two equations, one above the other. After subtracting, the part with the key is gone and a box reads: no key left" loading="lazy" />
+          <figcaption>Subtract, and the key drops out. What is left gives up the random number.</figcaption>
+        </figure>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Steal the key</h2>
+            <p>These are the two signatures from the video. Everything you need is on the cards. Can you get the secret key out?</p>
+          </div>
+          <div class="lab" data-lab="stealkey">
+            <div class="lab-top">
+              <span class="lab-title">Two signatures, one signer</span>
+              <div class="seg">
+                <button type="button" data-action="new">New pair</button>
+                <button type="button" data-action="reset">Back to the video's numbers</button>
+              </div>
+            </div>
+            <div class="sk-stage"><div class="sk-cards" data-out="cards"></div></div>
+            <p class="clock-status sk-status" data-out="status" aria-live="polite"></p>
+            <ol class="sk-steps" data-out="steps"></ol>
+            <div class="sk-forge" data-out="forge" hidden>
+              <label class="lab-label" for="sk-file">You have the key. Name a program, and sign it as if you were the owner:</label>
+              <input id="sk-file" type="text" maxlength="40" value="my program" autocomplete="off" data-in="file" />
+              <p data-out="verdict" aria-live="polite"></p>
+            </div>
+            <div class="lab-controls" style="grid-template-columns:1fr">
+              <div>
+                <span class="lab-label">The signer's random number</span>
+                <div class="seg" role="group" aria-label="The signer's random number">
+                  <button type="button" data-mode="same">Used twice</button>
+                  <button type="button" data-mode="fresh">New every time</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">This is the real signature method (ECDSA) on a tiny curve with 19 points, so the numbers wrap around at 19, like a clock. Answers that are 19 apart count as the same. With numbers this small you could also just try all 18 keys. At the real size you can't, and the steps still work. No real key is used here. Everything runs in your browser.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>It works at full size too</h2>
+        <p>The real numbers are enormous, but the steps don't change. For the video we made a throwaway key of our own, 256 bits long, signed two files with the same random number, and ran the steps. The key came back in less than a tenth of a millisecond. With a fresh random number each time, the same steps failed.</p>
+
+        <h2>"Sony's ECDSA code"</h2>
+        <p>On December 29, 2010, a group called fail0verflow explained all this on a stage in Berlin, in a talk titled "Console Hacking 2010: PS3 Epic Fail". One slide, "Sony's ECDSA code", was an old programmer's joke: a random number function that always returns four.</p>
+        <figure class="figure">
+          <img src="/img/ps3-return-4.jpg" width="1280" height="720" alt="A code window titled Sony's ECDSA code, with a random number function that returns 4, and four boxes below that all show 4" loading="lazy" />
+          <figcaption>Our own drawing of the joke. The real number was not four, but it did repeat.</figcaption>
+        </figure>
+        <p>It wasn't really four. But it really was the same number, on more than one signature. Nobody could have spotted that from a game disc, because the files were encrypted, signatures and all. A USB jailbreak had already opened part of the console in August 2010. To reach the protected part that held the keys, the group used a list whose length the console trusted without checking.</p>
+        <figure class="figure">
+          <img src="/img/ps3-epic-fail.jpg" width="1280" height="720" alt="A printed checklist. Next to public-key crypto, a red stamp reads EPIC FAIL" loading="lazy" />
+          <figcaption>The row on their checklist, redrawn from the slides.</figcaption>
+        </figure>
+
+        <h2>A lock that couldn't be changed</h2>
+        <p>The group explained the method and kept the key to themselves. Five days later, George Hotz published one: the key to a part called metldr, which starts other parts of the console. Hotz had broken into it separately and then used the group's math. News sites called it the root key. The group said it wasn't one. But their own slides list that part as something Sony could neither update nor block. Sony's early 2011 updates did bring new keys for other files, but metldr in the consoles already sold stayed as it was. Sony used several signing keys, and on stage the group said they didn't have the one for games.</p>
+        <p>On January 11, 2011, Sony went to court against Hotz and members of the group. On March 31, Hotz settled, denying Sony's claims and accepting a permanent ban on breaking into Sony products, at $10,000 a violation.</p>
+        <p>And Linux, where all this began? The group's slides had that too. It was running on the PlayStation 3 again, even on the slim model.</p>
+
+        <h2>Stop asking for a random number</h2>
+        <p>Sony wasn't the last. In August 2013, Bitcoin wallets on Android were declared open to theft because the phones' random numbers were too weak. Updating the app wasn't enough. Owners also had to move their money to a new address, because an update can't make an exposed key secret again.</p>
+        <p>The same month, the cryptographer Thomas Pornin published another way to sign, RFC 6979. It doesn't ask for a random number at all. It calculates one from the secret key and the file's fingerprint. A different file gives a different number, and the same file gives the same signature, so there's nothing to subtract.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Read the slides.</strong> The math is on slides 123 to 125, and the last one says "Thanks, Sony!". Linked below.</li>
+          <li><strong>Try the lab with "New every time".</strong> The numbers look just as harmless, but the subtraction leaves you with nothing.</li>
+          <li><strong>A question to chase:</strong> what else do you use every day that fails completely if one number repeats?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://fahrplan.events.ccc.de/congress/2010/Fahrplan/attachments/1780_27c3_console_hacking_2010.pdf" rel="noopener" target="_blank">"Console Hacking 2010: PS3 Epic Fail", slides, December 29, 2010</a><span class="why">The math, how long each device lasted, "Sony's ECDSA code", the checklist, and Linux on the slim model.</span></li>
+          <li><a href="https://www.youtube.com/watch?v=DUGGJpn2_zY" rel="noopener" target="_blank">The talk itself, recorded on stage</a><span class="why">How Linux was removed, the USB jailbreak, and which keys the group had.</span></li>
+          <li><a href="https://fahrplan.events.ccc.de/congress/2010/Fahrplan/events/4087.en.html" rel="noopener" target="_blank">The talk in the 27C3 schedule, Berlin</a><span class="why">Date, title and speakers.</span></li>
+          <li><a href="https://blog.playstation.com/2010/03/28/ps3-firmware-v3-21-update/" rel="noopener" target="_blank">PlayStation Blog, March 28, 2010</a><span class="why">The update that removed "Install Other OS", and Sony's reason.</span></li>
+          <li><a href="https://www.eff.org/files/geohotz-finaljudgmentpi.pdf" rel="noopener" target="_blank">Sony v. Hotz, Final Judgment Upon Consent, 2011</a><span class="why">The dates, the settlement, the ban and the $10,000. Copy hosted by the EFF.</span></li>
+          <li><a href="https://www.engadget.com/2010-12-29-hackers-obtain-ps3-private-cryptography-key-due-to-epic-programm.html" rel="noopener" target="_blank">Engadget, December 29, 2010</a><span class="why">The talk as reported that day, and the plan to bring Linux back.</span></li>
+          <li><a href="https://bitcoin.org/en/alert/2013-08-11-android" rel="noopener" target="_blank">bitcoin.org alert, August 11, 2013</a><span class="why">The weak random numbers on Android, and the advice to move the money.</span></li>
+          <li><a href="https://www.rfc-editor.org/rfc/rfc6979" rel="noopener" target="_blank">RFC 6979, Thomas Pornin, August 2013</a><span class="why">Signing without asking for a random number.</span></li>
+        </ol>
+        <p class="muted">Two details, how Hotz got in and the group's reply about the "root key", come from the people involved, writing in a public forum in January 2011. We don't link that page, because the real key is posted there. The PS3 photo in the video is by <a href="https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-CECHA01-Console-FL.jpg" rel="noopener" target="_blank">Evan-Amos</a>, public domain. outoflimit isn't connected to Sony; PlayStation is Sony's trademark.</p>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>How the PS3 master key got out</h3>
+            <p>Two files, both signed by Sony, were enough to work out Sony's secret key. Sony had made one mistake, with one number. The rest took subtraction, and a little division. And whoever has that key can sign a program so a PlayStation 3 believes it came from Sony. On December 29, 2010, a group of hackers explained it from a stage in Berlin. They called the talk "PS3 Epic Fail." It started when Sony took a feature away, and it ended in court. And the mistake in between is so simple that you'll solve it yourself, by hand.</p>
+            <h3>When the PS3 could run Linux</h3>
+            <p>The PlayStation 3 arrived in 2006, and it could do something odd for a game console. It could run Linux. It was right there as a feature. "Install Other OS." Use it, and your console was also a computer. Which is strange, because a console is built to say no. Everything it runs has to carry proof that Sony approved it. No proof, no start. For a long time, it held. The hackers in Berlin showed a chart of how long each device lasted. The iPhone, eleven days. The Wii, one month. The PlayStation 3, four years. But their chart had another column: what each device was hacked for. It mostly says Linux, or homebrew, which means programs people write themselves.</p>
+            <h3>Why Sony removed Install Other OS</h3>
+            <p>On the PS3, nobody had to break in to run Linux. That door was open. Then Sony closed it. A new slim model came without Linux. And on April 1, 2010, an update removed it from the older consoles too. Sony's reason was "security concerns." You could refuse the update. But then you couldn't sign in to the PlayStation Network, or play anything that needed the new version. So the hackers changed how they counted. Not from the day it went on sale, but from the day it was closed. Four years became twelve months.</p>
+            <h3>How Sony's digital signatures work</h3>
+            <p>To run your own code now, you had to get past Sony's proof. So what is it, exactly? It's called a signature, but it isn't a picture of a name. It's two numbers, attached to the file. Making them takes a secret key that only Sony has. Checking them takes a public key, and that one can sit inside every console. And they only fit that one file. Change a single letter, and the check fails. But the secret key goes into every signature, and every signature gets handed out. So how do you use a secret in public, over and over, without giving it away?</p>
+            <h3>The random number that hides the key</h3>
+            <p>You hide it behind a second secret. For every signature, the signer picks a new random number, uses it once, and tells no one. The first half of the signature, R, comes from that random number and nothing else. It's a calculation that nobody knows how to run backwards at full size. The second half, S, mixes everything. The file's fingerprint, plus the secret key times R, all divided by the random number. Let's make one small enough to hold. The fingerprint is thirteen. R is ten. S is eleven. You're the attacker, so you can see all three. What you can't see is the key, and the random number. That's one equation with two unknowns. For every random number you try, some key fits. Collecting more signatures doesn't help either. Each one brings a new equation, and a new random number to go with it. You are always one short. And that missing number is what keeps Sony's key safe.</p>
+            <h3>What if the random number is used twice?</h3>
+            <p>Unless one of those random numbers gets used twice. What do you think happens then? First, it shows. R comes only from the random number, so the same number gives the same R. Here's a second signature. Fingerprint four. R is ten again. S is eight. Two equations, and still only two unknowns. The part with the key is identical in both. So subtract one from the other, and it disappears.</p>
+            <h3>Work out the secret key by hand</h3>
+            <p>Thirteen minus four is nine. Eleven minus eight is three. Nine divided by three. The random number was three. Now put it back into the first one. Three times eleven is thirty-three. Take away thirteen, and that leaves twenty. Divide by R, which is ten. The secret key is two. The real numbers are enormous, and the arithmetic wraps around at a fixed size. But these are the steps. So we made a key of our own, at full size, and made the same mistake with it. The steps gave the key back in less than a millisecond.</p>
+            <h3>"Sony's ECDSA code": always return 4</h3>
+            <p>Those steps are on the slides from Berlin. Sony's number was supposed to change every time. It didn't. The group showed its own signing code first, which asks the computer for fresh random bytes. Then came a slide titled "Sony's ECDSA code." It was an old programmer's joke: a random number function that always returns four. It wasn't really four. But it really was the same number, on more than one signature.</p>
+            <h3>How fail0verflow broke into the PS3</h3>
+            <p>Nobody could spot that from a game disc, though. Sony's files were encrypted, signatures and all. So the group had to break in deeper, and the way in was a list. It's the list of programs a PS3 should refuse to run. The console copied it into memory, and trusted the list to say how long it was. So they gave it one that lied. It ran past its space, over the program doing the checking, and that gave them the encryption keys.</p>
+            <h3>The "Epic Fail" slide</h3>
+            <p>Not according to the slides. "This is Fail," they say. "But it's not Epic yet." Epic was what the signatures showed once you could read them. Next to "public-key crypto," the checklist gets its stamp. And the last slide says: "Thanks, Sony!"</p>
+            <h3>George Hotz publishes a PS3 key</h3>
+            <p>They explained the method, and kept the key to themselves. Five days later, somebody else published one. George Hotz had broken into a different part of the console, one that starts the other parts. And then used the group's math on it. News sites called it the root key. The group said it wasn't one. But their own slides show why that part was such a bad one to lose. Sony couldn't update it, and couldn't block it. It could build new consoles with a new lock. The ones already in people's homes would keep the old one.</p>
+            <h3>Sony v. George Hotz</h3>
+            <p>Hotz wrote, "I do not condone piracy." On January 11, Sony went to court anyway, against Hotz and members of the group. On March 31, Hotz settled. Hotz denied Sony's claims, and accepted a permanent ban on breaking into Sony products, at ten thousand dollars a violation. And Linux, where all this began? The group's slides had that too. It was running on the PlayStation 3 again, even on the slim model that Sony shipped without it.</p>
+            <h3>The Android Bitcoin wallet flaw, 2013</h3>
+            <p>Sony wasn't the last to be let down by a random number. In August 2013, Bitcoin wallets on Android were declared open to theft, because the phones' random numbers were too weak. The owners were told to update the app, and then move the money to a new address. An update can't make an exposed key secret again. The same goes for a leaked password. Updating the app won't save it. Changing it will. Sony couldn't change the key Hotz found, not in consoles already sold.</p>
+            <h3>RFC 6979: signing without a random number</h3>
+            <p>The same month as that wallet alert, a cryptographer named Thomas Pornin published another way to sign. It doesn't ask for a random number at all. It calculates one, from the secret key and the file's fingerprint. A different file gives a different number. And the same file gives the same signature, so there's nothing to subtract. So the cure for a random number that wasn't random was to stop asking for one. You can try to steal the key yourself, at outoflimit.com.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>One of Unix's creators had a password that stayed secret for decades. Then somebody let a computer guess for four days.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/ken-thompson-password/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
