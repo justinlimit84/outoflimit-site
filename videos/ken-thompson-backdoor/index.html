@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ken Thompson's 1975 Backdoor Still Works Today — outoflimit</title>
+    <meta name="description" content="Ken Thompson hid a backdoor in the computers of people at the same company, then erased it from the code. It kept coming back. How the trap worked, how it was caught, and a hunt you can try yourself." />
+    <link rel="canonical" href="https://www.outoflimit.com/videos/ken-thompson-backdoor/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#0d0e10" />
+    <meta property="og:type" content="video.other" />
+    <meta property="og:site_name" content="outoflimit" />
+    <meta property="og:title" content="Ken Thompson's 1975 Backdoor Still Works Today" />
+    <meta property="og:description" content="The code was clean. The password still worked. Hunt for the 1975 trap yourself." />
+    <meta property="og:url" content="https://www.outoflimit.com/videos/ken-thompson-backdoor/" />
+    <meta property="og:image" content="https://www.outoflimit.com/img/ken-thompson-backdoor.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Ken Thompson's 1975 Backdoor Still Works Today",
+        "description": "Ken Thompson hid a backdoor in the computers of people at the same company, then erased it from the code. It kept coming back. How the trap worked, how it was caught, and a hunt you can try yourself.",
+        "thumbnailUrl": ["https://www.outoflimit.com/img/ken-thompson-backdoor.jpg"],
+        "uploadDate": "2026-12-27T17:30:00+05:30",
+        "duration": "PT8M54S",
+        "embedUrl": "https://www.youtube.com/embed/R8AijmR6SII",
+        "contentUrl": "https://www.youtube.com/watch?v=R8AijmR6SII",
+        "publisher": {"@type": "Organization", "name": "outoflimit", "url": "https://www.outoflimit.com/"}
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/kenbackdoor-CHVDeUCA.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-DGrRoCle.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-BLE1WUXi.css">
+  </head>
+  <body data-section="videos">
+    <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="outoflimit home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>outoflimit</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="/videos/" data-nav="videos">Videos</a>
+      <a href="/labs/" data-nav="lab">Labs</a>
+      <a href="/about/" data-nav="about">About</a>
+      <a class="btn btn-sm btn-primary" href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="article-head" style="max-width:900px">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/videos/">Videos</a> / Secrets</nav>
+          <h1 style="font-size:clamp(2rem,4.4vw,3.3rem)">Ken Thompson's 1975 Backdoor Still Works Today</h1>
+          <div class="meta">
+            <span class="chip"><span class="dot"></span><span data-release="2026-12-27T12:00:00Z" data-before="Out Sun 27 Dec · 5:30 PM IST" data-after="27 Dec 2026">Out Sun 27 Dec · 5:30 PM IST</span></span>
+            <span class="chip">8:54</span>
+            <span class="chip">Secrets</span>
+          </div>
+        </header>
+
+        <div class="player" data-yt="R8AijmR6SII" data-yt-release="2026-12-27T12:00:00Z" data-soon-text="Out Sun 27 Dec · 5:30 PM IST — tap to subscribe and get notified" data-title="Ken Thompson's 1975 Backdoor Still Works Today">
+          <img src="/img/ken-thompson-backdoor.jpg" width="1280" height="720" alt="A worn 1970s tape machine with glowing amber tape, and the words 48 YEARS EXPOSED" />
+          <button class="play" type="button" aria-label="Play the video">
+            <span class="play-inner">
+              <span class="play-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+              <span class="note">Loads YouTube's player when you press play</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="narrow prose" style="padding-top:48px">
+        <p class="lead" style="font-size:1.2rem;color:var(--text)">In 1975, an engineer at Bell Labs logged in to the most powerful account on the team's computer, with a password the team had never set. It had been put there by a colleague: Ken Thompson, who co-created Unix. <strong>And you could read all the code the team had without finding it.</strong></p>
+        <p class="muted">Think you would have caught it? <a href="#lab">Hunt for the trap</a> before you read how they did it.</p>
+
+        <h2 id="chapters">Chapters</h2>
+        <ol class="toc" data-release="2026-12-27T12:00:00Z" data-soon-text="Chapter links open on YouTube once the video is out.">
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=0s" target="_blank" rel="noopener"><time>0:00</time>The Ken Thompson backdoor</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=33s" target="_blank" rel="noopener"><time>0:33</time>Unix at Bell Labs in 1975</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=71s" target="_blank" rel="noopener"><time>1:11</time>What a compiler does</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=94s" target="_blank" rel="noopener"><time>1:34</time>How the trapped compiler got in</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=110s" target="_blank" rel="noopener"><time>1:50</time>The secret password in the login program</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=137s" target="_blank" rel="noopener"><time>2:17</time>He deletes the backdoor. It comes back.</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=176s" target="_blank" rel="noopener"><time>2:56</time>How the backdoor copies itself</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=213s" target="_blank" rel="noopener"><time>3:33</time>The compiler that kept growing</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=259s" target="_blank" rel="noopener"><time>4:19</time>The name that gave it away</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=294s" target="_blank" rel="noopener"><time>4:54</time>The NSA joke</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=322s" target="_blank" rel="noopener"><time>5:22</time>The Turing Award and "Trusting Trust"</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=361s" target="_blank" rel="noopener"><time>6:01</time>The 1974 Air Force warning</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=372s" target="_blank" rel="noopener"><time>6:12</time>XcodeGhost: 39 iPhone apps, 2015</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=407s" target="_blank" rel="noopener"><time>6:47</time>How to test a compiler you don't trust</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=434s" target="_blank" rel="noopener"><time>7:14</time>"I still have the code"</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=457s" target="_blank" rel="noopener"><time>7:37</time>Running the 1975 backdoor today</a></li>
+          <li><a href="https://www.youtube.com/watch?v=R8AijmR6SII&amp;t=487s" target="_blank" rel="noopener"><time>8:07</time>Did they ever find it?</a></li>
+        </ol>
+
+        <h2>The manager said no</h2>
+        <p>The Programmer's Workbench was a team at Bell Labs that built tools for other programmers. They got their Unix from Thompson's research group, and the two groups had given each other ordinary logins. Thompson wanted more: root, the account that can do anything. The manager refused.</p>
+        <p>Thompson didn't need permission. The team only had to take one new program: a <strong>compiler</strong>. People write code in words they can read, and the compiler turns that into a program the computer can run. As Thompson told it later, the new compiler had a feature the old one couldn't build, so the team had to take it ready-made.</p>
+
+        <h2>A program that adds what you didn't write</h2>
+        <p>The ready-made compiler read every line it was given and waited for one: a line inside the program that checks your password. Right there, it added a little code of its own. If somebody types one secret word, let them in, whatever the account.</p>
+        <figure class="figure">
+          <img src="/img/ktb-code.jpg" width="1280" height="720" alt="On the left, a printout titled password program: code. On the right, the finished program on an old screen, asking for a password" loading="lazy" />
+          <figcaption>The code is clean. The program built from it is not.</figcaption>
+        </figure>
+        <p>That left one place to look: the compiler's own code. So Thompson deleted the trap from there too. But the trap was also watching for the compiler itself. A new compiler gets built by the old one, so when the clean code went by, the old one wrote the trap back in.</p>
+        <figure class="figure">
+          <img src="/img/ktb-tapes.jpg" width="1280" height="720" alt="Three worn tape machines side by side, two of them lit in amber" loading="lazy" />
+          <figcaption>Rebuild it as often as you like. The code you can read stays clean.</figcaption>
+        </figure>
+      </div>
+
+      <section id="lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Hunt for the trap</h2>
+            <p>You're on the team. Somebody can get in to your computer, and you don't know how. Find the secret word, then get rid of the trap.</p>
+          </div>
+          <div class="lab" data-lab="trap">
+            <div class="lab-top">
+              <span class="lab-title">Your team's computer, 1975</span>
+              <div class="seg"><button type="button" data-action="reset">Start over</button></div>
+            </div>
+            <p class="clock-status tr-status" data-out="status" aria-live="polite"></p>
+            <ol class="tr-steps">
+              <li data-step>
+                <h3>1. Read the code</h3>
+                <p>Two programs matter here. Open both.</p>
+                <div class="seg" role="group" aria-label="Code to read">
+                  <button type="button" data-code="login">Password program</button>
+                  <button type="button" data-code="compiler">Compiler</button>
+                </div>
+                <pre class="tr-code" data-page="login" hidden>ask for a name
+ask for a password
+scramble the password
+compare it with the one on file
+if they match, let them in
+if not, say "Login incorrect."</pre>
+                <pre class="tr-code" data-page="compiler" hidden>read a line of code
+work out what it means
+write it out for the computer
+go to the next line
+stop at the end</pre>
+              </li>
+              <li data-step hidden>
+                <h3>2. Rebuild it from the clean code</h3>
+                <p>Your compiler builds a new compiler, and the new one builds the password program.</p>
+                <div class="seg"><button type="button" class="go" data-action="rebuild">Rebuild everything</button></div>
+                <p class="tr-count" aria-live="polite"><span>Rebuilt: <b data-out="rebuilds">0</b></span><span>Finished compiler: <b data-out="size">same as before</b></span></p>
+              </li>
+              <li data-step hidden>
+                <h3>3. Look inside the finished program</h3>
+                <p>A finished program still carries the names of its parts. Your team also has a newer compiler from Thompson's group. One name is only in the old one. Tap it.</p>
+                <div class="tr-lists">
+                  <div><h4>Your old compiler</h4><div class="tr-names" data-out="old"></div></div>
+                  <div><h4>The newer one</h4><div class="tr-names" data-out="new"></div></div>
+                </div>
+              </li>
+              <li data-step hidden>
+                <h3>4. Try it on the door</h3>
+                <p>Thompson's own files have a folder with that name. What would you type now?</p>
+                <pre class="tr-screen" data-out="screen" aria-live="polite"></pre>
+                <form class="tr-login" data-in="login">
+                  <label class="lab-label" for="tr-word">Password for root</label>
+                  <input id="tr-word" type="text" maxlength="24" autocomplete="off" autocapitalize="none" spellcheck="false" data-in="word" />
+                  <button type="submit">Log in</button>
+                </form>
+              </li>
+              <li data-step hidden>
+                <h3>5. Get rid of it</h3>
+                <p>The code is already clean. Which compiler should build it?</p>
+                <div class="seg" role="group" aria-label="Which compiler builds the clean code">
+                  <button type="button" data-fix="own">Our own compiler</button>
+                  <button type="button" data-fix="second">A second one, from somebody else</button>
+                </div>
+                <p class="tr-verdict" data-out="verdict" aria-live="polite" hidden></p>
+              </li>
+            </ol>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">A small model of the story, not the real 1975 code. The two programs are written in plain words. The names in step 3 are real: they come from the Unix compiler of 1975. "One letter bigger" is how Thompson remembers it. Everything runs in your browser.</p>
+        </div>
+      </section>
+
+      <div class="narrow prose">
+        <h2>How they really caught it</h2>
+        <p>Thompson remembers that every rebuild made the compiler bigger by a single byte, the space one letter takes up. "The extra byte," Thompson wrote in 2021, "was my bug."</p>
+        <p>Alan Glasser, who was on the team, remembers it from the other side. Rich Graveman looked after the team's compiler and compared it with a newer one from the research group. The new one could do more, and yet it was smaller. So Graveman listed the names inside both. One was only in the old compiler.</p>
+        <figure class="figure">
+          <img src="/img/ktb-names.jpg" width="1280" height="720" alt="Two lists of names, old compiler and newer one. Four names match. One, codenih, is only in the old list" loading="lazy" />
+          <figcaption>Illustration. The four matching names are from the real compiler&#39;s code.</figcaption>
+        </figure>
+        <p>There was a folder with that name in Thompson's files. Graveman went back to the team's own computer, logged in as root, and typed the name as the password. It worked. The manager who had refused Thompson was, in Glasser's words, "beside himself."</p>
+
+        <h2>The lecture that left something out</h2>
+        <p>In 1983, Thompson won the Turing Award together with Dennis Ritchie, and used the lecture to explain the trap. It was published in 1984 as "Reflections on Trusting Trust". It describes how the trap works in detail. It never says it had already been used on colleagues.</p>
+        <p>The idea wasn't Thompson's own, and the lecture says so. A US Air Force report had described a trap like this in 1974, and warned that it could survive a rebuild of the entire system.</p>
+
+        <h2>It still works</h2>
+        <p>In March 2023, somebody at a conference asked Thompson, as a joke, about a backdoor in Linux. The answer was no. Then Thompson mentioned the question nobody had ever asked: "You got the code?" The engineer Russ Cox asked for it, got it by email, and published it with a simulated computer to run it on.</p>
+        <p>So I tried it. I put the trap in, rebuilt everything from clean code, and typed the old word.</p>
+        <figure class="figure">
+          <img src="/img/ktb-own-run.jpg" width="1280" height="720" alt="A real screen recording: login root, a password, and then a root prompt. Two tags read 1975 and 2023" loading="lazy" />
+          <figcaption>Our own screen recording of the same test, December 2026 (shortened).</figcaption>
+        </figure>
+
+        <h2>What you can do about it</h2>
+        <p>In 2015, somebody altered copies of Xcode, the toolkit iPhone apps are built with. At least 39 apps came out with malware inside, WeChat included. It didn't copy itself the way Thompson's trap did, but the malware was in the tool, not in the code the app makers wrote. Some developers had taken their copy from somewhere else because Apple's download was slow. So get software from the people who make it, even when another copy is faster.</p>
+        <p>And a compiler can be tested. David A. Wheeler showed how in 2009: build the clean code with a second compiler that has nothing to do with the first, let the result build the same code again, and compare. If you get exactly the compiler you already have, it does what its code says, as long as the second one doesn't carry the same trap.</p>
+
+        <h2>Did they ever find it?</h2>
+        <p>The people involved don't agree. On stage in 2023, Thompson said the team never did. Glasser and John Mashey, who were on that team, say they did. Glasser even printed out Thompson's code, and was "super impressed." You've now seen both sides.</p>
+
+        <h2 id="explore">Explore further</h2>
+        <ul class="sources">
+          <li><strong>Run the real one.</strong> Russ Cox's page has the 1975 code and a simulator that opens in your browser.</li>
+          <li><strong>Read the lecture.</strong> It's three pages long, and the last one is the famous warning.</li>
+          <li><strong>A question to chase:</strong> which program on your computer do you trust without ever having checked who built it?</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ol class="sources">
+          <li><a href="https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf" rel="noopener" target="_blank">Ken Thompson, "Reflections on Trusting Trust", 1984</a><span class="why">The published lecture: how the trap works, and the warning at the end.</span></li>
+          <li><a href="https://research.swtch.com/nih" rel="noopener" target="_blank">Russ Cox, October 2023</a><span class="why">The real 1975 code, explained line by line, with the simulator we used.</span></li>
+          <li><a href="https://www.tuhs.org/pipermail/tuhs/2021-November/024657.html" rel="noopener" target="_blank">Alan Glasser, November 2021</a><span class="why">How the team found the trap, told by someone who was on it.</span></li>
+          <li><a href="https://www.tuhs.org/pipermail/tuhs/2021-September/024486.html" rel="noopener" target="_blank">Ken Thompson, September 2021</a><span class="why">"The extra byte was my bug."</span></li>
+          <li><a href="https://archive.computerhistory.org/resources/access/text/2018/10/102738835-05-01-acc.pdf" rel="noopener" target="_blank">John Mashey, Computer History Museum oral history, 2018</a><span class="why">The name that was nowhere in the code, and the NSA joke.</span></li>
+          <li><a href="https://www.youtube.com/watch?v=kaandEt_pKw&amp;t=3284s" rel="noopener" target="_blank">Ken Thompson on stage, March 2023</a><span class="why">"I still have the code."</span></li>
+          <li><a href="https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/early-cs-papers/karg74.pdf" rel="noopener" target="_blank">US Air Force report on Multics security, June 1974</a><span class="why">The same idea, one year earlier.</span></li>
+          <li><a href="https://unit42.paloaltonetworks.com/malware-xcodeghost-infects-39-ios-apps-including-wechat-affecting-hundreds-of-millions-of-users/" rel="noopener" target="_blank">Palo Alto Networks on XcodeGhost, September 2015</a><span class="why">The 39 iPhone apps, WeChat included.</span></li>
+          <li><a href="https://dwheeler.com/trusting-trust/" rel="noopener" target="_blank">David A. Wheeler, 2009</a><span class="why">Checking a compiler with a second, unrelated one.</span></li>
+          <li><a href="https://www.tuhs.org/cgi-bin/utree.pl?file=V6/usr/source/s1/cc.c" rel="noopener" target="_blank">The real compiler code, 6th Edition Unix, 1975</a><span class="why">Where the part names in the hunt come from.</span></li>
+        </ol>
+        <p class="muted">Another account names Larry Wehr, not Rich Graveman, as the one who found it. The video also shows three photos: Ken Thompson by <a href="https://commons.wikimedia.org/wiki/File:Brian_Kernighan_and_Ken_Thompson.jpg" rel="noopener" target="_blank">A.C. Diller</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>), Bell Labs in Murray Hill by Ken Lund (<a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener" target="_blank">CC BY-SA 2.0</a>), and a PDP-11/40 by the US Army Natick Soldier Systems Center (public domain). All three were cropped and color graded.</p>
+
+        <h2 id="transcript">Transcript</h2>
+        <details class="transcript">
+          <summary>Read the full narration</summary>
+          <div class="inner">
+            <h3>The Ken Thompson backdoor</h3>
+            <p>An engineer at Bell Labs logs in to the most powerful account on his team's computer, with a password the team never set. It works. You could read all the code his team had, and you wouldn't find it. It was put there by a colleague. Ken Thompson, who co-created Unix, the system they were all running. Thompson had erased the trap from the code. And it kept putting itself back. Almost fifty years later, on a stage in California, Thompson said they never found it. That isn't how they remember it.</p>
+            <h3>Unix at Bell Labs in 1975</h3>
+            <p>In 1975, getting the latest version of Unix at Bell Labs could mean a drive. You went over to the research group, got on Ken Thompson's machine, and copied whatever was new. One team that did it was the Programmer's Workbench. They built tools for other programmers, and they were strict about who got full control of their computers. The two groups had given each other logins. Ordinary ones. Not root, the account that can do anything. Thompson wanted it. And the manager in charge said no. Alan Glasser was on that team, and later wrote down what came of it. "So much for denying Ken root access."</p>
+            <h3>What a compiler does</h3>
+            <p>Because Thompson didn't need their permission. He only needed them to take one new program from him. It's called a compiler. People write code in words they can read. The compiler turns that into a program the computer can run. The program that checks your password was made that way too. And the compiler is a program too. So each new one is built by the one before it.</p>
+            <h3>How the trapped compiler got in</h3>
+            <p>Years later, Thompson explained the bait. His group offered a compiler with a new feature, and the old one couldn't build it. So the team couldn't make it themselves. They had to take it ready-made. And the ready-made one did something its own code didn't mention.</p>
+            <h3>The secret password in the login program</h3>
+            <p>It read every line it was given, and waited for one, inside the program that checks your password. Right there, it added a little code of its own. If the password is this one secret word, let them in. Whatever the account. Nobody touched the password program's own code. You could check it all day, and it was clean. But there was still one place to look. The trap had to be written down somewhere, and that was in the compiler's own code.</p>
+            <h3>He deletes the backdoor. It comes back.</h3>
+            <p>So Thompson deleted it. Now everything you can read is clean. So you build a new compiler from it. Is the trap gone? Give that clean code to an honest compiler, and you get an honest compiler. Now give the same clean code to the trapped one. The trap comes back. Because it's watching for two programs. One is the program that checks your password. The other is the compiler itself. When it sees the compiler's code go by, it writes itself back in. Rebuild it as often as you like. The code you can read stays clean. The program you're running doesn't.</p>
+            <h3>How the backdoor copies itself</h3>
+            <p>But that means the trap has to write out a full copy of itself. And that's harder than it sounds. If it simply quoted its own text, the quote would need a quote inside it, and another inside that. So Thompson gave the trap a list to carry: the rest of its own code, turned into numbers. It uses that list twice. Once to write out the code. And once to copy the list itself. So the copy has everything it needs, including the list for the next copy. The whole trap is ninety-nine lines of code, plus a short helper file. Thompson says he wrote it in a day.</p>
+            <h3>The compiler that kept growing</h3>
+            <p>So put yourself on that team. The code is clean, and every normal password still works. What would make you suspicious? It was the size. Thompson remembers that every time they rebuilt the compiler, it got bigger. Same code, bigger program. Each time, by a single byte, the space one letter takes up. "The extra byte," he wrote, "was my bug." Glasser remembers it from the other side. Rich Graveman, who looked after the team's compiler, came back from the research group with a newer one, and compared the two. The new one could do more. And it was smaller. The finished program still carried the names of the parts inside it. So Graveman listed the names in both, and compared them.</p>
+            <h3>The name that gave it away</h3>
+            <p>One name was only in the old compiler. codenih. John Mashey, on the same team, remembers the strange part: it was nowhere in the code they could read. They did have that ordinary login to the research machine. So Graveman went into Thompson's own files, and there was a folder with that name. Then he went back to his own team's computer, and tried logging in as root. For the password, he typed the name of the folder. He was in. The manager who had refused Thompson was, in Glasser's words, "beside himself."</p>
+            <h3>The NSA joke</h3>
+            <p>Mashey says Thompson wasn't trying to cause trouble. The question was how much you can trust the people you get software from. One day, Mashey overheard Thompson talking it over with Robert Morris, who sometimes did work for the NSA, the US government's codebreaking agency. One of them wondered if they could get it past the NSA. The other one said, "You know, they don't really have a sense of humor." And then, Thompson says, he forgot about it for years.</p>
+            <h3>The Turing Award and "Trusting Trust"</h3>
+            <p>In 1983 he won the Turing Award, one of the biggest prizes in computing, together with Dennis Ritchie. That meant giving a speech, and he had no idea what to talk about. It kept him up at night. He settled on the old trap, partly as a joke. And he didn't rehearse it for a crowd, because he was afraid somebody would object. It ended with a warning. "You can't trust code that you did not totally create yourself. Especially code from companies that employ people like me." But read the published version closely. It explains the trap in detail. What it never says is that he had already tried it on his own colleagues.</p>
+            <h3>The 1974 Air Force warning</h3>
+            <p>The idea wasn't his, and he said so. In 1974, a US Air Force report had already warned that a trap like this could survive even if you rebuilt the entire system.</p>
+            <h3>XcodeGhost: 39 iPhone apps, 2015</h3>
+            <p>In 2015, somebody altered copies of Xcode, the toolkit iPhone apps are built with. At least thirty-nine apps came out with malware inside, code that works against you. One of them was WeChat. It couldn't copy itself, the way Thompson's did. But the idea was the same. The malware was in the tool, not in the code the app makers wrote. Apple's download was slow in China, so some developers got their copy from somewhere else. So that's the lesson you can use: get software from the people who make it, even when another copy is faster.</p>
+            <h3>How to test a compiler you don't trust</h3>
+            <p>And there is a way to test a compiler. In 2009, David Wheeler showed it working on one of the most widely used compilers there is. Take the clean code, and build it with a second compiler, one that has nothing to do with the first. Then let the result build the same code again. If you end up with exactly the compiler you already have, it does what its code says. As long as the second one isn't carrying the same trap.</p>
+            <h3>"I still have the code"</h3>
+            <p>In March 2023, at a Linux conference, somebody jokingly asked Thompson if he had a backdoor, a secret way in, in every copy of Linux. That's the free system built on the ideas of Unix. He said no. And then he said there was one question he'd been waiting for since that paper. "You got the code?" Nobody had ever asked. "I still have the code."</p>
+            <h3>Running the 1975 backdoor today</h3>
+            <p>So an engineer named Russ Cox did. Thompson emailed it over. Cox put it on a simulated computer from the seventies, rebuilt the compiler and the password program from clean code, and tried the old password. After forty-eight years, it still opened the door. Thompson also told Cox what those three letters stand for. N, I, H. "Not invented here." It's what people say about engineers who won't use anything they didn't make themselves.</p>
+            <h3>Did they ever find it?</h3>
+            <p>On that same stage, Thompson talked about the team he'd fooled. He had tracked whether they found it or not. "And they didn't." But by then, Glasser had already answered. In November 2021, on a mailing list where Thompson himself had been writing about it two months before. The odd name, the folder, the login as root. They'd found all of it. And Glasser had done one more thing back then: gone onto Thompson's machine, and printed out the code. The review was two words long. "Super impressed." You can hunt for the trap yourself, at outoflimit.com.</p>
+          </div>
+        </details>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="cta-band">
+            <div>
+              <h2>Another story like this</h2>
+              <p>Ken Thompson's own password stayed secret for decades. Then somebody let a computer guess for four days.</p>
+            </div>
+            <a class="btn btn-primary" href="/videos/ken-thompson-password/">Open the story</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M44.5 21.5A17 17 0 1 0 49 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 26 52 12M41 12h11v11" fill="none" stroke="var(--mint)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>outoflimit</span>
+      </a>
+      <p class="muted">How your tech really works, and where it breaks.</p>
+    </div>
+    <nav aria-label="Explore">
+      <h2 class="footer-h">Explore</h2>
+      <a href="/videos/">All videos</a>
+      <a href="/labs/">Interactive labs</a>
+      <a href="/about/">About &amp; how we work</a>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="footer-h">Follow</h2>
+      <a href="https://www.youtube.com/@outoflimit-w5o" rel="noopener" target="_blank">YouTube</a>
+      <a href="https://www.youtube.com/@outoflimit-w5o?sub_confirmation=1" rel="noopener" target="_blank">Subscribe</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="footer-h">Legal</h2>
+      <a href="/legal/#privacy">Privacy</a>
+      <a href="/legal/#credits">Credits &amp; licences</a>
+      <a href="/legal/#copyright">Copyright</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span data-year>2026</span> outoflimit. Original animations, scripts and code.</span>
+    <span class="muted">Not affiliated with any company or product named in our videos.</span>
+  </div>
+</footer>
+
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "218294ff418d4e068f18561b6f0fc9ec"}'></script>
+  </body>
+</html>
