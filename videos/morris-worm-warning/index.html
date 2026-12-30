@@ -35,9 +35,10 @@
   }
 }
     </script>
-    <script type="module" crossorigin src="/assets/main-BDtNG0CU.js"></script>
-    <script type="module" crossorigin src="/assets/page-morris-BRVwqy4c.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-YzSPpVbD.css">
+    <script type="module" crossorigin src="/assets/morriswarning-BSr3g7Z3.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/main-BjYgKhOm.js">
+    <link rel="modulepreload" crossorigin href="/assets/page-morris-B33sdIo0.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-CJnpZrnK.css">
   </head>
   <body data-section="videos">
     <a class="skip" href="#main">Skip to content</a>
@@ -126,6 +127,59 @@
         </figure>
         <p>Berkeley and MIT worked it out without him. Berkeley posted its fix for finger at 10:18 PM on Thursday, almost 19 hours after the message was sent. The message itself reached MIT at 5:59 AM on Saturday.</p>
       </div>
+
+      <section id="warning-lab" style="padding-top:56px">
+        <div class="wrap">
+          <div class="section-head" style="max-width:760px">
+            <span class="eyebrow">Interactive lab</span>
+            <h2>Try it: get the warning through</h2>
+            <p>In 1988 the warning went by email, through a relay: a computer that forwards messages from one network to another. Two reports say that relay was shut down during the crisis. Now it's your turn. A worm is loose, and you know how to stop it. Can you tell the other side in time?</p>
+          </div>
+          <div class="lab" data-lab="warning">
+            <div class="lab-top">
+              <span class="lab-title">Simulator · 24 computers, one relay</span>
+              <div class="lab-actions">
+                <button class="btn btn-sm btn-primary" data-action="run" type="button">Send the warning</button>
+                <button class="btn btn-sm" data-action="reset" type="button">Reset</button>
+              </div>
+            </div>
+            <div class="lab-stage"><canvas aria-label="Two groups of 12 computers joined by a relay. A worm spreads while a warning tries to reach the far side." role="img"></canvas></div>
+            <div class="lab-controls">
+              <div>
+                <div class="wn-pick">
+                  <span class="lab-label">The relay carries your email, and the worm too</span>
+                  <div class="seg" role="group" aria-label="The relay">
+                    <button type="button" data-pick="relay-on" aria-pressed="true">Leave it on</button>
+                    <button type="button" data-pick="relay-off" aria-pressed="false">Shut it down</button>
+                  </div>
+                </div>
+                <div class="wn-pick">
+                  <span class="lab-label">How do you warn the far side?</span>
+                  <div class="seg" role="group" aria-label="The warning">
+                    <button type="button" data-pick="warn-email" aria-pressed="true">Email them</button>
+                    <button type="button" data-pick="warn-phone" aria-pressed="false">Phone them</button>
+                  </div>
+                </div>
+                <p class="wn-caption" data-caption aria-live="polite"></p>
+              </div>
+              <div>
+                <div class="stats">
+                  <div class="stat"><b data-stat="caught">4/24</b><span>caught the worm</span></div>
+                  <div class="stat"><b data-stat="told">–</b><span>warning reached the far side</span></div>
+                  <div class="stat"><b data-stat="time">0 h</b><span>since you sent it</span></div>
+                </div>
+                <ul class="wn-tries" aria-label="Your results">
+                  <li data-try="on-email">Relay on, email<b>Not tried yet</b><i></i></li>
+                  <li data-try="off-email">Relay shut, email<b>Not tried yet</b><i></i></li>
+                  <li data-try="on-phone">Relay on, phone<b>Not tried yet</b><i></i></li>
+                  <li data-try="off-phone">Relay shut, phone<b>Not tried yet</b><i></i></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <p class="muted" style="font-size:0.88rem;margin-top:12px;max-width:760px">A simplified teaching model, not a replay of 1988: the number of computers, the speeds and the hours are made up. The reports can't say whether an earlier warning would have helped back then.</p>
+        </div>
+      </section>
 
       <section id="lab" style="padding-top:56px">
         <div class="wrap">
